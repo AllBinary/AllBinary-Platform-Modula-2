@@ -1,0 +1,96 @@
+(* *)
+(* *  *)
+(* * AllBinary Open License Version 1  *)
+(* * Copyright (c) 2007 AllBinary  *)
+(* *   *)
+(* * By agreeing to this license you and any business entity you represent are  *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement.  *)
+(* *   *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from  *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository.  *)
+(* *   *)
+(* * Created By: Travis Berthelot  *)
+(* *    *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage org.allbinary.input.motion.button *)
+(* jclass NoBuildingSelectedTouchButtonsBuilder extends BaseTouchInput *)
+(* jfield NoBuildingSelectedTouchButtonsBuilder logUtil *)
+VAR NoBuildingSelectedTouchButtonsBuilder__sinit : INTEGER64 = 0;
+PROCEDURE NoBuildingSelectedTouchButtonsBuilder__clinit() : INTEGER64;
+BEGIN
+    IF (NoBuildingSelectedTouchButtonsBuilder__sinit # 0) THEN
+        RETURN 0;
+    END;
+    NoBuildingSelectedTouchButtonsBuilder__sinit := 1;
+    BaseTouchInput__clinit();
+    RETURN 0;
+END NoBuildingSelectedTouchButtonsBuilder__clinit;
+PROCEDURE NoBuildingSelectedTouchButtonsBuilder__initFields(this : INTEGER64) : INTEGER64;
+BEGIN
+    NoBuildingSelectedTouchButtonsBuilder__uset_logUtil(this, LogUtil__s_getInstance_0());
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END NoBuildingSelectedTouchButtonsBuilder__initFields;
+PROCEDURE NoBuildingSelectedTouchButtonsBuilder__init_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    BaseTouchInput__init_0(this);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN NoBuildingSelectedTouchButtonsBuilder__initFields(this);
+END NoBuildingSelectedTouchButtonsBuilder__init_0;
+PROCEDURE NoBuildingSelectedTouchButtonsBuilder__new_0() : INTEGER64;
+VAR
+    this : INTEGER64;
+BEGIN
+    NoBuildingSelectedTouchButtonsBuilder__clinit();
+    this := jnew(jcid_NoBuildingSelectedTouchButtonsBuilder, jsize_NoBuildingSelectedTouchButtonsBuilder);
+    NoBuildingSelectedTouchButtonsBuilder__init_0(this);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN this;
+END NoBuildingSelectedTouchButtonsBuilder__new_0;
+PROCEDURE NoBuildingSelectedTouchButtonsBuilder__m_getList_0(this : INTEGER64) : INTEGER64;
+VAR
+    l_list : INTEGER64;
+    l_e : INTEGER64;
+BEGIN
+    LOOP
+        jm_putF_3__hSOS(NoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this), jgetf_START(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)));
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        l_list := BasicArrayListD__new_0();
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        jm_addAllList_1__hU(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0()));
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        jm_addAllList_1__hU(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()));
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        RETURN l_list;
+        BREAK;
+    END;
+    IF ((jexc # 0) AND (jr_catch(jcid_Exception))) THEN
+        l_e := jexc;
+        jexc := 0;
+        jm_put_4__hSOSU(NoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), l_e);
+        IF (jexc # 0) THEN
+            RETURN 0;
+        END;
+        RETURN jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+    END;
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END NoBuildingSelectedTouchButtonsBuilder__m_getList_0;
+

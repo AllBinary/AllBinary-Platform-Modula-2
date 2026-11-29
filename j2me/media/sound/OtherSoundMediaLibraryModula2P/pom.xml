@@ -1,0 +1,52 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherSoundMediaLibraryPModula2</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherSoundMediaLibraryPModula2</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+    </properties>
+
+    <modules>
+        <!--
+        Already in Game POM
+        <module>../../sound/NotDeviceSpecificNoMediaMIDP1LibraryModula2M</module>
+        
+        <module>../../sound/NullMusicAndroidJavaLibraryModula2M</module>
+        <module>../../sound/MusicAndroidJavaLibraryModula2M</module>
+        <module>../../sound/J2SEMediaMIDPJorbisJavaLibraryModula2M</module>        
+        -->
+
+        <module>../../sound/NotDeviceSpecificMIDP2JavaLibraryModula2M</module>
+<!--        <module>../../sound/J2SEMediaMIDPMinimalJavaLibraryModula2M</module>-->
+<!--        <module>../../sound/MediaMIDP2ForHTMLJavaLibraryModula2M</module>-->
+        <!--<module>../../sound/AndroidMediaMIDPLibraryModula2M</module>-->
+        
+        <module>../../../games/Resources/sounds/release/GameSoundsWavResourcesJavaLibraryModula2M</module>
+        <module>../../../games/Resources/sounds/release/GameSoundsOggResourcesJavaLibraryModula2M</module>
+        
+    </modules>
+
+</project>
+

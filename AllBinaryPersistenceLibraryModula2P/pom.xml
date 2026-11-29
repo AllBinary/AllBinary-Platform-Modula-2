@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPModula2</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPModula2</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryModula2M</module>
+        <module>../allbinary_src/PermutationsJavaLibraryModula2M</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryModula2M</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryModula2M</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryModula2M</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryModula2M</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryModula2M</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryModula2M</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryModula2M</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryModula2M</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryModula2M</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryModula2M</module>-->
+        <module>../j2me/PCResourceLibraryModula2M</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryModula2M</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryModula2M</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryModula2M</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryModula2M</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryModula2M</module>
+        -->
+    </modules>
+
+</project>
+

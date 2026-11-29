@@ -1,0 +1,172 @@
+(* *)
+(* * *)
+(* * AllBinary Open License Version 1 *)
+(* * Copyright (c) 2011 AllBinary *)
+(* *  *)
+(* * By agreeing to this license you and any business entity you represent are *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement. *)
+(* *  *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository. *)
+(* *  *)
+(* * Created By: Travis Berthelot *)
+(* *   *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage org.allbinary.animation.vector *)
+(* jclass LineAnimation extends Animation implements ColorCompositeInterface PositionInterface *)
+(* jfield LineAnimation newLine tempLine line *)
+VAR LineAnimation__sinit : INTEGER64 = 0;
+PROCEDURE LineAnimation__clinit() : INTEGER64;
+BEGIN
+    IF (LineAnimation__sinit # 0) THEN
+        RETURN 0;
+    END;
+    LineAnimation__sinit := 1;
+    Animation__clinit();
+    RETURN 0;
+END LineAnimation__clinit;
+PROCEDURE LineAnimation__initFields(this : INTEGER64) : INTEGER64;
+BEGIN
+    LineAnimation__uset_newLine(this, jr_newArray2(2, 2));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    LineAnimation__uset_tempLine(this, jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0()));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    LineAnimation__uset_line(this, jr_newArray2(2, 2));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END LineAnimation__initFields;
+PROCEDURE LineAnimation__init_1(this : INTEGER64; p_basicColor : INTEGER64) : INTEGER64;
+VAR
+    l_basicColor : INTEGER64;
+BEGIN
+    l_basicColor := p_basicColor;
+    Animation__init_0(this);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    LineAnimation__initFields(this);
+    jm_setBasicColorP_1__hO(this, l_basicColor);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END LineAnimation__init_1;
+PROCEDURE LineAnimation__new_1(p_basicColor : INTEGER64) : INTEGER64;
+VAR
+    this : INTEGER64;
+BEGIN
+    LineAnimation__clinit();
+    this := jnew(jcid_LineAnimation, jsize_LineAnimation);
+    LineAnimation__init_1(this, p_basicColor);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN this;
+END LineAnimation__new_1;
+PROCEDURE LineAnimation__m_init_2__pII(this : INTEGER64; p_x : INTEGER64; p_y : INTEGER64) : INTEGER64;
+VAR
+    l_x : INTEGER64;
+    l_y : INTEGER64;
+BEGIN
+    l_x := p_x;
+    l_y := p_y;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(this), 0), 0, l_x);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(this), 0), 1, l_y);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(this), 1), 0, l_x);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(this), 1), 1, l_y);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    LineAnimation__uset_tempLine(this, LineAnimation__uget_line(this));
+    LineAnimation__uset_line(this, LineAnimation__uget_newLine(this));
+    LineAnimation__uset_newLine(this, LineAnimation__uget_tempLine(this));
+    RETURN 0;
+END LineAnimation__m_init_2__pII;
+PROCEDURE LineAnimation__m_setPosition_3__pIII(this : INTEGER64; p_x : INTEGER64; p_y : INTEGER64; p_z : INTEGER64) : INTEGER64;
+VAR
+    l_x : INTEGER64;
+    l_y : INTEGER64;
+    l_z : INTEGER64;
+BEGIN
+    l_x := p_x;
+    l_y := p_y;
+    l_z := p_z;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(this), 0), 0, jr_aget(jr_aget(LineAnimation__uget_line(this), 1), 0));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(this), 0), 1, jr_aget(jr_aget(LineAnimation__uget_line(this), 1), 1));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(this), 1), 0, l_x);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    jr_aset(jr_aget(LineAnimation__uget_newLine(this), 1), 1, l_y);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    LineAnimation__uset_tempLine(this, LineAnimation__uget_line(this));
+    LineAnimation__uset_line(this, LineAnimation__uget_newLine(this));
+    LineAnimation__uset_newLine(this, LineAnimation__uget_tempLine(this));
+    RETURN 0;
+END LineAnimation__m_setPosition_3__pIII;
+PROCEDURE LineAnimation__m_paintXY_3__pOII(this : INTEGER64; p_graphics : INTEGER64; p_x : INTEGER64; p_y : INTEGER64) : INTEGER64;
+VAR
+    l_graphics : INTEGER64;
+    l_x : INTEGER64;
+    l_y : INTEGER64;
+    l_currentLine : INTEGER64;
+BEGIN
+    l_graphics := p_graphics;
+    l_x := p_x;
+    l_y := p_y;
+    l_currentLine := LineAnimation__uget_line(this);
+    jm_setBasicColorP3_3__hOOI(LineAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    jm_drawLine_4__hUUUU(l_graphics, jr_aget(jr_aget(l_currentLine, 0), 0), jr_aget(jr_aget(l_currentLine, 0), 1), jr_aget(jr_aget(l_currentLine, 1), 0), jr_aget(jr_aget(l_currentLine, 1), 1));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END LineAnimation__m_paintXY_3__pOII;
+PROCEDURE LineAnimation__m_nextFrame_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN 0;
+END LineAnimation__m_nextFrame_0;
+PROCEDURE LineAnimation__m_getBasicColorP_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN Animation__m_getBasicColorP_0(this);
+    RETURN 0;
+END LineAnimation__m_getBasicColorP_0;
+PROCEDURE LineAnimation__m_setBasicColorP_1__pO(this : INTEGER64; p_basicColor : INTEGER64) : INTEGER64;
+VAR
+    l_basicColor : INTEGER64;
+BEGIN
+    l_basicColor := p_basicColor;
+    Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END LineAnimation__m_setBasicColorP_1__pO;
+

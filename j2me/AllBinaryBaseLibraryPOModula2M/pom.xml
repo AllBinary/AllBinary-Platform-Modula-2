@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMModula2</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMModula2</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryModula2M</module>
+        <module>../TempBaseJavaLibraryModula2M</module>
+        
+        <module>../../allbinary_src/LogModula2M</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcModula2M</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryModula2M</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryModula2M</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryModula2M</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryModula2M</module>
+
+        <module>../ExceptionHTMLJavaLibraryModula2M</module>
+        <module>../J2MEExceptionLibraryModula2M</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryModula2M</module>
+        <module>../J2MEUtilJavaLibraryModula2M</module>
+        <module>../J2MEColorJavaLibraryModula2M</module>
+        <module>../EventJ2MELibraryModula2M</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryModula2M</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryModula2M</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryModula2M</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryModula2M</module>-->
+        <module>../logging/LoggingNoneModula2M</module>
+        <module>../logging/LoggingJ2MEAllModula2M</module>
+        <module>../logging/LoggingJ2MEExceptionModula2M</module>
+        <!--<module>../logging/LoggingAndroidAllModula2M</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionModula2M</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryModula2M</module>
+        
+        <module>../lib/BaseMathLibraryModula2M</module>
+        <module>../lib/BasicMathLibraryModula2M</module>
+        
+        <module>../../allbinary_src/ThreadLibraryModula2M</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryModula2M</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryModula2M</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryModula2M</module>
+        <module>../time/TimeJavaLibraryModula2M</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryModula2M</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryModula2M</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryModula2M</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryModula2M</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryModula2M</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOModula2M</module>
+
+        <module>../lib/TrigBaseLibraryModula2M</module>
+
+    </modules>
+
+</project>
+

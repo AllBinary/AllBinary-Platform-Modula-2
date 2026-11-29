@@ -1,0 +1,171 @@
+(* *)
+(* * *)
+(* * AllBinary Open License Version 1 *)
+(* * Copyright (c) 2011 AllBinary *)
+(* *  *)
+(* * By agreeing to this license you and any business entity you represent are *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement. *)
+(* *  *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository. *)
+(* *  *)
+(* * Created By: Travis Berthelot *)
+(* *   *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage views.admin.user *)
+(* jclass AddValidationUserView extends HttpContextView implements ValidationComponentInterface *)
+(* jfield AddValidationUserView logUtil user *)
+VAR AddValidationUserView__sinit : INTEGER64 = 0;
+PROCEDURE AddValidationUserView__clinit() : INTEGER64;
+BEGIN
+    IF (AddValidationUserView__sinit # 0) THEN
+        RETURN 0;
+    END;
+    AddValidationUserView__sinit := 1;
+    HttpContextView__clinit();
+    RETURN 0;
+END AddValidationUserView__clinit;
+PROCEDURE AddValidationUserView__initFields(this : INTEGER64) : INTEGER64;
+BEGIN
+    AddValidationUserView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END AddValidationUserView__initFields;
+PROCEDURE AddValidationUserView__init_1(this : INTEGER64; p_transformInfoInterface : INTEGER64) : INTEGER64;
+VAR
+    l_transformInfoInterface : INTEGER64;
+BEGIN
+    l_transformInfoInterface := p_transformInfoInterface;
+    HttpContextView__init_1(this, l_transformInfoInterface);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    AddValidationUserView__initFields(this);
+    AddValidationUserView__uset_user(this, NewUserFactory__s_getInstance_1__hO(l_transformInfoInterface));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END AddValidationUserView__init_1;
+PROCEDURE AddValidationUserView__new_1(p_transformInfoInterface : INTEGER64) : INTEGER64;
+VAR
+    this : INTEGER64;
+BEGIN
+    AddValidationUserView__clinit();
+    this := jnew(jcid_AddValidationUserView, jsize_AddValidationUserView);
+    AddValidationUserView__init_1(this, p_transformInfoInterface);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN this;
+END AddValidationUserView__new_1;
+PROCEDURE AddValidationUserView__m_isValid_0(this : INTEGER64) : INTEGER64;
+VAR
+    l_e : INTEGER64;
+BEGIN
+    LOOP
+        IF jt(jb((jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this))) # 0))) THEN
+            IF jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) THEN
+                jm_putF_3__hSOS(AddValidationUserView__uget_logUtil(this), jr_str("User already in existance."), this, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this)));
+                IF (jexc # 0) THEN
+                    BREAK;
+                END;
+            END;
+            RETURN 0;
+        END;
+        IF jt(jb((jm_isValid_0(AddValidationUserView__uget_user(this)) = 0))) THEN
+            RETURN 0;
+        END;
+        RETURN 1;
+        BREAK;
+    END;
+    IF ((jexc # 0) AND (jr_catch(jcid_Exception))) THEN
+        l_e := jexc;
+        jexc := 0;
+        IF jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) THEN
+            jm_put_4__hSOSU(AddValidationUserView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this)), l_e);
+            IF (jexc # 0) THEN
+                RETURN 0;
+            END;
+        END;
+        RETURN 0;
+    END;
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END AddValidationUserView__m_isValid_0;
+PROCEDURE AddValidationUserView__m_validationInfo_0(this : INTEGER64) : INTEGER64;
+VAR
+    l_stringBuffer : INTEGER64;
+    l_e : INTEGER64;
+BEGIN
+    LOOP
+        l_stringBuffer := StringMaker__new_0();
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        IF jt(jb((jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this))) # 0))) THEN
+            IF jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) THEN
+                jm_putF_3__hSOS(AddValidationUserView__uget_logUtil(this), jr_str("User already exists"), this, jr_str("validationInfo()"));
+                IF (jexc # 0) THEN
+                    BREAK;
+                END;
+            END;
+            jm_append_1__hS(l_stringBuffer, jr_str("The User Name you selected is already in use.<br/>  Please select another User Name.<br />"));
+            IF (jexc # 0) THEN
+                BREAK;
+            END;
+        END;
+        IF jt(jb((jm_isValid_0(AddValidationUserView__uget_user(this)) = 0))) THEN
+            jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(AddValidationUserView__uget_user(this)));
+            IF (jexc # 0) THEN
+                BREAK;
+            END;
+        END;
+        RETURN jm_toString_0(l_stringBuffer);
+        BREAK;
+    END;
+    IF ((jexc # 0) AND (jr_catch(jcid_Exception))) THEN
+        l_e := jexc;
+        jexc := 0;
+        IF jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) THEN
+            jm_put_4__hSOSU(AddValidationUserView__uget_logUtil(this), jr_str("Failed to generate validation error info"), this, jr_str("validationInfo()"), l_e);
+            IF (jexc # 0) THEN
+                RETURN 0;
+            END;
+        END;
+        RETURN jr_str("Error Getting Validation Info");
+    END;
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END AddValidationUserView__m_validationInfo_0;
+PROCEDURE AddValidationUserView__m_toValidationInfoDoc_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN 0;
+    RETURN 0;
+END AddValidationUserView__m_toValidationInfoDoc_0;
+PROCEDURE AddValidationUserView__m_toValidationInfoNode_1__pO(this : INTEGER64; p_document : INTEGER64) : INTEGER64;
+VAR
+    l_document : INTEGER64;
+BEGIN
+    l_document := p_document;
+    RETURN 0;
+    RETURN 0;
+END AddValidationUserView__m_toValidationInfoNode_1__pO;
+PROCEDURE AddValidationUserView__m_view_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN jm_view_1__hO(ValidationOnlyTempUtil__s_getInstance_0(), this);
+    RETURN 0;
+END AddValidationUserView__m_view_0;
+PROCEDURE AddValidationUserView__m_getTransformInfoInterface_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN HttpContextView__m_getTransformInfoInterface_0(this);
+    RETURN 0;
+END AddValidationUserView__m_getTransformInfoInterface_0;
+

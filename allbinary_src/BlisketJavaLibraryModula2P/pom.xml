@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPModula2</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPModula2</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryModula2P</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryModula2M</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryModula2M</module>        
+
+        <module>../data/DataTableInterfacesModula2M</module>
+        
+        <module>../QueueJavaLibraryModula2M</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryModula2M</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryModula2M</module>
+
+        <module>../JavaUtilLibraryModula2M</module>
+        <module>../NullInitInfoJavaLibraryModula2M</module>        
+        <module>../InitInfoJavaLibraryModula2M</module>
+        <module>../PreLoaderHttpJavaLibraryModula2M</module>
+        
+        <module>../TagsBaseJavaLibraryModula2M</module>
+        <module>../CustomLoaderJavaLibraryModula2M</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryModula2M</module>
+        <module>../logic/data/file/FileJavaLibraryModula2M</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryModula2M</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryModula2M</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryModula2M</module>
+
+        <module>../VisualStyleJavaLibraryModula2M</module>
+
+        <module>../ConfigurationJavaLibraryModula2M</module>
+
+        <module>../VisualTransformBaseJavaLibraryModula2M</module>
+
+        <module>../CategoryBaseJavaLibraryModula2M</module>
+        <module>../CategoryJavaLibraryModula2M</module>
+
+        <module>../UserJavaLibraryModula2M</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryModula2M</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryModula2M</module>
+        <module>../PaymentGatewayJavaLibraryModula2M</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryModula2M</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryModula2M</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryModula2M</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryModula2M</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryModula2M</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryModula2M</module>
+        <module>../data/EntityOrderHistoryJavaLibraryModula2M</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryModula2M</module>
+        <module>../data/EntityVisualTransformJavaLibraryModula2M</module>
+        <module>../data/EntityUserJavaLibraryModula2M</module>
+        <module>../data/EntityWorkflowJavaLibraryModula2M</module>
+
+        <module>../SMTPConfigurationJavaLibraryModula2M</module>
+        <module>../SMTPBaseJavaLibraryModula2M</module>
+
+        <module>../VisualTransformJavaLibraryModula2M</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryModula2M</module>
+        <module>../GatewayJavaLibraryModula2M</module>
+        
+        <module>../WorkflowBaseJavaLibraryModula2M</module>
+        <module>../WorkflowJavaLibraryModula2M</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryModula2M</module>
+        <module>../BlisketPreVOJavaLibraryModula2M</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryModula2M</module>
+
+        <module>../UserCommerceJavaLibraryModula2M</module>
+
+        <module>../CustomizerValidatorsJavaLibraryModula2M</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryModula2M</module>
+        <module>../BlisketBaseJavaLibraryModula2M</module>
+
+        <module>../logging/LoggingGAEAllModula2M</module>
+        <module>../BlisketJavaLibraryModula2M</module>
+        
+    </modules>
+
+</project>
+

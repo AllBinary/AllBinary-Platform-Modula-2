@@ -1,0 +1,52 @@
+(* *)
+(* *  *)
+(* * AllBinary Open License Version 1  *)
+(* * Copyright (c) 2022 AllBinary  *)
+(* *   *)
+(* * By agreeing to this license you and any business entity you represent are  *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement.  *)
+(* *   *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from  *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository.  *)
+(* *   *)
+(* * Created By: Travis Berthelot  *)
+(* *    *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage org.allbinary.game.layer.behavior *)
+(* jclass GameLayerBehavior extends Object *)
+VAR GameLayerBehavior__sinit : INTEGER64 = 0;
+PROCEDURE GameLayerBehavior__clinit() : INTEGER64;
+BEGIN
+    IF (GameLayerBehavior__sinit # 0) THEN
+        RETURN 0;
+    END;
+    GameLayerBehavior__sinit := 1;
+    Object__clinit();
+    RETURN 0;
+END GameLayerBehavior__clinit;
+PROCEDURE GameLayerBehavior__initFields(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN 0;
+END GameLayerBehavior__initFields;
+PROCEDURE GameLayerBehavior__init_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    Object__init_0(this);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN GameLayerBehavior__initFields(this);
+END GameLayerBehavior__init_0;
+PROCEDURE GameLayerBehavior__new_0() : INTEGER64;
+VAR
+    this : INTEGER64;
+BEGIN
+    GameLayerBehavior__clinit();
+    this := jnew(jcid_GameLayerBehavior, jsize_GameLayerBehavior);
+    GameLayerBehavior__init_0(this);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN this;
+END GameLayerBehavior__new_0;
+

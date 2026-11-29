@@ -1,0 +1,292 @@
+(* *)
+(* * *)
+(* * AllBinary Open License Version 1 *)
+(* * Copyright (c) 2011 AllBinary *)
+(* *  *)
+(* * By agreeing to this license you and any business entity you represent are *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement. *)
+(* *  *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository. *)
+(* *  *)
+(* * Created By: Travis Berthelot *)
+(* *   *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage org.allbinary.game.input *)
+(* jclass PreGameSelectionGameInputProcessor extends Processor implements GameInputProcessorInterface PlayerGameInputCompositeInterface *)
+(* jfield PreGameSelectionGameInputProcessor logUtil gameCanvas preGameSelectorPaintable inputTimeHelper nextGameState playerGameInput lockedIndex abRunnable *)
+VAR PreGameSelectionGameInputProcessor__sinit : INTEGER64 = 0;
+PROCEDURE PreGameSelectionGameInputProcessor__clinit() : INTEGER64;
+BEGIN
+    IF (PreGameSelectionGameInputProcessor__sinit # 0) THEN
+        RETURN 0;
+    END;
+    PreGameSelectionGameInputProcessor__sinit := 1;
+    Processor__clinit();
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__clinit;
+PROCEDURE PreGameSelectionGameInputProcessor__initFields(this : INTEGER64) : INTEGER64;
+BEGIN
+    PreGameSelectionGameInputProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    PreGameSelectionGameInputProcessor__uset_inputTimeHelper(this, TimeDelayHelper__new_1(650));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    PreGameSelectionGameInputProcessor__uset_abRunnable(this, PreGameSelectionRunnable__new_2(this, this));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__initFields;
+PROCEDURE PreGameSelectionGameInputProcessor__init_4(this : INTEGER64; p_gameCanvas : INTEGER64; p_preGameSelectorPaintable : INTEGER64; p_nextGameState : INTEGER64; p_lockedIndex : INTEGER64) : INTEGER64;
+VAR
+    l_gameCanvas : INTEGER64;
+    l_preGameSelectorPaintable : INTEGER64;
+    l_nextGameState : INTEGER64;
+    l_lockedIndex : INTEGER64;
+BEGIN
+    l_gameCanvas := p_gameCanvas;
+    l_preGameSelectorPaintable := p_preGameSelectorPaintable;
+    l_nextGameState := p_nextGameState;
+    l_lockedIndex := p_lockedIndex;
+    Processor__init_0(this);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    PreGameSelectionGameInputProcessor__initFields(this);
+    PreGameSelectionGameInputProcessor__uset_gameCanvas(this, l_gameCanvas);
+    PreGameSelectionGameInputProcessor__uset_preGameSelectorPaintable(this, l_preGameSelectorPaintable);
+    PreGameSelectionGameInputProcessor__uset_nextGameState(this, l_nextGameState);
+    PreGameSelectionGameInputProcessor__uset_playerGameInput(this, GameInputProcessorComposite__new_2(jr_str("Pre Game Selection"), this));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    PreGameSelectionGameInputProcessor__uset_lockedIndex(this, l_lockedIndex);
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__init_4;
+PROCEDURE PreGameSelectionGameInputProcessor__new_4(p_gameCanvas : INTEGER64; p_preGameSelectorPaintable : INTEGER64; p_nextGameState : INTEGER64; p_lockedIndex : INTEGER64) : INTEGER64;
+VAR
+    this : INTEGER64;
+BEGIN
+    PreGameSelectionGameInputProcessor__clinit();
+    this := jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor);
+    PreGameSelectionGameInputProcessor__init_4(this, p_gameCanvas, p_preGameSelectorPaintable, p_nextGameState, p_lockedIndex);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN this;
+END PreGameSelectionGameInputProcessor__new_4;
+PROCEDURE PreGameSelectionGameInputProcessor__m_process_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    jm_update_0(jm_getPlayerGameInput_0(this));
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__m_process_0;
+PROCEDURE PreGameSelectionGameInputProcessor__m_onInput_1__pO(this : INTEGER64; p_list : INTEGER64) : INTEGER64;
+VAR
+    l_list : INTEGER64;
+    l_size : INTEGER64;
+    l_index : INTEGER64;
+    jfirst_N85179 : BOOLEAN;
+    l_anyType : INTEGER64;
+    l_key : INTEGER64;
+    l_selectedIndex : INTEGER64;
+BEGIN
+    l_list := p_list;
+    l_size := jm_size_0(l_list);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    l_index := 0;
+    jfirst_N85179 := TRUE;
+    LOOP
+        IF (NOT jfirst_N85179) THEN
+            l_index := ji((l_index + 1));
+        END;
+        jfirst_N85179 := FALSE;
+        IF (NOT jt(jb((l_index < l_size)))) THEN
+            BREAK;
+        END;
+        l_anyType := jm_get_1__hI(l_list, l_index);
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        IF jt(jb((jt(jb((jt(jb((jt(jb((l_key = Canvas__sget_LEFT()))) OR jt(jb((l_key = Canvas__sget_RIGHT())))))) OR jt(jb((l_key = Canvas__sget_UP())))))) OR jt(jb((l_key = Canvas__sget_DOWN())))))) THEN
+            IF jt(jm_isTimeTNT_0(PreGameSelectionGameInputProcessor__uget_inputTimeHelper(this))) THEN
+                jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+                IF (jexc # 0) THEN
+                    BREAK;
+                END;
+                jm_processInputKey_1__hI(jm_getPreGameSelectionForm_0(jm_getPreGameSelectorPaintable_0(this)), l_key);
+                IF (jexc # 0) THEN
+                    BREAK;
+                END;
+                BREAK;
+            END;
+        ELSIF jt(jb((l_key = Canvas__sget_KEY_NUM0()))) THEN
+            l_selectedIndex := jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable(this)));
+            IF (jexc # 0) THEN
+                BREAK;
+            END;
+            IF jt(jb((jt(jb((l_selectedIndex < PreGameSelectionGameInputProcessor__uget_lockedIndex(this)))) OR jt(jnot(jm_isLocked_0(LockedUtil__s_getInstance_0())))))) THEN
+                IF jt(jnot(jm_isRunning_0(PreGameSelectionGameInputProcessor__uget_abRunnable(this)))) THEN
+                    jm_setRunning_1__hZ(PreGameSelectionGameInputProcessor__uget_abRunnable(this), 1);
+                    IF (jexc # 0) THEN
+                        BREAK;
+                    END;
+                    jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this));
+                    IF (jexc # 0) THEN
+                        BREAK;
+                    END;
+                END;
+                BREAK;
+            ELSE
+                jm_fire_0(LockedFeatureNotificationUtil__s_getInstance_0());
+                IF (jexc # 0) THEN
+                    BREAK;
+                END;
+            END;
+        END;
+    END;
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    jm_clear_0(l_list);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__m_onInput_1__pO;
+PROCEDURE PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable(this);
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0;
+PROCEDURE PreGameSelectionGameInputProcessor__m_processInput_1__pO(this : INTEGER64; p_layerManager : INTEGER64) : INTEGER64;
+VAR
+    l_layerManager : INTEGER64;
+BEGIN
+    l_layerManager := p_layerManager;
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__m_processInput_1__pO;
+PROCEDURE PreGameSelectionGameInputProcessor__m_initInputProcessors_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__m_initInputProcessors_0;
+PROCEDURE PreGameSelectionGameInputProcessor__m_getName_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN jm_toString_0(this);
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__m_getName_0;
+PROCEDURE PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN PreGameSelectionGameInputProcessor__uget_playerGameInput(this);
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0;
+(* jclass PreGameSelectionRunnable extends Processor *)
+(* jfield PreGameSelectionRunnable jouter inputProcessor *)
+(* jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor *)
+VAR PreGameSelectionRunnable__sinit : INTEGER64 = 0;
+PROCEDURE PreGameSelectionRunnable__clinit() : INTEGER64;
+BEGIN
+    IF (PreGameSelectionRunnable__sinit # 0) THEN
+        RETURN 0;
+    END;
+    PreGameSelectionRunnable__sinit := 1;
+    Processor__clinit();
+    RETURN 0;
+END PreGameSelectionRunnable__clinit;
+PROCEDURE PreGameSelectionRunnable__initFields(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN 0;
+END PreGameSelectionRunnable__initFields;
+PROCEDURE PreGameSelectionGameInputProcessor__init_1(this : INTEGER64; p_inputProcessor : INTEGER64) : INTEGER64;
+VAR
+    l_inputProcessor : INTEGER64;
+BEGIN
+    l_inputProcessor := p_inputProcessor;
+    Processor__init_0(this);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    PreGameSelectionGameInputProcessor__initFields(this);
+    PreGameSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor);
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__init_1;
+PROCEDURE PreGameSelectionGameInputProcessor__new_1(p_inputProcessor : INTEGER64) : INTEGER64;
+VAR
+    this : INTEGER64;
+BEGIN
+    PreGameSelectionGameInputProcessor__clinit();
+    this := jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor);
+    PreGameSelectionGameInputProcessor__init_1(this, p_inputProcessor);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN this;
+END PreGameSelectionGameInputProcessor__new_1;
+PROCEDURE PreGameSelectionGameInputProcessor__m_run_0(this : INTEGER64) : INTEGER64;
+VAR
+    l_e : INTEGER64;
+    l_logUtil : INTEGER64;
+    l_commonStrings : INTEGER64;
+BEGIN
+    LOOP
+        jm_setRunning_1__hZ(this, 1);
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)));
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(this)));
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        jm_setRunning_1__hZ(this, 0);
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        BREAK;
+    END;
+    IF ((jexc # 0) AND (jr_catch(jcid_Exception))) THEN
+        l_e := jexc;
+        jexc := 0;
+        jm_setRunning_1__hZ(this, 0);
+        IF (jexc # 0) THEN
+            RETURN 0;
+        END;
+        l_logUtil := LogUtil__s_getInstance_0();
+        IF (jexc # 0) THEN
+            RETURN 0;
+        END;
+        l_commonStrings := CommonStrings__s_getInstance_0();
+        IF (jexc # 0) THEN
+            RETURN 0;
+        END;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        IF (jexc # 0) THEN
+            RETURN 0;
+        END;
+    END;
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN 0;
+END PreGameSelectionGameInputProcessor__m_run_0;
+

@@ -1,0 +1,68 @@
+(* *)
+(* * *)
+(* * AllBinary Open License Version 1 *)
+(* * Copyright (c) 2011 AllBinary *)
+(* *  *)
+(* * By agreeing to this license you and any business entity you represent are *)
+(* * legally bound to the AllBinary Open License Version 1 legal agreement. *)
+(* *  *)
+(* * You may obtain the AllBinary Open License Version 1 legal agreement from *)
+(* * AllBinary or the root directory of AllBinary's AllBinary Platform repository. *)
+(* *  *)
+(* * Created By: Travis Berthelot *)
+(* *   *)
+(*  *)
+(* Generated Code Do Not Modify *)
+(* jpackage org.allbinary.data.tree.dom *)
+(* jclass ToDomHelper extends Object *)
+VAR ToDomHelper__sinit : INTEGER64 = 0;
+PROCEDURE ToDomHelper__clinit() : INTEGER64;
+BEGIN
+    IF (ToDomHelper__sinit # 0) THEN
+        RETURN 0;
+    END;
+    ToDomHelper__sinit := 1;
+    Object__clinit();
+    RETURN 0;
+END ToDomHelper__clinit;
+PROCEDURE ToDomHelper__initFields(this : INTEGER64) : INTEGER64;
+BEGIN
+    RETURN 0;
+END ToDomHelper__initFields;
+PROCEDURE ToDomHelper__init_0(this : INTEGER64) : INTEGER64;
+BEGIN
+    Object__init_0(this);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    ToDomHelper__initFields(this);
+    RETURN 0;
+END ToDomHelper__init_0;
+PROCEDURE ToDomHelper__new_0() : INTEGER64;
+VAR
+    this : INTEGER64;
+BEGIN
+    ToDomHelper__clinit();
+    this := jnew(jcid_ToDomHelper, jsize_ToDomHelper);
+    ToDomHelper__init_0(this);
+    IF (jexc # 0) THEN
+        RETURN 0;
+    END;
+    RETURN this;
+END ToDomHelper__new_0;
+PROCEDURE ToDomHelper__s_convertNull_1__pS(p_value : INTEGER64) : INTEGER64;
+VAR
+    l_value : INTEGER64;
+BEGIN
+    ToDomHelper__clinit();
+    l_value := p_value;
+    IF jt(jb((l_value = 0))) THEN
+        l_value := jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+        IF (jexc # 0) THEN
+            RETURN 0;
+        END;
+    END;
+    RETURN l_value;
+    RETURN 0;
+END ToDomHelper__s_convertNull_1__pS;
+
