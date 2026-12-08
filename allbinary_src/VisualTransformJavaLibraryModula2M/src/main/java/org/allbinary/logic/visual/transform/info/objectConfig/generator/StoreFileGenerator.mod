@@ -83,7 +83,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_fileName := jm_get_1__hU(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()));
+    l_fileName := jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

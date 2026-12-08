@@ -1,15 +1,22 @@
 #!/usr/bin/env bash
 
-# Compiles the Modula-2 files the Modula-2 converter generated with ADW Modula-2 (m2amd64). The Modula-2 files are the Goose
-# converter's output translated to Modula-2 declarations, so a project is one program like Goose: the hand written runtime,
+# Compiles the Modula-2 files the Modula-2 converter generated with ADW Modula-2 (m2amd64). The Modula-2 files are written
+# by Modula-2's own converter (converter/modula2, JavaAsXmlToModula2.xsl; until ownconv b28 the Goose converter's output
+# translated by GooseToModula2Translator), so a project is one program like Goose: the hand written runtime,
 # the Modula-2 sources of the dependencies (META-INF/modula2/src of their jars) and this project are copied to one tree and
 # Modula2ProgramGenerator writes the program: JConst.def (class ids), library modules jpart<N>.def/.mod (the runtime,
 # every file, method dispatchers, field accessors, and stubs for classes of dependencies Maven does not add, which are
 # reported; at most 1800 procedures each since ADW allows about 2048 in a module) and the main module jprogram.mod. The
 # definition modules hold only procedure headings, variables and types of pervasive types, so they import nothing and
 # Java's class cycles never become definition module cycles; the implementation modules import each other with ADW's
-# FROM jpartN IMPORT *. Every module is compiled by m2amd64 (no executable is linked, like the other planned languages'
-# checks).
+# FROM jpartN IMPORT *. Every module is compiled by m2amd64.
+# Tier 3 (2026-12-08, Ink/Nushell/Zsh/GNU Awk precedent): Modula2ProgramGenerator -clinits makes the main module run every
+# static initializer (classes in id order) after the file initializations; the objects are linked with sblink (console
+# program, 256 MB stack reserve) and jprogram.exe is run. A static initializer that leaves a Java exception prints
+# "Modula-2 static initializer X__clinit left exception E (reset)" on standard error and is not a failure; the run must
+# exit 0 and print "Modula-2 static initializers run: N (K left an exception)" and "Modula-2 program initialized", else
+# "Modula-2 static initializer run failed" fails the module. No game is started. MODULA2_RUN_SECONDS caps the run (1800).
+# The run output is <object>/run.out.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -107,7 +114,7 @@ short_tree="$(mktemp -d /tmp/m2XXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.mod)" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx2g "$generator" . jprogram.mod -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^\(\* j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.mod' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -151,6 +158,39 @@ echo "Modula-2 modules compiled: $modules, warnings: ${warnings:-0}"
 # does not have) or a member the program does not have was stubbed: the module fails so the dependency is added
 stubbed="$(echo "$generated" | grep -c -E '^Modula-2 (missing class|unresolved):')"
 errors=$((errors + stubbed))
+# Tier 3: link the objects (jmodules.txt order) and run every static initializer
+run_status="not run"
+if [ "$errors" = "0" ] && [ -f jprogram.obj ]; then
+    linker="$(dirname "$compiler")/sblink.exe"
+    libraries="$(cygpath -w "$(dirname "$compiler")")"
+    objects=()
+    while read -r module; do
+        case "$module" in
+            *.mod) objects+=("${module%.*}.obj") ;;
+        esac
+    done < jmodules.txt
+    "$linker" -EXETYPE:windows -MACHINE:amd64 -SUBSYSTEM:console -STACK:268435456,1048576 -OUT:jprogram.exe "${objects[@]}" \
+        "$libraries\\rtl-win-amd64.lib" "$libraries\\win64api.lib" < /dev/null > link.out 2>&1
+    link_status=$?
+    cp link.out "$object_dir/"
+    if [ "$link_status" != "0" ] || [ ! -f jprogram.exe ]; then
+        errors=$((errors + 1))
+        tail -20 link.out
+        echo "Modula-2: link failed (sblink exit $link_status)"
+    else
+        timeout "${MODULA2_RUN_SECONDS:-1800}" ./jprogram.exe > run.out 2> run.err < /dev/null
+        run_status=$?
+        output="$(cat run.out run.err 2>/dev/null | tr -d '\r')"
+        cat run.out run.err > "$object_dir/run.out" 2>/dev/null
+        # every static initializer line (the reset lines and the count line) in full, the rest as its tail
+        echo "$output" | grep -E '^Modula-2 static initializer'
+        echo "$output" | grep -v -E '^Modula-2 static initializer' | tail -60
+        if [ "$run_status" != "0" ] || ! echo "$output" | grep -q '^Modula-2 program initialized$' || ! echo "$output" | grep -q -E '^Modula-2 static initializers run: [0-9]+ \([0-9]+ left an exception\)$'; then
+            errors=$((errors + 1))
+            echo "Modula-2 static initializer run failed: $artifact (exit $run_status)"
+        fi
+    fi
+fi
 if [ "$errors" = "0" ] && [ -f jprogram.obj ]; then
     echo "Modula-2 compiled: $artifact"
     exit 0

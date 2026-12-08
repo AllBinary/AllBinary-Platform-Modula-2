@@ -73,7 +73,7 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jb((jm_getStoreName_0(this) = 0))) THEN
-        jm_setStoreName_1__hO(this, jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+        jm_setStoreName_1__hO(this, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -176,7 +176,7 @@ VAR
     l_value : INTEGER64;
 BEGIN
     l_value := p_value;
-    jm_setAttribute_2__hUS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
+    jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -219,7 +219,7 @@ BEGIN
 END WeblisketSession__m_getTimeout_0;
 PROCEDURE WeblisketSession__m_getStoreName_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    RETURN jm_getAttribute_1__hU(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    RETURN jm_getAttribute_1__hS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
     RETURN 0;
 END WeblisketSession__m_getStoreName_0;
 PROCEDURE WeblisketSession__m_getRole_0(this : INTEGER64) : INTEGER64;

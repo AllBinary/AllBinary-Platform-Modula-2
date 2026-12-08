@@ -189,7 +189,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                IF jt(jb((jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0))) THEN
+                IF jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0))) THEN
                     l_output := jm_viewCategory_0(this);
                     IF (jexc # 0) THEN
                         BREAK;
@@ -200,7 +200,7 @@ BEGIN
                             BREAK;
                         END;
                     END;
-                ELSIF jt(jb((jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0))) THEN
+                ELSIF jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0))) THEN
                     l_output := jm_viewCategories_0(this);
                     IF (jexc # 0) THEN
                         BREAK;

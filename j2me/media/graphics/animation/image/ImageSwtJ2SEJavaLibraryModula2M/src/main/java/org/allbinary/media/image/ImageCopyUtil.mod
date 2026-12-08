@@ -478,15 +478,15 @@ VAR
     l_width : INTEGER64;
     l_height : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N91542 : BOOLEAN;
+    jfirst_N91548 : BOOLEAN;
     l_index : INTEGER64;
-    jfirst_N91692 : BOOLEAN;
+    jfirst_N91698 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N91700 : BOOLEAN;
+    jfirst_N91706 : BOOLEAN;
     l_originalImmutableImage : INTEGER64;
-    jfirst_N90388 : BOOLEAN;
-    jfirst_N90538 : BOOLEAN;
-    jfirst_N90546 : BOOLEAN;
+    jfirst_N90394 : BOOLEAN;
+    jfirst_N90544 : BOOLEAN;
+    jfirst_N90552 : BOOLEAN;
 BEGIN
     l_originalImage := p_originalImage;
     l_canvasScale := p_canvasScale;
@@ -549,12 +549,12 @@ BEGIN
             RETURN 0;
         END;
         l_i := 0;
-        jfirst_N91542 := TRUE;
+        jfirst_N91548 := TRUE;
         LOOP
-            IF (NOT jfirst_N91542) THEN
+            IF (NOT jfirst_N91548) THEN
                 l_i := ji((l_i + 1));
             END;
-            jfirst_N91542 := FALSE;
+            jfirst_N91548 := FALSE;
             IF (NOT jt(jb((l_i < l_height)))) THEN
                 BREAK;
             END;
@@ -567,22 +567,22 @@ BEGIN
             RETURN 0;
         END;
         l_index := l_halfWidthDelta;
-        jfirst_N91692 := TRUE;
+        jfirst_N91698 := TRUE;
         LOOP
-            IF (NOT jfirst_N91692) THEN
+            IF (NOT jfirst_N91698) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N91692 := FALSE;
+            jfirst_N91698 := FALSE;
             IF (NOT jt(jb((l_index < l_width)))) THEN
                 BREAK;
             END;
             l_index2 := l_halfHeightDelta;
-            jfirst_N91700 := TRUE;
+            jfirst_N91706 := TRUE;
             LOOP
-                IF (NOT jfirst_N91700) THEN
+                IF (NOT jfirst_N91706) THEN
                     l_index2 := ji((l_index2 + 1));
                 END;
-                jfirst_N91700 := FALSE;
+                jfirst_N91706 := FALSE;
                 IF (NOT jt(jb((l_index2 < l_height)))) THEN
                     BREAK;
                 END;
@@ -634,12 +634,12 @@ BEGIN
             RETURN 0;
         END;
         l_i := 0;
-        jfirst_N90388 := TRUE;
+        jfirst_N90394 := TRUE;
         LOOP
-            IF (NOT jfirst_N90388) THEN
+            IF (NOT jfirst_N90394) THEN
                 l_i := ji((l_i + 1));
             END;
-            jfirst_N90388 := FALSE;
+            jfirst_N90394 := FALSE;
             IF (NOT jt(jb((l_i < l_height)))) THEN
                 BREAK;
             END;
@@ -652,22 +652,22 @@ BEGIN
             RETURN 0;
         END;
         l_index := l_halfWidthDelta;
-        jfirst_N90538 := TRUE;
+        jfirst_N90544 := TRUE;
         LOOP
-            IF (NOT jfirst_N90538) THEN
+            IF (NOT jfirst_N90544) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N90538 := FALSE;
+            jfirst_N90544 := FALSE;
             IF (NOT jt(jb((l_index < l_width)))) THEN
                 BREAK;
             END;
             l_index2 := l_halfHeightDelta;
-            jfirst_N90546 := TRUE;
+            jfirst_N90552 := TRUE;
             LOOP
-                IF (NOT jfirst_N90546) THEN
+                IF (NOT jfirst_N90552) THEN
                     l_index2 := ji((l_index2 + 1));
                 END;
-                jfirst_N90546 := FALSE;
+                jfirst_N90552 := FALSE;
                 IF (NOT jt(jb((l_index2 < l_height)))) THEN
                     BREAK;
                 END;

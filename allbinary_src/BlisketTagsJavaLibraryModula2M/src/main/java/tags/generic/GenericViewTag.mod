@@ -79,7 +79,7 @@ VAR
 BEGIN
     l_value := p_value;
     GenericViewTag__uset_file(this, l_value);
-    jm_put_2__hUS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this));
+    jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -53,7 +53,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_storeName := jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    l_storeName := jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -205,7 +205,7 @@ VAR
     l_metaValidation : INTEGER64;
 BEGIN
     l_document := p_document;
-    l_node := jm_createElement_1__hU(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
+    l_node := jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

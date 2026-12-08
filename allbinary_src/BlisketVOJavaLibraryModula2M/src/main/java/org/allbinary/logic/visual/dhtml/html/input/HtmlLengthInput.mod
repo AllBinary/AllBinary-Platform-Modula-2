@@ -79,7 +79,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), jr_alen(this));
+    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_length(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -97,7 +97,7 @@ BEGIN
     END;
     IF jt(jb((jt(jb((jt(jb((l_type = 0))) OR jt(jb((jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) = 0)))))) OR jt(jm_isChild_0(l_transformInfoInterface))))) THEN
         RETURN BasicGenerator__new_0();
-    ELSIF jt(jb((jm_compareTo_1__hU(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0))) THEN
+    ELSIF jt(jb((jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0))) THEN
         RETURN StoreFileGenerator__new_1(l_transformInfoInterface);
     ELSE
         jthrow(Exception__new_1(jr_str("No Such TransformInfoObjectConfigGenerator Type")));
