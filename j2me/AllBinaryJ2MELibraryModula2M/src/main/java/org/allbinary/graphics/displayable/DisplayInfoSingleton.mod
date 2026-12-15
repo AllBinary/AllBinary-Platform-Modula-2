@@ -181,7 +181,7 @@ PROCEDURE DisplayInfoSingleton__init_0(this : INTEGER64) : INTEGER64;
 VAR
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N78942 : BOOLEAN;
+    jfirst_N69628 : BOOLEAN;
 BEGIN
     Object__init_0(this);
     IF (jexc # 0) THEN
@@ -190,12 +190,12 @@ BEGIN
     DisplayInfoSingleton__initFields(this);
     l_size := jr_alen(DisplayInfoSingleton__uget_last(this));
     l_index := 0;
-    jfirst_N78942 := TRUE;
+    jfirst_N69628 := TRUE;
     LOOP
-        IF (NOT jfirst_N78942) THEN
+        IF (NOT jfirst_N69628) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N78942 := FALSE;
+        jfirst_N69628 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -547,7 +547,7 @@ BEGIN
     END;
     RETURN 0;
 END DisplayInfoSingleton__m_processForced_0;
-PROCEDURE DisplayInfoSingleton__m_update_2__pOS(this : INTEGER64; p_displayable : INTEGER64; p_reason : INTEGER64) : INTEGER64;
+PROCEDURE DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(this : INTEGER64; p_displayable : INTEGER64; p_reason : INTEGER64) : INTEGER64;
 VAR
     l_displayable : INTEGER64;
     l_reason : INTEGER64;
@@ -718,7 +718,7 @@ BEGIN
         END;
     END;
     RETURN 0;
-END DisplayInfoSingleton__m_update_2__pOS;
+END DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String;
 PROCEDURE DisplayInfoSingleton__m_toString_0(this : INTEGER64) : INTEGER64;
 VAR
     l_stringBuffer : INTEGER64;
@@ -730,7 +730,7 @@ BEGIN
     RETURN jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     RETURN 0;
 END DisplayInfoSingleton__m_toString_0;
-PROCEDURE DisplayInfoSingleton__m_toStringAppend_1__pO(this : INTEGER64; p_stringBuffer : INTEGER64) : INTEGER64;
+PROCEDURE DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this : INTEGER64; p_stringBuffer : INTEGER64) : INTEGER64;
 VAR
     l_stringBuffer : INTEGER64;
     PROCEDURE jif1() : INTEGER64;
@@ -839,13 +839,13 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1(l_stringBuffer, jr_strOf(jif1()));
+    jm_append_1__hO(l_stringBuffer, jif1());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN jm_toString_0(l_stringBuffer);
     RETURN 0;
-END DisplayInfoSingleton__m_toStringAppend_1__pO;
+END DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker;
 PROCEDURE DisplayInfoSingleton__m_getTop_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN DisplayInfoSingleton__uget_top(this);
@@ -921,14 +921,14 @@ BEGIN
     END;
     RETURN 0;
 END DisplayInfoSingleton__m_setCustom_2__pII;
-PROCEDURE DisplayInfoSingleton__m_setScalableListener_1__pO(this : INTEGER64; p_scalableListener : INTEGER64) : INTEGER64;
+PROCEDURE DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(this : INTEGER64; p_scalableListener : INTEGER64) : INTEGER64;
 VAR
     l_scalableListener : INTEGER64;
 BEGIN
     l_scalableListener := p_scalableListener;
     DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener);
     RETURN 0;
-END DisplayInfoSingleton__m_setScalableListener_1__pO;
+END DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable;
 PROCEDURE DisplayInfoSingleton__m_getScalableListener_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN DisplayInfoSingleton__uget_scalableListener(this);

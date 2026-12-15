@@ -405,7 +405,7 @@ BEGIN
     END;
     RETURN this;
 END AllBinaryGameCanvas__new_5;
-PROCEDURE AllBinaryGameCanvas__m_updateMeasurement_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
     l_font : INTEGER64;
@@ -472,7 +472,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_updateMeasurement_1__pO;
+END AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics;
 PROCEDURE AllBinaryGameCanvas__m_getInGameMenuBehavior_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN InGameMenuBehavior__s_getInstance_0();
@@ -493,18 +493,18 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_setCurrentThread_0;
-PROCEDURE AllBinaryGameCanvas__m_onEvent_1__pO(this : INTEGER64; p_eventObject : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this : INTEGER64; p_eventObject : INTEGER64) : INTEGER64;
 VAR
     l_eventObject : INTEGER64;
 BEGIN
     l_eventObject := p_eventObject;
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    ForcedLogUtil__s_log_2__hUO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_onEvent_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(this : INTEGER64; p_displayChangeEvent : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject;
+PROCEDURE AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this : INTEGER64; p_displayChangeEvent : INTEGER64) : INTEGER64;
 VAR
     l_displayChangeEvent : INTEGER64;
     l_e : INTEGER64;
@@ -534,8 +534,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(this : INTEGER64; p_displayChangeEvent : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent;
+PROCEDURE AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent(this : INTEGER64; p_displayChangeEvent : INTEGER64) : INTEGER64;
 VAR
     l_displayChangeEvent : INTEGER64;
     l_formType : INTEGER64;
@@ -555,14 +555,14 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jb((AllBinaryGameCanvas__uget_currentTouchInputFactory(this) # NoButtonsTouchInputFactory__s_getInstance_0()))) THEN
-        jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)));
+        jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     END;
     AllBinaryGameCanvas__uset_myFontProcessor(this, AllBinaryGameCanvas__uget_updateMyFontProcessor(this));
     RETURN 0;
-END AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO;
+END AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent;
 PROCEDURE AllBinaryGameCanvas__m_processSleep_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RunnableCanvas__m_processSleep_0(this);
@@ -671,7 +671,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setMenuForm_1__hU(this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 25, 0, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))));
+    jm_setMenuForm_1__hU(this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 25, 0, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -739,7 +739,7 @@ VAR
     l_items : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N112531 : BOOLEAN;
+    jfirst_N87079 : BOOLEAN;
     l_formType : INTEGER64;
     l_rectangle : INTEGER64;
 BEGIN
@@ -765,16 +765,16 @@ BEGIN
     END;
     l_size := jr_alen(l_items);
     l_index := 0;
-    jfirst_N112531 := TRUE;
+    jfirst_N87079 := TRUE;
     LOOP
-        IF (NOT jfirst_N112531) THEN
+        IF (NOT jfirst_N87079) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N112531 := FALSE;
+        jfirst_N87079 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        jm_append_1(l_scrollSelectionForm, jr_strOf(jr_aget(l_items, l_index)));
+        jm_append_1__hO(l_scrollSelectionForm, jr_aget(l_items, l_index));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -810,7 +810,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -838,7 +838,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -982,7 +982,7 @@ BEGIN
 END AllBinaryGameCanvas__m_close_0;
 PROCEDURE AllBinaryGameCanvas__m_processorInit_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_setMainStateProcessor_1__hU(this, Processor__s_getInstance_0());
+    jm_setMainStateProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -1008,7 +1008,7 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_initSpecialPaint_0;
-PROCEDURE AllBinaryGameCanvas__m_init_2__pOZ(this : INTEGER64; p_gameLayerManager : INTEGER64; p_buffered : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean(this : INTEGER64; p_gameLayerManager : INTEGER64; p_buffered : INTEGER64) : INTEGER64;
 VAR
     l_gameLayerManager : INTEGER64;
     l_buffered : INTEGER64;
@@ -1041,7 +1041,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jm_setGameInputProcessor_1__hU(this, Processor__s_getInstance_0());
+    jm_setGameInputProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -1070,7 +1070,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setEndGameProcessor_1__hU(this, Processor__s_getInstance_0());
+    jm_setEndGameProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -1086,11 +1086,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setEndGamePaintable_1__hU(this, NullPaintable__s_getInstance_0());
+    jm_setEndGamePaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setIntermissionPaintable_1__hU(this, NullPaintable__s_getInstance_0());
+    jm_setIntermissionPaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -1099,7 +1099,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_init_2__pOZ;
+END AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean;
 PROCEDURE AllBinaryGameCanvas__m_notifyIntermission_1__pZ(this : INTEGER64; p_enable : INTEGER64) : INTEGER64;
 VAR
     l_enable : INTEGER64;
@@ -1119,7 +1119,7 @@ BEGIN
             RETURN 0;
         END;
     ELSE
-        jm_setIntermissionPaintable_1__hU(this, NullPaintable__s_getInstance_0());
+        jm_setIntermissionPaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0());
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -1134,7 +1134,7 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_mediaInit_0;
-PROCEDURE AllBinaryGameCanvas__m_initConfigurable_1__pO(this : INTEGER64; p_abeClientInformation : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface(this : INTEGER64; p_abeClientInformation : INTEGER64) : INTEGER64;
 VAR
     l_abeClientInformation : INTEGER64;
     l_progressCanvas : INTEGER64;
@@ -1170,7 +1170,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str("Sound Changing To: ")), jm_isFeature_1__hU(l_features, jgetf_SOUND(l_gameFeatureFactory)))), this, jr_str("initConfigurable"));
+        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str("Sound Changing To: ")), jm_isFeature_1__hU(l_features, jgetf_SOUND(l_gameFeatureFactory)))), this, jr_str("initConfigurable"));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -1210,8 +1210,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_initConfigurable_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_initApp_1__pO(this : INTEGER64; p_abeClientInformation : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface;
+PROCEDURE AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this : INTEGER64; p_abeClientInformation : INTEGER64) : INTEGER64;
 VAR
     l_abeClientInformation : INTEGER64;
 BEGIN
@@ -1237,7 +1237,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_initApp_1__pO;
+END AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface;
 PROCEDURE AllBinaryGameCanvas__m_initTouch_0(this : INTEGER64) : INTEGER64;
 VAR
     l_gameInitializedEvent : INTEGER64;
@@ -1273,24 +1273,24 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_initTouch_0;
-PROCEDURE AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO(this : INTEGER64; p_nextTouchInput : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput(this : INTEGER64; p_nextTouchInput : INTEGER64) : INTEGER64;
 VAR
     l_nextTouchInput : INTEGER64;
 BEGIN
     l_nextTouchInput := p_nextTouchInput;
     IF jt(jb((l_nextTouchInput # AllBinaryGameCanvas__uget_currentTouchInputFactory(this)))) THEN
         AllBinaryGameCanvas__uset_currentTouchInputFactory(this, l_nextTouchInput);
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)), this, jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(AllBinaryGameCanvas__uget_gameInputStrings(this)));
+        PreLogUtil__s_put_3__hSOU(jm_toString_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)), this, jgetf_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(AllBinaryGameCanvas__uget_gameInputStrings(this)));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)));
+        jm_toggle_2__hZU__xboolean_BasicArrayList(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this)));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO;
+END AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput;
 PROCEDURE AllBinaryGameCanvas__m_updateTouch_0(this : INTEGER64) : INTEGER64;
 BEGIN
     jm_updateTouch_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this);
@@ -1309,7 +1309,7 @@ BEGIN
     END;
     IF jt(jm_isFeature_1__hU(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) THEN
         IF jt(jb((ji((jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) - jm_getStartLevel_0(this))) = 1))) THEN
-            jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0());
+            jm_setTouchPaintableP_1__hU__xPaintable(this, NullPaintable__s_getInstance_0());
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -1319,7 +1319,7 @@ BEGIN
 END AllBinaryGameCanvas__m_updateTouch2_0;
 PROCEDURE AllBinaryGameCanvas__m_postInitTouch_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_setTouchButtonsPaintable_1__hU(this, TouchButtonsPaintableFactory__s_getInstance_1__hU(jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))));
+    jm_setTouchButtonsPaintable_1__hU(this, TouchButtonsPaintableFactory__s_getInstance_1__hU__xBasicColor(jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -1329,7 +1329,7 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_postInitTouch_0;
-PROCEDURE AllBinaryGameCanvas__m_initCommands_1__pO(this : INTEGER64; p_cmdListener : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener(this : INTEGER64; p_cmdListener : INTEGER64) : INTEGER64;
 VAR
     l_cmdListener : INTEGER64;
 BEGIN
@@ -1347,7 +1347,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_initCommands_1__pO;
+END AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener;
 PROCEDURE AllBinaryGameCanvas__m_addCommands_0(this : INTEGER64) : INTEGER64;
 VAR
     l_gameCommandsFactory : INTEGER64;
@@ -1393,7 +1393,7 @@ BEGIN
                 RETURN 0;
             END;
         END;
-        jm_addCommand_1__hU(this, jgetf_SAVE(l_gameCommandsFactory));
+        jm_addCommand_1__hS(this, jgetf_SAVE(l_gameCommandsFactory));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -1404,7 +1404,7 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_addCommands_0;
-PROCEDURE AllBinaryGameCanvas__m_itemStateChanged_1__pO(this : INTEGER64; p_item : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem(this : INTEGER64; p_item : INTEGER64) : INTEGER64;
 VAR
     l_item : INTEGER64;
     l_itemLabel : INTEGER64;
@@ -1468,7 +1468,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_itemStateChanged_1__pO;
+END AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem;
 PROCEDURE AllBinaryGameCanvas__m_updateScreenButtonPaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     jm_updateScreenButtonPaintable_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this);
@@ -1490,7 +1490,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_setStartLevel_1__hI(this, jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))));
+        jm_setStartLevel_1__hU(this, jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -1500,12 +1500,12 @@ BEGIN
             RETURN 0;
         END;
     ELSIF jt(jm_isFeature_1__hU(l_features, jgetf_HIDE_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) THEN
-        jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0());
+        jm_setTouchPaintableP_1__hU__xPaintable(this, NullPaintable__s_getInstance_0());
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     ELSE
-        jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0());
+        jm_setTouchPaintableP_1__hU__xPaintable(this, NullPaintable__s_getInstance_0());
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -1517,14 +1517,14 @@ BEGIN
     RETURN AllBinaryGameCanvas__uget_gameLayerManager(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getLayerManager_0;
-PROCEDURE AllBinaryGameCanvas__m_setLayerManager_1__pO(this : INTEGER64; p_layerManager : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager(this : INTEGER64; p_layerManager : INTEGER64) : INTEGER64;
 VAR
     l_layerManager : INTEGER64;
 BEGIN
     l_layerManager := p_layerManager;
     AllBinaryGameCanvas__uset_gameLayerManager(this, l_layerManager);
     RETURN 0;
-END AllBinaryGameCanvas__m_setLayerManager_1__pO;
+END AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager;
 PROCEDURE AllBinaryGameCanvas__m_isGameOver_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_gameOver(this);
@@ -1590,7 +1590,7 @@ BEGIN
     RETURN AllBinaryGameCanvas__uget_gameState(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getGameState_0;
-PROCEDURE AllBinaryGameCanvas__m_setGameState_1__pO(this : INTEGER64; p_gameState : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setGameState_1__pO__xGameState(this : INTEGER64; p_gameState : INTEGER64) : INTEGER64;
 VAR
     l_gameState : INTEGER64;
 BEGIN
@@ -1617,7 +1617,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_setGameState_1__pO;
+END AllBinaryGameCanvas__m_setGameState_1__pO__xGameState;
 PROCEDURE AllBinaryGameCanvas__m_updateGameState_0(this : INTEGER64) : INTEGER64;
 VAR
     l_gameAdState : INTEGER64;
@@ -1664,7 +1664,7 @@ END AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0;
 PROCEDURE AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N121372 : BOOLEAN;
+    jfirst_N95920 : BOOLEAN;
     l_playerGameInput : INTEGER64;
 BEGIN
     jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jr_str("Remove PlayerInput Listeners"), this, jr_str("removeAllGameKeyInputListeners"));
@@ -1672,12 +1672,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1));
-    jfirst_N121372 := TRUE;
+    jfirst_N95920 := TRUE;
     LOOP
-        IF (NOT jfirst_N121372) THEN
+        IF (NOT jfirst_N95920) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N121372 := FALSE;
+        jfirst_N95920 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -1699,7 +1699,7 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0;
-PROCEDURE AllBinaryGameCanvas__m_removeKeyInputListener_1__pO(this : INTEGER64; p_playerGameInput : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput(this : INTEGER64; p_playerGameInput : INTEGER64) : INTEGER64;
 VAR
     l_playerGameInput : INTEGER64;
 BEGIN
@@ -1709,7 +1709,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_removeKeyInputListener_1__pO;
+END AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput;
 PROCEDURE AllBinaryGameCanvas__m_updateEndGameProcessor_0(this : INTEGER64) : INTEGER64;
 BEGIN
     jm_updateEndGameProcessor_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this);
@@ -1726,7 +1726,7 @@ BEGIN
             RETURN 0;
         END;
     ELSE
-        jm_setEndGameProcessor_1__hU(this, Processor__s_getInstance_0());
+        jm_setEndGameProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0());
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -1770,7 +1770,7 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_cleanupGame_0;
-PROCEDURE AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(this : INTEGER64; p_resourceLoadingLevel : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel(this : INTEGER64; p_resourceLoadingLevel : INTEGER64) : INTEGER64;
 VAR
     l_resourceLoadingLevel : INTEGER64;
     l_gameInitializedEvent : INTEGER64;
@@ -1789,7 +1789,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO;
+END AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel;
 PROCEDURE AllBinaryGameCanvas__m_loadResources_1__pI(this : INTEGER64; p_level : INTEGER64) : INTEGER64;
 VAR
     l_level : INTEGER64;
@@ -1857,7 +1857,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setHighScoresPaintable_1__hU(this, NullPaintable__s_getInstance_0());
+    jm_setHighScoresPaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -1930,7 +1930,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jm_setBasicColorP_1__hU(AllBinaryGameCanvas__uget_colorFillPaintable(this), jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)));
+    jm_setBasicColorP_1__hU__xBasicColor(AllBinaryGameCanvas__uget_colorFillPaintable(this), jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -1944,20 +1944,20 @@ PROCEDURE AllBinaryGameCanvas__m_buildGame2_0(this : INTEGER64) : INTEGER64;
 VAR
     l_playerGameInput : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N123968 : BOOLEAN;
+    jfirst_N98516 : BOOLEAN;
 BEGIN
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_playerGameInput := 0;
     l_index := ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1));
-    jfirst_N123968 := TRUE;
+    jfirst_N98516 := TRUE;
     LOOP
-        IF (NOT jfirst_N123968) THEN
+        IF (NOT jfirst_N98516) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N123968 := FALSE;
+        jfirst_N98516 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -1965,7 +1965,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUT(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_toString_0(l_playerGameInput))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUT(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_toString_0(l_playerGameInput))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -1983,25 +1983,25 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_buildGame2_0;
-PROCEDURE AllBinaryGameCanvas__m_addKeyInputListener_1__pO(this : INTEGER64; p_playerGameInput : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput(this : INTEGER64; p_playerGameInput : INTEGER64) : INTEGER64;
 VAR
     l_playerGameInput : INTEGER64;
 BEGIN
     l_playerGameInput := p_playerGameInput;
-    jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput));
+    jm_addListenerForPlayer_2__hOU(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_addKeyInputListener_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO(this : INTEGER64; p_gameCanvasStartListener : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput;
+PROCEDURE AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface(this : INTEGER64; p_gameCanvasStartListener : INTEGER64) : INTEGER64;
 VAR
     l_gameCanvasStartListener : INTEGER64;
 BEGIN
     l_gameCanvasStartListener := p_gameCanvasStartListener;
     AllBinaryGameCanvas__uset_gameCanvasStartListener(this, l_gameCanvasStartListener);
     RETURN 0;
-END AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO;
+END AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface;
 PROCEDURE AllBinaryGameCanvas__m_loadState_0(this : INTEGER64) : INTEGER64;
 VAR
     l_hashtable : INTEGER64;
@@ -2046,7 +2046,7 @@ BEGIN
     RETURN AllBinaryGameCanvas__uget_hashtable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getLoadStateHashtable_0;
-PROCEDURE AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO(this : INTEGER64; p_hashtable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this : INTEGER64; p_hashtable : INTEGER64) : INTEGER64;
 VAR
     l_hashtable : INTEGER64;
 BEGIN
@@ -2057,7 +2057,7 @@ BEGIN
     END;
     AllBinaryGameCanvas__uset_hashtable(this, l_hashtable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO;
+END AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable;
 PROCEDURE AllBinaryGameCanvas__m_getCurrentStateHashtable_0(this : INTEGER64) : INTEGER64;
 VAR
     l_hashtable : INTEGER64;
@@ -2082,7 +2082,7 @@ BEGIN
     RETURN l_hashtable;
     RETURN 0;
 END AllBinaryGameCanvas__m_getCurrentStateHashtable_0;
-PROCEDURE AllBinaryGameCanvas__m_paintGameOver_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
 BEGIN
@@ -2092,8 +2092,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_paintGameOver_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_draw_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics;
+PROCEDURE AllBinaryGameCanvas__m_draw_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
 BEGIN
@@ -2102,7 +2102,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setBasicColorP_2__hOU(AllBinaryGameCanvas__uget_basicSetColorUtil(this), l_graphics, jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)));
+    jm_setBasicColorP_2__hOU__xGraphics_BasicColor(AllBinaryGameCanvas__uget_basicSetColorUtil(this), l_graphics, jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -2111,8 +2111,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_draw_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_clear_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_draw_1__pO__xGraphics;
+PROCEDURE AllBinaryGameCanvas__m_clear_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
 BEGIN
@@ -2122,8 +2122,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_clear_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_paint_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_clear_1__pO__xGraphics;
+PROCEDURE AllBinaryGameCanvas__m_paint_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
 BEGIN
@@ -2149,19 +2149,19 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_paint_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_paintThreed_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_paint_1__pO__xGraphics;
+PROCEDURE AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
     RETURN 0;
-END AllBinaryGameCanvas__m_paintThreed_1__pO;
+END AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics;
 PROCEDURE AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN 0;
 END AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0;
-PROCEDURE AllBinaryGameCanvas__m_nonBotPaint_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
 BEGIN
@@ -2183,14 +2183,14 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_nonBotPaint_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_paintIntermission_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics;
+PROCEDURE AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
     RETURN 0;
-END AllBinaryGameCanvas__m_paintIntermission_1__pO;
+END AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics;
 PROCEDURE AllBinaryGameCanvas__m_keyPressed_1__pI(this : INTEGER64; p_keyCode : INTEGER64) : INTEGER64;
 VAR
     l_keyCode : INTEGER64;
@@ -2574,7 +2574,7 @@ BEGIN
 END AllBinaryGameCanvas__m_run2_0;
 PROCEDURE AllBinaryGameCanvas__m_run3_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_setStartTime_1__hL(AllBinaryGameCanvas__uget_loopTimeHelper(this), jm_setStartTime_0(AllBinaryGameCanvas__uget_gameTickTimeDelayHelper(this)));
+    jm_setStartTime_1__hU(AllBinaryGameCanvas__uget_loopTimeHelper(this), jm_setStartTime_0(AllBinaryGameCanvas__uget_gameTickTimeDelayHelper(this)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -2710,7 +2710,7 @@ BEGIN
     RETURN HighScore__new_4(0, jr_str("NONE"), GameInfo__new_5(jm_getGameType_0(l_gameInfo), jm_getGameMode_0(l_gameInfo), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), 0, 0), l_score);
     RETURN 0;
 END AllBinaryGameCanvas__m_createHighScore_1__pL;
-PROCEDURE AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(this : INTEGER64; p_abeClientInformation : INTEGER64; p_name : INTEGER64; p_score : INTEGER64; p_autoSubmit : INTEGER64; p_isLast : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(this : INTEGER64; p_abeClientInformation : INTEGER64; p_name : INTEGER64; p_score : INTEGER64; p_autoSubmit : INTEGER64; p_isLast : INTEGER64) : INTEGER64;
 VAR
     l_abeClientInformation : INTEGER64;
     l_name : INTEGER64;
@@ -2728,8 +2728,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ;
-PROCEDURE AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(this : INTEGER64; p_abeClientInformation : INTEGER64; p_name : INTEGER64; p_score : INTEGER64; p_autoSubmit : INTEGER64; p_isLast : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean;
+PROCEDURE AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(this : INTEGER64; p_abeClientInformation : INTEGER64; p_name : INTEGER64; p_score : INTEGER64; p_autoSubmit : INTEGER64; p_isLast : INTEGER64) : INTEGER64;
 VAR
     l_abeClientInformation : INTEGER64;
     l_name : INTEGER64;
@@ -2765,7 +2765,7 @@ BEGIN
         END;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ;
+END AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean;
 PROCEDURE AllBinaryGameCanvas__m_getGameStateTimeHelper_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_gameStateTimeHelper(this);
@@ -2789,14 +2789,14 @@ BEGIN
     RETURN AllBinaryGameCanvas__sget_id();
     RETURN 0;
 END AllBinaryGameCanvas__m_getSourceId_0;
-PROCEDURE AllBinaryGameCanvas__m_setProgressPaintable_1__pO(this : INTEGER64; p_paintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface(this : INTEGER64; p_paintable : INTEGER64) : INTEGER64;
 VAR
     l_paintable : INTEGER64;
 BEGIN
     l_paintable := p_paintable;
     AllBinaryGameCanvas__uset_progressPaintable(this, l_paintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setProgressPaintable_1__pO;
+END AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface;
 PROCEDURE AllBinaryGameCanvas__m_getStartIntermissionInterface_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_startIntermissionInterface(this);
@@ -2807,40 +2807,40 @@ BEGIN
     RETURN AllBinaryGameCanvas__uget_endLevelIntermissionInterface(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0;
-PROCEDURE AllBinaryGameCanvas__m_setTouchPaintableP_1__pO(this : INTEGER64; p_paintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable(this : INTEGER64; p_paintable : INTEGER64) : INTEGER64;
 VAR
     l_paintable : INTEGER64;
 BEGIN
     l_paintable := p_paintable;
     AllBinaryGameCanvas__uset_touchPaintable(this, l_paintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setTouchPaintableP_1__pO;
+END AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getTouchPaintableP_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_touchPaintable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getTouchPaintableP_0;
-PROCEDURE AllBinaryGameCanvas__m_setEndGamePaintable_1__pO(this : INTEGER64; p_endGamePaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable(this : INTEGER64; p_endGamePaintable : INTEGER64) : INTEGER64;
 VAR
     l_endGamePaintable : INTEGER64;
 BEGIN
     l_endGamePaintable := p_endGamePaintable;
     AllBinaryGameCanvas__uset_endGamePaintable(this, l_endGamePaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setEndGamePaintable_1__pO;
+END AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getEndGamePaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_endGamePaintable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getEndGamePaintable_0;
-PROCEDURE AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO(this : INTEGER64; p_intermissionPaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable(this : INTEGER64; p_intermissionPaintable : INTEGER64) : INTEGER64;
 VAR
     l_intermissionPaintable : INTEGER64;
 BEGIN
     l_intermissionPaintable := p_intermissionPaintable;
     AllBinaryGameCanvas__uset_intermissionPaintable(this, l_intermissionPaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO;
+END AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getIntermissionPaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_intermissionPaintable(this);
@@ -2851,14 +2851,14 @@ BEGIN
     RETURN AllBinaryGameCanvas__uget_endGameInfo(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getEndGameInfoP_0;
-PROCEDURE AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO(this : INTEGER64; p_highScoresPaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable(this : INTEGER64; p_highScoresPaintable : INTEGER64) : INTEGER64;
 VAR
     l_highScoresPaintable : INTEGER64;
 BEGIN
     l_highScoresPaintable := p_highScoresPaintable;
     AllBinaryGameCanvas__uset_highScoresPaintable(this, l_highScoresPaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO;
+END AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getHighScoresPaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_highScoresPaintable(this);
@@ -2873,16 +2873,16 @@ PROCEDURE AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this : INTEGER64) : 
 VAR
     l_playerGameInput : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N133367 : BOOLEAN;
+    jfirst_N107915 : BOOLEAN;
 BEGIN
     l_playerGameInput := 0;
     l_index := ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1));
-    jfirst_N133367 := TRUE;
+    jfirst_N107915 := TRUE;
     LOOP
-        IF (NOT jfirst_N133367) THEN
+        IF (NOT jfirst_N107915) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N133367 := FALSE;
+        jfirst_N107915 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -2904,7 +2904,7 @@ BEGIN
     END;
     RETURN 0;
 END AllBinaryGameCanvas__m_clearPlayerGameInputList_0;
-PROCEDURE AllBinaryGameCanvas__m_addPlayerGameInput_1__pO(this : INTEGER64; p_playerGameInput : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput(this : INTEGER64; p_playerGameInput : INTEGER64) : INTEGER64;
 VAR
     l_playerGameInput : INTEGER64;
 BEGIN
@@ -2914,15 +2914,15 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryGameCanvas__m_addPlayerGameInput_1__pO;
-PROCEDURE AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO(this : INTEGER64; p_menuInputProcessor : INTEGER64) : INTEGER64;
+END AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput;
+PROCEDURE AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this : INTEGER64; p_menuInputProcessor : INTEGER64) : INTEGER64;
 VAR
     l_menuInputProcessor : INTEGER64;
 BEGIN
     l_menuInputProcessor := p_menuInputProcessor;
     AllBinaryGameCanvas__uset_menuInputProcessor(this, l_menuInputProcessor);
     RETURN 0;
-END AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO;
+END AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor;
 PROCEDURE AllBinaryGameCanvas__m_getMenuInputProcessor_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_menuInputProcessor(this);
@@ -2933,14 +2933,14 @@ BEGIN
     RETURN AllBinaryGameCanvas__uget_menuForm(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getMenuForm_0;
-PROCEDURE AllBinaryGameCanvas__m_setMenuForm_1__pO(this : INTEGER64; p_menuForm : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this : INTEGER64; p_menuForm : INTEGER64) : INTEGER64;
 VAR
     l_menuForm : INTEGER64;
 BEGIN
     l_menuForm := p_menuForm;
     AllBinaryGameCanvas__uset_menuForm(this, l_menuForm);
     RETURN 0;
-END AllBinaryGameCanvas__m_setMenuForm_1__pO;
+END AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm;
 PROCEDURE AllBinaryGameCanvas__m_getStartLevel_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_startLevel(this);
@@ -2954,131 +2954,131 @@ BEGIN
     AllBinaryGameCanvas__uset_startLevel(this, l_startLevel);
     RETURN 0;
 END AllBinaryGameCanvas__m_setStartLevel_1__pI;
-PROCEDURE AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO(this : INTEGER64; p_touchButtonsPaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable(this : INTEGER64; p_touchButtonsPaintable : INTEGER64) : INTEGER64;
 VAR
     l_touchButtonsPaintable : INTEGER64;
 BEGIN
     l_touchButtonsPaintable := p_touchButtonsPaintable;
     AllBinaryGameCanvas__uset_touchButtonsPaintable(this, l_touchButtonsPaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO;
+END AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getTouchButtonsPaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_touchButtonsPaintable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getTouchButtonsPaintable_0;
-PROCEDURE AllBinaryGameCanvas__m_setGameInputProcessor_1__pO(this : INTEGER64; p_gameInputProcessor : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor(this : INTEGER64; p_gameInputProcessor : INTEGER64) : INTEGER64;
 VAR
     l_gameInputProcessor : INTEGER64;
 BEGIN
     l_gameInputProcessor := p_gameInputProcessor;
     AllBinaryGameCanvas__uset_gameInputProcessor(this, l_gameInputProcessor);
     RETURN 0;
-END AllBinaryGameCanvas__m_setGameInputProcessor_1__pO;
+END AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor;
 PROCEDURE AllBinaryGameCanvas__m_getGameInputProcessor_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_gameInputProcessor(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getGameInputProcessor_0;
-PROCEDURE AllBinaryGameCanvas__m_setEndGameProcessor_1__pO(this : INTEGER64; p_endGameProcessor : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor(this : INTEGER64; p_endGameProcessor : INTEGER64) : INTEGER64;
 VAR
     l_endGameProcessor : INTEGER64;
 BEGIN
     l_endGameProcessor := p_endGameProcessor;
     AllBinaryGameCanvas__uset_endGameProcessor(this, l_endGameProcessor);
     RETURN 0;
-END AllBinaryGameCanvas__m_setEndGameProcessor_1__pO;
+END AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor;
 PROCEDURE AllBinaryGameCanvas__m_getEndGameProcessor_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_endGameProcessor(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getEndGameProcessor_0;
-PROCEDURE AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO(this : INTEGER64; p_endGameStatePaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable(this : INTEGER64; p_endGameStatePaintable : INTEGER64) : INTEGER64;
 VAR
     l_endGameStatePaintable : INTEGER64;
 BEGIN
     l_endGameStatePaintable := p_endGameStatePaintable;
     AllBinaryGameCanvas__uset_endGameStatePaintable(this, l_endGameStatePaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO;
+END AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getEndGameStatePaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_endGameStatePaintable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getEndGameStatePaintable_0;
-PROCEDURE AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO(this : INTEGER64; p_nonBotPaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable(this : INTEGER64; p_nonBotPaintable : INTEGER64) : INTEGER64;
 VAR
     l_nonBotPaintable : INTEGER64;
 BEGIN
     l_nonBotPaintable := p_nonBotPaintable;
     AllBinaryGameCanvas__uset_nonBotPaintable(this, l_nonBotPaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO;
+END AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getNonBotPaintableP_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_nonBotPaintable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getNonBotPaintableP_0;
-PROCEDURE AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO(this : INTEGER64; p_startIntermissionPaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable(this : INTEGER64; p_startIntermissionPaintable : INTEGER64) : INTEGER64;
 VAR
     l_startIntermissionPaintable : INTEGER64;
 BEGIN
     l_startIntermissionPaintable := p_startIntermissionPaintable;
     AllBinaryGameCanvas__uset_startIntermissionPaintable(this, l_startIntermissionPaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO;
+END AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable;
 PROCEDURE AllBinaryGameCanvas__m_getStartIntermissionPaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_startIntermissionPaintable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getStartIntermissionPaintable_0;
-PROCEDURE AllBinaryGameCanvas__m_setMainStateProcessor_1__pO(this : INTEGER64; p_mainStateProcessor : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor(this : INTEGER64; p_mainStateProcessor : INTEGER64) : INTEGER64;
 VAR
     l_mainStateProcessor : INTEGER64;
 BEGIN
     l_mainStateProcessor := p_mainStateProcessor;
     AllBinaryGameCanvas__uset_mainStateProcessor(this, l_mainStateProcessor);
     RETURN 0;
-END AllBinaryGameCanvas__m_setMainStateProcessor_1__pO;
+END AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor;
 PROCEDURE AllBinaryGameCanvas__m_getMainStateProcessor_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_mainStateProcessor(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getMainStateProcessor_0;
-PROCEDURE AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO(this : INTEGER64; p_processGameProcessor : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor(this : INTEGER64; p_processGameProcessor : INTEGER64) : INTEGER64;
 VAR
     l_processGameProcessor : INTEGER64;
 BEGIN
     l_processGameProcessor := p_processGameProcessor;
     AllBinaryGameCanvas__uset_processGameProcessor(this, l_processGameProcessor);
     RETURN 0;
-END AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO;
+END AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor;
 PROCEDURE AllBinaryGameCanvas__m_getProcessGameProcessor_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_processGameProcessor(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getProcessGameProcessor_0;
-PROCEDURE AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO(this : INTEGER64; p_openMenuPaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable(this : INTEGER64; p_openMenuPaintable : INTEGER64) : INTEGER64;
 VAR
     l_openMenuPaintable : INTEGER64;
 BEGIN
     l_openMenuPaintable := p_openMenuPaintable;
     AllBinaryGameCanvas__uset_openMenuPaintable(this, l_openMenuPaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO;
+END AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getOpenMenuPaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_openMenuPaintable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getOpenMenuPaintable_0;
-PROCEDURE AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO(this : INTEGER64; p_popupMenuInputProcessor : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this : INTEGER64; p_popupMenuInputProcessor : INTEGER64) : INTEGER64;
 VAR
     l_popupMenuInputProcessor : INTEGER64;
 BEGIN
     l_popupMenuInputProcessor := p_popupMenuInputProcessor;
     AllBinaryGameCanvas__uset_popupMenuInputProcessor(this, l_popupMenuInputProcessor);
     RETURN 0;
-END AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO;
+END AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor;
 PROCEDURE AllBinaryGameCanvas__m_getPopupMenuInputProcessor_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_popupMenuInputProcessor(this);
@@ -3099,53 +3099,53 @@ BEGIN
     RETURN AllBinaryGameCanvas__uget_rawInputProcessor(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getRawInputProcessor_0;
-PROCEDURE AllBinaryGameCanvas__m_setInputProcessor_1__pO(this : INTEGER64; p_inputProcessor : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor(this : INTEGER64; p_inputProcessor : INTEGER64) : INTEGER64;
 VAR
     l_inputProcessor : INTEGER64;
 BEGIN
     l_inputProcessor := p_inputProcessor;
     AllBinaryGameCanvas__uset_inputProcessor(this, l_inputProcessor);
     RETURN 0;
-END AllBinaryGameCanvas__m_setInputProcessor_1__pO;
+END AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor;
 PROCEDURE AllBinaryGameCanvas__m_getInputProcessor_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_inputProcessor(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getInputProcessor_0;
-PROCEDURE AllBinaryGameCanvas__m_setMenuPaintable_1__pO(this : INTEGER64; p_menuPaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable(this : INTEGER64; p_menuPaintable : INTEGER64) : INTEGER64;
 VAR
     l_menuPaintable : INTEGER64;
 BEGIN
     l_menuPaintable := p_menuPaintable;
     AllBinaryGameCanvas__uset_menuPaintable(this, l_menuPaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setMenuPaintable_1__pO;
+END AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getMenuPaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_menuPaintable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getMenuPaintable_0;
-PROCEDURE AllBinaryGameCanvas__m_setFormPaintable_1__pO(this : INTEGER64; p_formPaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable(this : INTEGER64; p_formPaintable : INTEGER64) : INTEGER64;
 VAR
     l_formPaintable : INTEGER64;
 BEGIN
     l_formPaintable := p_formPaintable;
     AllBinaryGameCanvas__uset_formPaintable(this, l_formPaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setFormPaintable_1__pO;
+END AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getFormPaintable_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_formPaintable(this);
     RETURN 0;
 END AllBinaryGameCanvas__m_getFormPaintable_0;
-PROCEDURE AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO(this : INTEGER64; p_gameSpecificPaintable : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable(this : INTEGER64; p_gameSpecificPaintable : INTEGER64) : INTEGER64;
 VAR
     l_gameSpecificPaintable : INTEGER64;
 BEGIN
     l_gameSpecificPaintable := p_gameSpecificPaintable;
     AllBinaryGameCanvas__uset_gameSpecificPaintable(this, l_gameSpecificPaintable);
     RETURN 0;
-END AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO;
+END AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable;
 PROCEDURE AllBinaryGameCanvas__m_getGameSpecificPaintableP_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN AllBinaryGameCanvas__uget_gameSpecificPaintable(this);

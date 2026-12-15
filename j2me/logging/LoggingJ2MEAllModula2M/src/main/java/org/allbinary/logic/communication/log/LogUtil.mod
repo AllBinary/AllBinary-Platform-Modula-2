@@ -78,7 +78,7 @@ BEGIN
     END;
     RETURN this;
 END LogUtil__new_0;
-PROCEDURE LogUtil__m_putL_1__pO(this : INTEGER64; p_log : INTEGER64) : INTEGER64;
+PROCEDURE LogUtil__m_putL_1__pO__xLog(this : INTEGER64; p_log : INTEGER64) : INTEGER64;
 VAR
     l_log : INTEGER64;
     l_specialMessage : INTEGER64;
@@ -108,8 +108,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END LogUtil__m_putL_1__pO;
-PROCEDURE LogUtil__m_putF_3__pSOS(this : INTEGER64; p_specialMessage : INTEGER64; p_anyType : INTEGER64; p_functionName : INTEGER64) : INTEGER64;
+END LogUtil__m_putL_1__pO__xLog;
+PROCEDURE LogUtil__m_putF_3__pSOS__xString_Any_String(this : INTEGER64; p_specialMessage : INTEGER64; p_anyType : INTEGER64; p_functionName : INTEGER64) : INTEGER64;
 VAR
     l_specialMessage : INTEGER64;
     l_anyType : INTEGER64;
@@ -124,8 +124,8 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    IF jt(jb((jr_classNameOf(l_anyType) # 0))) THEN
-        l_className := jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))));
+    IF jt(jb((jm_getName_0(jr_classOfObject(l_anyType)) # 0))) THEN
+        l_className := jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -143,7 +143,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END LogUtil__m_putF_3__pSOS;
+END LogUtil__m_putF_3__pSOS__xString_Any_String;
 PROCEDURE LogUtil__m_putFS_3__pSSS(this : INTEGER64; p_specialMessage : INTEGER64; p_className : INTEGER64; p_functionName : INTEGER64) : INTEGER64;
 VAR
     l_specialMessage : INTEGER64;
@@ -168,7 +168,7 @@ BEGIN
     END;
     RETURN 0;
 END LogUtil__m_putFS_3__pSSS;
-PROCEDURE LogUtil__m_put_4__pSOSO(this : INTEGER64; p_specialMessage : INTEGER64; p_anyType : INTEGER64; p_functionName : INTEGER64; p_exception : INTEGER64) : INTEGER64;
+PROCEDURE LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this : INTEGER64; p_specialMessage : INTEGER64; p_anyType : INTEGER64; p_functionName : INTEGER64; p_exception : INTEGER64) : INTEGER64;
 VAR
     l_specialMessage : INTEGER64;
     l_anyType : INTEGER64;
@@ -187,7 +187,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    IF jt(jb((jr_classNameOf(l_anyType) # 0))) THEN
+    IF jt(jb((jm_getName_0(jr_classOfObject(l_anyType)) # 0))) THEN
         l_hashCodeValue := jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType);
         IF (jexc # 0) THEN
             RETURN 0;
@@ -196,7 +196,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        l_className := jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)));
+        l_className := jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -214,5 +214,5 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END LogUtil__m_put_4__pSOSO;
+END LogUtil__m_put_4__pSOSO__xString_Any_String_Any;
 

@@ -88,7 +88,7 @@ BEGIN
 END RegistrationConfiguration__m_write_0;
 PROCEDURE RegistrationConfiguration__m_toString_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    RETURN jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jr_strOf(jm_getRegistrationCode_0(this))));
+    RETURN jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jm_getRegistrationCode_0(this)));
     RETURN 0;
 END RegistrationConfiguration__m_toString_0;
 PROCEDURE RegistrationConfiguration__m_setRegistrationCode_1__pS(this : INTEGER64; p_registrationCode : INTEGER64) : INTEGER64;

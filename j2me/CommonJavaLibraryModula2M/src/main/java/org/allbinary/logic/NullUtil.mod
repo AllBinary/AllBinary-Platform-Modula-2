@@ -45,7 +45,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)));
+    NullUtil__uset_NULL_CLASS(this, jr_classOfObject(NullUtil__uget_NULL_OBJECT(this)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

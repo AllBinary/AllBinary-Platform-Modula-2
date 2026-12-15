@@ -62,7 +62,7 @@ BEGIN
     END;
     RETURN this;
 END BasicArrayList__new_1;
-PROCEDURE BasicArrayList__m_addAt_2__pIO(this : INTEGER64; p_index : INTEGER64; p_element : INTEGER64) : INTEGER64;
+PROCEDURE BasicArrayList__m_addAt_2__pIO__xint_Any(this : INTEGER64; p_index : INTEGER64; p_element : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
     l_element : INTEGER64;
@@ -110,8 +110,8 @@ BEGIN
     END;
     BasicArrayList__uset_currentIndex(this, ji((BasicArrayList__uget_currentIndex(this) + 1)));
     RETURN 0;
-END BasicArrayList__m_addAt_2__pIO;
-PROCEDURE BasicArrayList__m_add_1__pO(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
+END BasicArrayList__m_addAt_2__pIO__xint_Any;
+PROCEDURE BasicArrayList__m_add_1__pO__xAny(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
 VAR
     l_anyType : INTEGER64;
 BEGIN
@@ -126,7 +126,7 @@ BEGIN
     END;
     RETURN 1;
     RETURN 0;
-END BasicArrayList__m_add_1__pO;
+END BasicArrayList__m_add_1__pO__xAny;
 PROCEDURE BasicArrayList__m_removeAt_1__pI(this : INTEGER64; p_index : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
@@ -179,23 +179,23 @@ BEGIN
     RETURN l_oldValue;
     RETURN 0;
 END BasicArrayList__m_removeAt_1__pI;
-PROCEDURE BasicArrayList__m_remove_1__pO(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
+PROCEDURE BasicArrayList__m_remove_1__pO__xAny(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
 VAR
     l_anyType : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69308 : BOOLEAN;
+    jfirst_N68405 : BOOLEAN;
     l_numMoved : INTEGER64;
-    jfirst_N68906 : BOOLEAN;
+    jfirst_N68003 : BOOLEAN;
 BEGIN
     l_anyType := p_anyType;
     IF jt(jb((l_anyType = 0))) THEN
         l_index := 0;
-        jfirst_N69308 := TRUE;
+        jfirst_N68405 := TRUE;
         LOOP
-            IF (NOT jfirst_N69308) THEN
+            IF (NOT jfirst_N68405) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N69308 := FALSE;
+            jfirst_N68405 := FALSE;
             IF (NOT jt(jb((l_index < BasicArrayList__uget_currentIndex(this))))) THEN
                 BREAK;
             END;
@@ -219,12 +219,12 @@ BEGIN
         END;
     ELSE
         l_index := 0;
-        jfirst_N68906 := TRUE;
+        jfirst_N68003 := TRUE;
         LOOP
-            IF (NOT jfirst_N68906) THEN
+            IF (NOT jfirst_N68003) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N68906 := FALSE;
+            jfirst_N68003 := FALSE;
             IF (NOT jt(jb((l_index < BasicArrayList__uget_currentIndex(this))))) THEN
                 BREAK;
             END;
@@ -249,14 +249,14 @@ BEGIN
     END;
     RETURN 0;
     RETURN 0;
-END BasicArrayList__m_remove_1__pO;
-PROCEDURE BasicArrayList__m_removeAll2_1__pO(this : INTEGER64; p_list : INTEGER64) : INTEGER64;
+END BasicArrayList__m_remove_1__pO__xAny;
+PROCEDURE BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(this : INTEGER64; p_list : INTEGER64) : INTEGER64;
 VAR
     l_list : INTEGER64;
     l_result : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69795 : BOOLEAN;
+    jfirst_N68892 : BOOLEAN;
 BEGIN
     l_list := p_list;
     l_result := 1;
@@ -265,16 +265,16 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N69795 := TRUE;
+    jfirst_N68892 := TRUE;
     LOOP
-        IF (NOT jfirst_N69795) THEN
+        IF (NOT jfirst_N68892) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N69795 := FALSE;
+        jfirst_N68892 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        IF jt(jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index))) THEN
+        IF jt(jm_remove_1__hO__xAny(this, jm_get_1__hI(l_list, l_index))) THEN
         ELSE
             l_result := 0;
         END;
@@ -284,13 +284,13 @@ BEGIN
     END;
     RETURN l_result;
     RETURN 0;
-END BasicArrayList__m_removeAll2_1__pO;
-PROCEDURE BasicArrayList__m_addAll2_1__pO(this : INTEGER64; p_list : INTEGER64) : INTEGER64;
+END BasicArrayList__m_removeAll2_1__pO__xBasicArrayList;
+PROCEDURE BasicArrayList__m_addAll2_1__pO__xBasicArrayList(this : INTEGER64; p_list : INTEGER64) : INTEGER64;
 VAR
     l_list : INTEGER64;
     l_listSize : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70110 : BOOLEAN;
+    jfirst_N69207 : BOOLEAN;
 BEGIN
     l_list := p_list;
     jm_ensureCapacity_1__hU(this, ji((BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list))));
@@ -299,12 +299,12 @@ BEGIN
     END;
     l_listSize := jgetf_currentIndex(l_list);
     l_index := 0;
-    jfirst_N70110 := TRUE;
+    jfirst_N69207 := TRUE;
     LOOP
-        IF (NOT jfirst_N70110) THEN
+        IF (NOT jfirst_N69207) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70110 := FALSE;
+        jfirst_N69207 := FALSE;
         IF (NOT jt(jb((l_index < l_listSize)))) THEN
             BREAK;
         END;
@@ -318,8 +318,8 @@ BEGIN
     END;
     RETURN 1;
     RETURN 0;
-END BasicArrayList__m_addAll2_1__pO;
-PROCEDURE BasicArrayList__m_addAllList_1__pO(this : INTEGER64; p_list : INTEGER64) : INTEGER64;
+END BasicArrayList__m_addAll2_1__pO__xBasicArrayList;
+PROCEDURE BasicArrayList__m_addAllList_1__pO__xBasicArrayList(this : INTEGER64; p_list : INTEGER64) : INTEGER64;
 VAR
     l_list : INTEGER64;
     l_newObjectArray : INTEGER64;
@@ -329,10 +329,10 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RETURN jm_addAll_1__hA(this, l_newObjectArray);
+    RETURN jm_addAll_1__hA__xAnyA(this, l_newObjectArray);
     RETURN 0;
-END BasicArrayList__m_addAllList_1__pO;
-PROCEDURE BasicArrayList__m_addAll_1__pA(this : INTEGER64; p_newObjectArray : INTEGER64) : INTEGER64;
+END BasicArrayList__m_addAllList_1__pO__xBasicArrayList;
+PROCEDURE BasicArrayList__m_addAll_1__pA__xAnyA(this : INTEGER64; p_newObjectArray : INTEGER64) : INTEGER64;
 VAR
     l_newObjectArray : INTEGER64;
     l_numSize : INTEGER64;
@@ -350,7 +350,7 @@ BEGIN
     BasicArrayList__uset_currentIndex(this, ji((BasicArrayList__uget_currentIndex(this) + l_numSize)));
     RETURN jb((l_numSize # 0));
     RETURN 0;
-END BasicArrayList__m_addAll_1__pA;
+END BasicArrayList__m_addAll_1__pA__xAnyA;
 PROCEDURE BasicArrayList__m_ensureCapacity_1__pI(this : INTEGER64; p_minSize : INTEGER64) : INTEGER64;
 VAR
     l_minSize : INTEGER64;
@@ -384,22 +384,22 @@ BEGIN
     END;
     RETURN 0;
 END BasicArrayList__m_trimToSize_0;
-PROCEDURE BasicArrayList__m_indexOf_1__pO(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
+PROCEDURE BasicArrayList__m_indexOf_1__pO__xAny(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
 VAR
     l_anyType : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N71421 : BOOLEAN;
-    jfirst_N71272 : BOOLEAN;
+    jfirst_N70518 : BOOLEAN;
+    jfirst_N70369 : BOOLEAN;
 BEGIN
     l_anyType := p_anyType;
     IF jt(jb((l_anyType = 0))) THEN
         l_i := 0;
-        jfirst_N71421 := TRUE;
+        jfirst_N70518 := TRUE;
         LOOP
-            IF (NOT jfirst_N71421) THEN
+            IF (NOT jfirst_N70518) THEN
                 l_i := ji((l_i + 1));
             END;
-            jfirst_N71421 := FALSE;
+            jfirst_N70518 := FALSE;
             IF (NOT jt(jb((l_i < BasicArrayList__uget_currentIndex(this))))) THEN
                 BREAK;
             END;
@@ -412,12 +412,12 @@ BEGIN
         END;
     ELSE
         l_i := 0;
-        jfirst_N71272 := TRUE;
+        jfirst_N70369 := TRUE;
         LOOP
-            IF (NOT jfirst_N71272) THEN
+            IF (NOT jfirst_N70369) THEN
                 l_i := ji((l_i + 1));
             END;
-            jfirst_N71272 := FALSE;
+            jfirst_N70369 := FALSE;
             IF (NOT jt(jb((l_i < BasicArrayList__uget_currentIndex(this))))) THEN
                 BREAK;
             END;
@@ -431,23 +431,23 @@ BEGIN
     END;
     RETURN ((-1));
     RETURN 0;
-END BasicArrayList__m_indexOf_1__pO;
-PROCEDURE BasicArrayList__m_lastIndexOf_1__pO(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
+END BasicArrayList__m_indexOf_1__pO__xAny;
+PROCEDURE BasicArrayList__m_lastIndexOf_1__pO__xAny(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
 VAR
     l_anyType : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N71814 : BOOLEAN;
-    jfirst_N71656 : BOOLEAN;
+    jfirst_N70911 : BOOLEAN;
+    jfirst_N70753 : BOOLEAN;
 BEGIN
     l_anyType := p_anyType;
     IF jt(jb((l_anyType = 0))) THEN
         l_i := ji((BasicArrayList__uget_currentIndex(this) - 1));
-        jfirst_N71814 := TRUE;
+        jfirst_N70911 := TRUE;
         LOOP
-            IF (NOT jfirst_N71814) THEN
+            IF (NOT jfirst_N70911) THEN
                 l_i := ji((l_i - 1));
             END;
-            jfirst_N71814 := FALSE;
+            jfirst_N70911 := FALSE;
             IF (NOT jt(jb((l_i >= 0)))) THEN
                 BREAK;
             END;
@@ -460,12 +460,12 @@ BEGIN
         END;
     ELSE
         l_i := ji((BasicArrayList__uget_currentIndex(this) - 1));
-        jfirst_N71656 := TRUE;
+        jfirst_N70753 := TRUE;
         LOOP
-            IF (NOT jfirst_N71656) THEN
+            IF (NOT jfirst_N70753) THEN
                 l_i := ji((l_i - 1));
             END;
-            jfirst_N71656 := FALSE;
+            jfirst_N70753 := FALSE;
             IF (NOT jt(jb((l_i >= 0)))) THEN
                 BREAK;
             END;
@@ -479,7 +479,7 @@ BEGIN
     END;
     RETURN ((-1));
     RETURN 0;
-END BasicArrayList__m_lastIndexOf_1__pO;
+END BasicArrayList__m_lastIndexOf_1__pO__xAny;
 PROCEDURE BasicArrayList__m_get_1__pI(this : INTEGER64; p_index : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
@@ -515,7 +515,7 @@ BEGIN
     RETURN jr_aget(BasicArrayList__uget_objectArray(this), l_index);
     RETURN 0;
 END BasicArrayList__m_get_1__pI;
-PROCEDURE BasicArrayList__m_set_2__pIO(this : INTEGER64; p_index : INTEGER64; p_element : INTEGER64) : INTEGER64;
+PROCEDURE BasicArrayList__m_set_2__pIO__xint_Any(this : INTEGER64; p_index : INTEGER64; p_element : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
     l_element : INTEGER64;
@@ -560,19 +560,19 @@ BEGIN
     END;
     RETURN l_oldValue;
     RETURN 0;
-END BasicArrayList__m_set_2__pIO;
+END BasicArrayList__m_set_2__pIO__xint_Any;
 PROCEDURE BasicArrayList__m_clear_0(this : INTEGER64) : INTEGER64;
 VAR
     l_i : INTEGER64;
-    jfirst_N72856 : BOOLEAN;
+    jfirst_N71953 : BOOLEAN;
 BEGIN
     l_i := 0;
-    jfirst_N72856 := TRUE;
+    jfirst_N71953 := TRUE;
     LOOP
-        IF (NOT jfirst_N72856) THEN
+        IF (NOT jfirst_N71953) THEN
             l_i := ji((l_i + 1));
         END;
-        jfirst_N72856 := FALSE;
+        jfirst_N71953 := FALSE;
         IF (NOT jt(jb((l_i < BasicArrayList__uget_currentIndex(this))))) THEN
             BREAK;
         END;
@@ -597,26 +597,26 @@ BEGIN
     RETURN jb((BasicArrayList__uget_currentIndex(this) = 0));
     RETURN 0;
 END BasicArrayList__m_isEmpty_0;
-PROCEDURE BasicArrayList__m_contains_1__pO(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
+PROCEDURE BasicArrayList__m_contains_1__pO__xAny(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
 VAR
     l_anyType : INTEGER64;
 BEGIN
     l_anyType := p_anyType;
     RETURN jb((jm_indexOf_1__hO__xAny(this, l_anyType) >= 0));
     RETURN 0;
-END BasicArrayList__m_contains_1__pO;
+END BasicArrayList__m_contains_1__pO__xAny;
 PROCEDURE BasicArrayList__m_toArray_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this));
     RETURN 0;
 END BasicArrayList__m_toArray_0;
-PROCEDURE BasicArrayList__m_toArrayType_1__pA(this : INTEGER64; p_objectArray : INTEGER64) : INTEGER64;
+PROCEDURE BasicArrayList__m_toArrayType_1__pA__xAnyA(this : INTEGER64; p_objectArray : INTEGER64) : INTEGER64;
 VAR
     l_objectArray : INTEGER64;
 BEGIN
     l_objectArray := p_objectArray;
     IF jt(jb((jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this)))) THEN
-        RETURN jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray));
+        RETURN jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classOfObject(l_objectArray));
     END;
     jr_arraycopy(BasicArrayList__uget_objectArray(this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(this));
     IF (jexc # 0) THEN
@@ -630,14 +630,14 @@ BEGIN
     END;
     RETURN l_objectArray;
     RETURN 0;
-END BasicArrayList__m_toArrayType_1__pA;
+END BasicArrayList__m_toArrayType_1__pA__xAnyA;
 PROCEDURE BasicArrayList__m_clone_0(this : INTEGER64) : INTEGER64;
 VAR
     l_size : INTEGER64;
     l_list : INTEGER64;
     l_anyType : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73795 : BOOLEAN;
+    jfirst_N72892 : BOOLEAN;
 BEGIN
     l_size := jm_size_0(this);
     IF (jexc # 0) THEN
@@ -649,12 +649,12 @@ BEGIN
     END;
     l_anyType := 0;
     l_index := 0;
-    jfirst_N73795 := TRUE;
+    jfirst_N72892 := TRUE;
     LOOP
-        IF (NOT jfirst_N73795) THEN
+        IF (NOT jfirst_N72892) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N73795 := FALSE;
+        jfirst_N72892 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -678,7 +678,7 @@ VAR
     l_COMMA_SEP : INTEGER64;
     l_stringBuffer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74097 : BOOLEAN;
+    jfirst_N73194 : BOOLEAN;
 BEGIN
     l_COMMA_SEP := jgetf_COMMA_SEP(CommonSeps__s_getInstance_0());
     IF (jexc # 0) THEN
@@ -689,12 +689,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N74097 := TRUE;
+    jfirst_N73194 := TRUE;
     LOOP
-        IF (NOT jfirst_N74097) THEN
+        IF (NOT jfirst_N73194) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N74097 := FALSE;
+        jfirst_N73194 := FALSE;
         IF (NOT jt(jb((l_index < BasicArrayList__uget_currentIndex(this))))) THEN
             BREAK;
         END;

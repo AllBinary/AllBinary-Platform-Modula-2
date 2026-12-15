@@ -97,7 +97,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_clazz := jr_classNameOf(Log__uget_anyType(this));
+    l_clazz := jr_classOfObject(Log__uget_anyType(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

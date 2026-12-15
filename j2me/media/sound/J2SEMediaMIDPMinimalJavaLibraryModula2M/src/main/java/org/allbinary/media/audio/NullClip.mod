@@ -62,7 +62,7 @@ BEGIN
     END;
     RETURN this;
 END NullClip__new_0;
-PROCEDURE NullClip__m_open_4__pOAII(this : INTEGER64; p_format : INTEGER64; p_data : INTEGER64; p_offset : INTEGER64; p_bufferSize : INTEGER64) : INTEGER64;
+PROCEDURE NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this : INTEGER64; p_format : INTEGER64; p_data : INTEGER64; p_offset : INTEGER64; p_bufferSize : INTEGER64) : INTEGER64;
 VAR
     l_format : INTEGER64;
     l_data : INTEGER64;
@@ -74,14 +74,14 @@ BEGIN
     l_offset := p_offset;
     l_bufferSize := p_bufferSize;
     RETURN 0;
-END NullClip__m_open_4__pOAII;
-PROCEDURE NullClip__m_open_1__pO(this : INTEGER64; p_stream : INTEGER64) : INTEGER64;
+END NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int;
+PROCEDURE NullClip__m_open_1__pO__xAudioInputStream(this : INTEGER64; p_stream : INTEGER64) : INTEGER64;
 VAR
     l_stream : INTEGER64;
 BEGIN
     l_stream := p_stream;
     RETURN 0;
-END NullClip__m_open_1__pO;
+END NullClip__m_open_1__pO__xAudioInputStream;
 PROCEDURE NullClip__m_getFrameLength_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN 0;
@@ -185,7 +185,7 @@ BEGIN
 END NullClip__m_getLevel_0;
 PROCEDURE NullClip__m_getLineInfo_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    RETURN Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
+    RETURN Info__new_2(jr_classOfObject(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
     RETURN 0;
 END NullClip__m_getLineInfo_0;
 PROCEDURE NullClip__m_open_0(this : INTEGER64) : INTEGER64;
@@ -206,34 +206,34 @@ BEGIN
     RETURN jr_newArray(0);
     RETURN 0;
 END NullClip__m_getControls_0;
-PROCEDURE NullClip__m_isControlSupported_1__pO(this : INTEGER64; p_control : INTEGER64) : INTEGER64;
+PROCEDURE NullClip__m_isControlSupported_1__pO__xType(this : INTEGER64; p_control : INTEGER64) : INTEGER64;
 VAR
     l_control : INTEGER64;
 BEGIN
     l_control := p_control;
     RETURN 0;
     RETURN 0;
-END NullClip__m_isControlSupported_1__pO;
-PROCEDURE NullClip__m_getControl_1__pO(this : INTEGER64; p_control : INTEGER64) : INTEGER64;
+END NullClip__m_isControlSupported_1__pO__xType;
+PROCEDURE NullClip__m_getControl_1__pO__xType(this : INTEGER64; p_control : INTEGER64) : INTEGER64;
 VAR
     l_control : INTEGER64;
 BEGIN
     l_control := p_control;
     RETURN NullClip__sget_NULL_CONTROL();
     RETURN 0;
-END NullClip__m_getControl_1__pO;
-PROCEDURE NullClip__m_addLineListener_1__pO(this : INTEGER64; p_listener : INTEGER64) : INTEGER64;
+END NullClip__m_getControl_1__pO__xType;
+PROCEDURE NullClip__m_addLineListener_1__pO__xLineListener(this : INTEGER64; p_listener : INTEGER64) : INTEGER64;
 VAR
     l_listener : INTEGER64;
 BEGIN
     l_listener := p_listener;
     RETURN 0;
-END NullClip__m_addLineListener_1__pO;
-PROCEDURE NullClip__m_removeLineListener_1__pO(this : INTEGER64; p_listener : INTEGER64) : INTEGER64;
+END NullClip__m_addLineListener_1__pO__xLineListener;
+PROCEDURE NullClip__m_removeLineListener_1__pO__xLineListener(this : INTEGER64; p_listener : INTEGER64) : INTEGER64;
 VAR
     l_listener : INTEGER64;
 BEGIN
     l_listener := p_listener;
     RETURN 0;
-END NullClip__m_removeLineListener_1__pO;
+END NullClip__m_removeLineListener_1__pO__xLineListener;
 

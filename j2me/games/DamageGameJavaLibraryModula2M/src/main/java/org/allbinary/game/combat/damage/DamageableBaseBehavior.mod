@@ -70,7 +70,7 @@ BEGIN
 END DamageableBaseBehavior__s_getInstance_0;
 PROCEDURE DamageableBaseBehavior__m_getName_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    RETURN jr_classNameOf(this);
+    RETURN jm_getName_0(jr_classOfObject(this));
     RETURN 0;
 END DamageableBaseBehavior__m_getName_0;
 PROCEDURE DamageableBaseBehavior__m_damage_2__pII(this : INTEGER64; p_damage : INTEGER64; p_damageType : INTEGER64) : INTEGER64;

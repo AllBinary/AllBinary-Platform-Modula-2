@@ -84,15 +84,15 @@ BEGIN
     RETURN Float__s_intBitsToFloat_1__hI(l_bits);
     RETURN 0;
 END TsUtil__m_intBitsToFloat_1__pI;
-PROCEDURE TsUtil__m_hashCode_1__pO(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
+PROCEDURE TsUtil__m_hashCode_1__pO__xAny(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
 VAR
     l_anyType : INTEGER64;
 BEGIN
     l_anyType := p_anyType;
     RETURN jm_hashCode_0(l_anyType);
     RETURN 0;
-END TsUtil__m_hashCode_1__pO;
-PROCEDURE TsUtil__m_waitFor_2__pOL(this : INTEGER64; p_any : INTEGER64; p_timeoutMillis : INTEGER64) : INTEGER64;
+END TsUtil__m_hashCode_1__pO__xAny;
+PROCEDURE TsUtil__m_waitFor_2__pOL__xAny_long(this : INTEGER64; p_any : INTEGER64; p_timeoutMillis : INTEGER64) : INTEGER64;
 VAR
     l_any : INTEGER64;
     l_timeoutMillis : INTEGER64;
@@ -106,8 +106,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END TsUtil__m_waitFor_2__pOL;
-PROCEDURE TsUtil__m_getRecord_2__pOI(this : INTEGER64; p_anyType : INTEGER64; p_recordId : INTEGER64) : INTEGER64;
+END TsUtil__m_waitFor_2__pOL__xAny_long;
+PROCEDURE TsUtil__m_getRecord_2__pOI__xAny_int(this : INTEGER64; p_anyType : INTEGER64; p_recordId : INTEGER64) : INTEGER64;
 VAR
     l_anyType : INTEGER64;
     l_recordId : INTEGER64;
@@ -126,13 +126,13 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0);
+    jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN jif1();
     RETURN 0;
-END TsUtil__m_getRecord_2__pOI;
+END TsUtil__m_getRecord_2__pOI__xAny_int;
 PROCEDURE TsUtil__m_compareTo_2__pSS(this : INTEGER64; p_a : INTEGER64; p_b : INTEGER64) : INTEGER64;
 VAR
     l_a : INTEGER64;
@@ -153,7 +153,7 @@ BEGIN
     RETURN jm_equalsIgnoreCase_1__hS(l_a, l_b);
     RETURN 0;
 END TsUtil__m_equalIgnoreCase_2__pSS;
-PROCEDURE TsUtil__m_equalsNotstring_2__pOO(this : INTEGER64; p_anyType : INTEGER64; p_object2 : INTEGER64) : INTEGER64;
+PROCEDURE TsUtil__m_equalsNotstring_2__pOO__xAny_Any(this : INTEGER64; p_anyType : INTEGER64; p_object2 : INTEGER64) : INTEGER64;
 VAR
     l_anyType : INTEGER64;
     l_object2 : INTEGER64;
@@ -162,15 +162,15 @@ BEGIN
     l_object2 := p_object2;
     RETURN jm_equals_1__hO__xAny(l_anyType, l_object2);
     RETURN 0;
-END TsUtil__m_equalsNotstring_2__pOO;
-PROCEDURE TsUtil__m_getClassClassLoader_1__pO(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
+END TsUtil__m_equalsNotstring_2__pOO__xAny_Any;
+PROCEDURE TsUtil__m_getClassClassLoader_1__pO__xAny(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;
 VAR
     l_anyType : INTEGER64;
 BEGIN
     l_anyType := p_anyType;
-    RETURN jm_getClassLoader_0(jr_classNameOf(l_anyType));
+    RETURN jm_getClassLoader_0(jr_classOfObject(l_anyType));
     RETURN 0;
-END TsUtil__m_getClassClassLoader_1__pO;
+END TsUtil__m_getClassClassLoader_1__pO__xAny;
 PROCEDURE TsUtil__m_toNumberFromChar_1__pC(this : INTEGER64; p_value : INTEGER64) : INTEGER64;
 VAR
     l_value : INTEGER64;
@@ -195,7 +195,7 @@ BEGIN
     RETURN jm_getBytes_0(l_string);
     RETURN 0;
 END TsUtil__m_getByteArray_1__pS;
-PROCEDURE TsUtil__m_isItemListener_1__pO(this : INTEGER64; p_owner : INTEGER64) : INTEGER64;
+PROCEDURE TsUtil__m_isItemListener_1__pO__xDisplayable(this : INTEGER64; p_owner : INTEGER64) : INTEGER64;
 VAR
     l_owner : INTEGER64;
 BEGIN
@@ -206,7 +206,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END TsUtil__m_isItemListener_1__pO;
+END TsUtil__m_isItemListener_1__pO__xDisplayable;
 PROCEDURE TsUtil__m_gc_0(this : INTEGER64) : INTEGER64;
 BEGIN
     System__s_gc_0();

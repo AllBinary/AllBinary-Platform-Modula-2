@@ -81,7 +81,7 @@ BEGIN
     END;
     AllBinaryLayer__initFields(this);
     l_localName := 0;
-    l_localName := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))));
+    l_localName := jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -90,7 +90,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setPosition_3__hIII(this, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point));
+    jm_setPosition_3__hUUU(this, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -192,7 +192,7 @@ BEGIN
     RETURN Layer__m_isVisible_0(this);
     RETURN 0;
 END AllBinaryLayer__m_isVisible_0;
-PROCEDURE AllBinaryLayer__m_paint_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryLayer__m_paint_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
 BEGIN
@@ -202,21 +202,21 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryLayer__m_paint_1__pO;
-PROCEDURE AllBinaryLayer__m_onChangeEvent_1__pO(this : INTEGER64; p_layerManagerEvent : INTEGER64) : INTEGER64;
+END AllBinaryLayer__m_paint_1__pO__xGraphics;
+PROCEDURE AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this : INTEGER64; p_layerManagerEvent : INTEGER64) : INTEGER64;
 VAR
     l_layerManagerEvent : INTEGER64;
 BEGIN
     l_layerManagerEvent := p_layerManagerEvent;
     RETURN 0;
-END AllBinaryLayer__m_onChangeEvent_1__pO;
-PROCEDURE AllBinaryLayer__m_paintThreed_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+END AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent;
+PROCEDURE AllBinaryLayer__m_paintThreed_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
     RETURN 0;
-END AllBinaryLayer__m_paintThreed_1__pO;
+END AllBinaryLayer__m_paintThreed_1__pO__xGraphics;
 PROCEDURE AllBinaryLayer__m_getX2_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN ji((jm_getXP_0(this) + jm_getWidth_0(this)));
@@ -273,14 +273,14 @@ BEGIN
     RETURN AllBinaryLayer__uget_viewPosition(this);
     RETURN 0;
 END AllBinaryLayer__m_getViewPosition_0;
-PROCEDURE AllBinaryLayer__m_setViewPosition_1__pO(this : INTEGER64; p_viewPosition : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(this : INTEGER64; p_viewPosition : INTEGER64) : INTEGER64;
 VAR
     l_viewPosition : INTEGER64;
 BEGIN
     l_viewPosition := p_viewPosition;
     AllBinaryLayer__uset_viewPosition(this, l_viewPosition);
     RETURN 0;
-END AllBinaryLayer__m_setViewPosition_1__pO;
+END AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase;
 PROCEDURE AllBinaryLayer__m_getGroupInterface_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0());
@@ -321,7 +321,7 @@ BEGIN
     RETURN ((-1));
     RETURN 0;
 END AllBinaryLayer__m_getMultiPlayerType_0;
-PROCEDURE AllBinaryLayer__m_toStringAppend_1__pO(this : INTEGER64; p_stringBuffer : INTEGER64) : INTEGER64;
+PROCEDURE AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(this : INTEGER64; p_stringBuffer : INTEGER64) : INTEGER64;
 VAR
     l_stringBuffer : INTEGER64;
     l_commonSeps : INTEGER64;
@@ -349,7 +349,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()));
+    jm_append_1__hS(l_stringBuffer, AllBinaryLayer__sget_TYPE());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -361,7 +361,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+    jm_append_1__hU(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -373,7 +373,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+    jm_append_1__hU(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -385,7 +385,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+    jm_append_1__hU(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -418,7 +418,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END AllBinaryLayer__m_toStringAppend_1__pO;
+END AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker;
 PROCEDURE AllBinaryLayer__m_toString_0(this : INTEGER64) : INTEGER64;
 VAR
     l_stringBuffer : INTEGER64;

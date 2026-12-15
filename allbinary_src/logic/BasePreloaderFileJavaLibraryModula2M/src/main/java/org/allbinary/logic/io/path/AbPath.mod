@@ -82,6 +82,7 @@ END AbPath__initFields;
 PROCEDURE AbPath__s_createAbPath_0() : INTEGER64;
 VAR
     l_EMPTY_STRING : INTEGER64;
+    jreturn_N66708 : INTEGER64;
     l_ex : INTEGER64;
 BEGIN
     AbPath__clinit();
@@ -90,7 +91,11 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        RETURN AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+        jreturn_N66708 := AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+        IF (jexc # 0) THEN
+            BREAK;
+        END;
+        RETURN jreturn_N66708;
         BREAK;
     END;
     IF ((jexc # 0) AND (jr_catch(jcid_Exception))) THEN
@@ -267,7 +272,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)));
+    jm_append_1__hO(l_stringBuffer, jm_getPath_0(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

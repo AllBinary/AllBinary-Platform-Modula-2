@@ -97,8 +97,8 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    IF jt(jb((jr_classNameOf(l_anyType) # 0))) THEN
-        l_className := jr_newString1(jr_classNameOf(l_anyType));
+    IF jt(jb((jm_getName_0(jr_classOfObject(l_anyType)) # 0))) THEN
+        l_className := jr_newString1(jm_getName_0(jr_classOfObject(l_anyType)));
         IF (jexc # 0) THEN
             RETURN 0;
         END;

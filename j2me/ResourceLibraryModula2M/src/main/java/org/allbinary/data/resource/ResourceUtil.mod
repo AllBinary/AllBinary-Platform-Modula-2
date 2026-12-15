@@ -100,18 +100,18 @@ BEGIN
     END;
     RETURN 0;
 END ResourceUtil__m_setLoadingPaths_2__pSS;
-PROCEDURE ResourceUtil__m_setClassLoader_1__pO(this : INTEGER64; p_classLoader : INTEGER64) : INTEGER64;
+PROCEDURE ResourceUtil__m_setClassLoader_1__pO__xClassLoader(this : INTEGER64; p_classLoader : INTEGER64) : INTEGER64;
 VAR
     l_classLoader : INTEGER64;
 BEGIN
     l_classLoader := p_classLoader;
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_classNameOf(l_classLoader))), this, jr_str("setClassLoader"));
+    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jm_getName_0(jr_classOfObject(l_classLoader)))), this, jr_str("setClassLoader"));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     ResourceUtil__sset_classLoader(l_classLoader);
     RETURN 0;
-END ResourceUtil__m_setClassLoader_1__pO;
+END ResourceUtil__m_setClassLoader_1__pO__xClassLoader;
 PROCEDURE ResourceUtil__m_getResourceAsStream_1__pS(this : INTEGER64; p_resource : INTEGER64) : INTEGER64;
 VAR
     l_resource : INTEGER64;
@@ -161,7 +161,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_inputStream := jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
+    l_inputStream := jm_getResourceAsStream_1__hS(jr_classOfObject(l_resource), l_resourcePath);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -186,7 +186,7 @@ BEGIN
     RETURN l_inputStream;
     RETURN 0;
 END ResourceUtil__m_getResourceAsStreamAtStart_2__pSI;
-PROCEDURE ResourceUtil__m_addResource_2__pSO(this : INTEGER64; p_resource : INTEGER64; p_value : INTEGER64) : INTEGER64;
+PROCEDURE ResourceUtil__m_addResource_2__pSO__xString_Integer(this : INTEGER64; p_resource : INTEGER64; p_value : INTEGER64) : INTEGER64;
 VAR
     l_resource : INTEGER64;
     l_value : INTEGER64;
@@ -194,5 +194,5 @@ BEGIN
     l_resource := p_resource;
     l_value := p_value;
     RETURN 0;
-END ResourceUtil__m_addResource_2__pSO;
+END ResourceUtil__m_addResource_2__pSO__xString_Integer;
 

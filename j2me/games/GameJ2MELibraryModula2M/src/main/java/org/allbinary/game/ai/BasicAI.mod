@@ -100,7 +100,7 @@ BEGIN
     END;
     RETURN this;
 END BasicAI__new_2;
-PROCEDURE BasicAI__m_processAI_1__pO(this : INTEGER64; p_allBinaryLayerManager : INTEGER64) : INTEGER64;
+PROCEDURE BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(this : INTEGER64; p_allBinaryLayerManager : INTEGER64) : INTEGER64;
 VAR
     l_allBinaryLayerManager : INTEGER64;
 BEGIN
@@ -110,7 +110,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END BasicAI__m_processAI_1__pO;
+END BasicAI__m_processAI_1__pO__xAllBinaryLayerManager;
 PROCEDURE BasicAI__m_processKeyAI_1__pI(this : INTEGER64; p_key : INTEGER64) : INTEGER64;
 VAR
     l_key : INTEGER64;
@@ -149,7 +149,7 @@ BEGIN
 END BasicAI__m_getGameInput_0;
 PROCEDURE BasicAI__m_getName_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    RETURN jr_classNameOf(this);
+    RETURN jm_getName_0(jr_classOfObject(this));
     RETURN 0;
 END BasicAI__m_getName_0;
 PROCEDURE BasicAI__m_toString_0(this : INTEGER64) : INTEGER64;
@@ -172,7 +172,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)));
+    jm_append_1__hU(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

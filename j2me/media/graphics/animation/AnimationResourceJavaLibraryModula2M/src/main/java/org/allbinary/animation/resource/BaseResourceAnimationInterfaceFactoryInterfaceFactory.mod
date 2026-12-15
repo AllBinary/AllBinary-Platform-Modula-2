@@ -97,7 +97,7 @@ BEGIN
     END;
     RETURN 0;
 END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI;
-PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this : INTEGER64; p_imageCache : INTEGER64; p_level : INTEGER64) : INTEGER64;
+PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this : INTEGER64; p_imageCache : INTEGER64; p_level : INTEGER64) : INTEGER64;
 VAR
     l_imageCache : INTEGER64;
     l_level : INTEGER64;
@@ -105,8 +105,8 @@ BEGIN
     l_imageCache := p_imageCache;
     l_level := p_level;
     RETURN 0;
-END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI;
-PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this : INTEGER64; p_resource : INTEGER64; p_animationInterfaceFactoryInterface : INTEGER64) : INTEGER64;
+END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int;
+PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(this : INTEGER64; p_resource : INTEGER64; p_animationInterfaceFactoryInterface : INTEGER64) : INTEGER64;
 VAR
     l_resource : INTEGER64;
     l_animationInterfaceFactoryInterface : INTEGER64;
@@ -124,7 +124,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO;
+END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface;
 PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS(this : INTEGER64; p_resource : INTEGER64) : INTEGER64;
 VAR
     l_resource : INTEGER64;
@@ -157,7 +157,7 @@ BEGIN
     RETURN l_rectangleCanBeNull;
     RETURN 0;
 END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS;
-PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this : INTEGER64; p_resource : INTEGER64; p_rectangle : INTEGER64) : INTEGER64;
+PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(this : INTEGER64; p_resource : INTEGER64; p_rectangle : INTEGER64) : INTEGER64;
 VAR
     l_resource : INTEGER64;
     l_rectangle : INTEGER64;
@@ -169,7 +169,7 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO;
+END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle;
 PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArrays_1__pS(this : INTEGER64; p_resource : INTEGER64) : INTEGER64;
 VAR
     l_resource : INTEGER64;
@@ -189,19 +189,19 @@ BEGIN
     END;
     RETURN 0;
 END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArrays_1__pS;
-PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this : INTEGER64; p_resource : INTEGER64; p_rectangleArrayOfArrays : INTEGER64) : INTEGER64;
+PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(this : INTEGER64; p_resource : INTEGER64; p_rectangleArrayOfArrays : INTEGER64) : INTEGER64;
 VAR
     l_resource : INTEGER64;
     l_rectangleArrayOfArrays : INTEGER64;
 BEGIN
     l_resource := p_resource;
     l_rectangleArrayOfArrays := p_rectangleArrayOfArrays;
-    jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
+    jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN 0;
-END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA;
+END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA;
 PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN 0;
@@ -226,7 +226,7 @@ BEGIN
 END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI;
 PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    RETURN jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
+    RETURN jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(this))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
     RETURN 0;
 END BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0;
 PROCEDURE BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(this : INTEGER64) : INTEGER64;

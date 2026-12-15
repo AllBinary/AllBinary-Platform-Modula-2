@@ -66,7 +66,7 @@ BEGIN
 END BaseTouchInput__m_getList_0;
 PROCEDURE BaseTouchInput__m_toString_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    RETURN jr_classNameOf(this);
+    RETURN jm_getName_0(jr_classOfObject(this));
     RETURN 0;
 END BaseTouchInput__m_toString_0;
 

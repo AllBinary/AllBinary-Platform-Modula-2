@@ -72,7 +72,7 @@ BEGIN
     END;
     RETURN this;
 END ArcedMultiBeamWeaponPart__new_7;
-PROCEDURE ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this : INTEGER64; p_allbinaryLayerManager : INTEGER64; p_angle : INTEGER64; p_otherAngle : INTEGER64; p_weaponProperties : INTEGER64; p_scoreableInterface : INTEGER64) : INTEGER64;
+PROCEDURE ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this : INTEGER64; p_allbinaryLayerManager : INTEGER64; p_angle : INTEGER64; p_otherAngle : INTEGER64; p_weaponProperties : INTEGER64; p_scoreableInterface : INTEGER64) : INTEGER64;
 VAR
     l_allbinaryLayerManager : INTEGER64;
     l_angle : INTEGER64;
@@ -84,7 +84,7 @@ VAR
     l_next : INTEGER64;
     l_weaponLayer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73862 : BOOLEAN;
+    jfirst_N68501 : BOOLEAN;
 BEGIN
     l_allbinaryLayerManager := p_allbinaryLayerManager;
     l_angle := p_angle;
@@ -96,12 +96,12 @@ BEGIN
     l_next := 0;
     l_weaponLayer := 0;
     l_index := 0;
-    jfirst_N73862 := TRUE;
+    jfirst_N68501 := TRUE;
     LOOP
-        IF (NOT jfirst_N73862) THEN
+        IF (NOT jfirst_N68501) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N73862 := FALSE;
+        jfirst_N68501 := FALSE;
         IF (NOT jt(jb((l_index < ArcedMultiBeamWeaponPart__uget_total(this))))) THEN
             BREAK;
         END;
@@ -109,7 +109,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+        jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -119,5 +119,5 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO;
+END ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface;
 

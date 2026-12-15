@@ -76,7 +76,7 @@ BEGIN
     END;
     RETURN this;
 END BasicProjectileWeaponPart__new_6;
-PROCEDURE BasicProjectileWeaponPart__m_processScore_5__pOIIOO(this : INTEGER64; p_allbinaryLayerManager : INTEGER64; p_angle : INTEGER64; p_otherAngle : INTEGER64; p_weaponProperties : INTEGER64; p_scoreableInterface : INTEGER64) : INTEGER64;
+PROCEDURE BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this : INTEGER64; p_allbinaryLayerManager : INTEGER64; p_angle : INTEGER64; p_otherAngle : INTEGER64; p_weaponProperties : INTEGER64; p_scoreableInterface : INTEGER64) : INTEGER64;
 VAR
     l_allbinaryLayerManager : INTEGER64;
     l_angle : INTEGER64;
@@ -94,10 +94,10 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+    jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN 0;
-END BasicProjectileWeaponPart__m_processScore_5__pOIIOO;
+END BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface;
 

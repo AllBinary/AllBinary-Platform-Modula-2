@@ -70,7 +70,7 @@ BEGIN
 END DestroyableBaseBehavior__s_getInstance_0;
 PROCEDURE DestroyableBaseBehavior__m_getName_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    RETURN jr_classNameOf(this);
+    RETURN jm_getName_0(jr_classOfObject(this));
     RETURN 0;
 END DestroyableBaseBehavior__m_getName_0;
 PROCEDURE DestroyableBaseBehavior__m_isDestroyed_0(this : INTEGER64) : INTEGER64;

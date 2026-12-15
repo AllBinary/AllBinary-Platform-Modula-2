@@ -74,7 +74,7 @@ BEGIN
     END;
     RETURN this;
 END Globals__new_0;
-PROCEDURE Globals__m_init_2__pOS(this : INTEGER64; p_classLoader : INTEGER64; p_pathString : INTEGER64) : INTEGER64;
+PROCEDURE Globals__m_init_2__pOS__xClassLoader_String(this : INTEGER64; p_classLoader : INTEGER64; p_pathString : INTEGER64) : INTEGER64;
 VAR
     l_classLoader : INTEGER64;
     l_pathString : INTEGER64;
@@ -121,7 +121,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader));
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classOfObject(l_classLoader)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -184,5 +184,5 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END Globals__m_init_2__pOS;
+END Globals__m_init_2__pOS__xClassLoader_String;
 

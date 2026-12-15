@@ -107,7 +107,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getVersion_0(this)));
+    jm_append_1__hO(l_stringBuffer, jm_getVersion_0(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

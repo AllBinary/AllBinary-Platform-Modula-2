@@ -65,7 +65,7 @@ BEGIN
     END;
     RETURN this;
 END BasicInputMappingHelpPaintable__new_2;
-PROCEDURE BasicInputMappingHelpPaintable__m_update_2__pOO(this : INTEGER64; p_selectedGameKey : INTEGER64; p_selectedInput : INTEGER64) : INTEGER64;
+PROCEDURE BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this : INTEGER64; p_selectedGameKey : INTEGER64; p_selectedInput : INTEGER64) : INTEGER64;
 VAR
     l_selectedGameKey : INTEGER64;
     l_selectedInput : INTEGER64;
@@ -78,7 +78,7 @@ VAR
     l_gameKey : INTEGER64;
     l_list : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69665 : BOOLEAN;
+    jfirst_N67709 : BOOLEAN;
 BEGIN
     l_selectedGameKey := p_selectedGameKey;
     l_selectedInput := p_selectedInput;
@@ -100,12 +100,12 @@ BEGIN
     l_gameKey := 0;
     l_list := 0;
     l_index := 0;
-    jfirst_N69665 := TRUE;
+    jfirst_N67709 := TRUE;
     LOOP
-        IF (NOT jfirst_N69665) THEN
+        IF (NOT jfirst_N67709) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N69665 := FALSE;
+        jfirst_N67709 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -125,7 +125,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))));
+        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -133,13 +133,13 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo);
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN 0;
-END BasicInputMappingHelpPaintable__m_update_2__pOO;
-PROCEDURE BasicInputMappingHelpPaintable__m_get_1__pO(this : INTEGER64; p_keyList : INTEGER64) : INTEGER64;
+END BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input;
+PROCEDURE BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this : INTEGER64; p_keyList : INTEGER64) : INTEGER64;
 VAR
     l_keyList : INTEGER64;
     l_commonSeps : INTEGER64;
@@ -148,7 +148,7 @@ VAR
     l_key : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70340 : BOOLEAN;
+    jfirst_N68384 : BOOLEAN;
 BEGIN
     l_keyList := p_keyList;
     l_commonSeps := CommonSeps__s_getInstance_0();
@@ -166,12 +166,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N70340 := TRUE;
+    jfirst_N68384 := TRUE;
     LOOP
-        IF (NOT jfirst_N70340) THEN
+        IF (NOT jfirst_N68384) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70340 := FALSE;
+        jfirst_N68384 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -213,5 +213,5 @@ BEGIN
     END;
     RETURN jm_toString_0(l_stringBuffer);
     RETURN 0;
-END BasicInputMappingHelpPaintable__m_get_1__pO;
+END BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList;
 

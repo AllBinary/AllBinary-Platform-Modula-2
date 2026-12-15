@@ -77,7 +77,7 @@ BEGIN
 END CollidableBaseBehavior__m_update_0;
 PROCEDURE CollidableBaseBehavior__m_getName_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    RETURN jr_classNameOf(this);
+    RETURN jm_getName_0(jr_classOfObject(this));
     RETURN 0;
 END CollidableBaseBehavior__m_getName_0;
 PROCEDURE CollidableBaseBehavior__m_setCollidable_1__pZ(this : INTEGER64; p_collidable : INTEGER64) : INTEGER64;
@@ -88,28 +88,28 @@ BEGIN
     CollidableBaseBehavior__uset_collidable(this, l_collidable);
     RETURN 0;
 END CollidableBaseBehavior__m_setCollidable_1__pZ;
-PROCEDURE CollidableBaseBehavior__m_isCollidable_1__pO(this : INTEGER64; p_ownerLayer : INTEGER64) : INTEGER64;
+PROCEDURE CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer(this : INTEGER64; p_ownerLayer : INTEGER64) : INTEGER64;
 VAR
     l_ownerLayer : INTEGER64;
 BEGIN
     l_ownerLayer := p_ownerLayer;
     RETURN CollidableBaseBehavior__uget_collidable(this);
     RETURN 0;
-END CollidableBaseBehavior__m_isCollidable_1__pO;
-PROCEDURE CollidableBaseBehavior__m_collide_2__pOO(this : INTEGER64; p_ownerLayer : INTEGER64; p_allbinaryCollidableLayer : INTEGER64) : INTEGER64;
+END CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer;
+PROCEDURE CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this : INTEGER64; p_ownerLayer : INTEGER64; p_allbinaryCollidableLayer : INTEGER64) : INTEGER64;
 VAR
     l_ownerLayer : INTEGER64;
     l_allbinaryCollidableLayer : INTEGER64;
 BEGIN
     l_ownerLayer := p_ownerLayer;
     l_allbinaryCollidableLayer := p_allbinaryCollidableLayer;
-    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))));
+    jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jm_getName_0(jr_classOfObject(this))))));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN 0;
-END CollidableBaseBehavior__m_collide_2__pOO;
-PROCEDURE CollidableBaseBehavior__m_isCollision_2__pOO(this : INTEGER64; p_ownerLayer : INTEGER64; p_collisionLayer : INTEGER64) : INTEGER64;
+END CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer;
+PROCEDURE CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this : INTEGER64; p_ownerLayer : INTEGER64; p_collisionLayer : INTEGER64) : INTEGER64;
 VAR
     l_ownerLayer : INTEGER64;
     l_collisionLayer : INTEGER64;
@@ -118,8 +118,8 @@ BEGIN
     l_collisionLayer := p_collisionLayer;
     RETURN jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
     RETURN 0;
-END CollidableBaseBehavior__m_isCollision_2__pOO;
-PROCEDURE CollidableBaseBehavior__m_isCollisionInterface_2__pOO(this : INTEGER64; p_ownerLayer : INTEGER64; p_collidableInterfaceCompositeInterface : INTEGER64) : INTEGER64;
+END CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer;
+PROCEDURE CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this : INTEGER64; p_ownerLayer : INTEGER64; p_collidableInterfaceCompositeInterface : INTEGER64) : INTEGER64;
 VAR
     l_ownerLayer : INTEGER64;
     l_collidableInterfaceCompositeInterface : INTEGER64;
@@ -128,8 +128,8 @@ BEGIN
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface;
     RETURN jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
     RETURN 0;
-END CollidableBaseBehavior__m_isCollisionInterface_2__pOO;
-PROCEDURE CollidableBaseBehavior__m_collideInterface_2__pOO(this : INTEGER64; p_ownerLayer : INTEGER64; p_collidableInterfaceCompositeInterface : INTEGER64) : INTEGER64;
+END CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface;
+PROCEDURE CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this : INTEGER64; p_ownerLayer : INTEGER64; p_collidableInterfaceCompositeInterface : INTEGER64) : INTEGER64;
 VAR
     l_ownerLayer : INTEGER64;
     l_collidableInterfaceCompositeInterface : INTEGER64;
@@ -141,8 +141,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END CollidableBaseBehavior__m_collideInterface_2__pOO;
-PROCEDURE CollidableBaseBehavior__m_paint_2__pOO(this : INTEGER64; p_ownerLayer : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+END CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface;
+PROCEDURE CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics(this : INTEGER64; p_ownerLayer : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_ownerLayer : INTEGER64;
     l_graphics : INTEGER64;
@@ -150,13 +150,13 @@ BEGIN
     l_ownerLayer := p_ownerLayer;
     l_graphics := p_graphics;
     RETURN 0;
-END CollidableBaseBehavior__m_paint_2__pOO;
-PROCEDURE CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(this : INTEGER64; p_layerInterface : INTEGER64) : INTEGER64;
+END CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics;
+PROCEDURE CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this : INTEGER64; p_layerInterface : INTEGER64) : INTEGER64;
 VAR
     l_layerInterface : INTEGER64;
 BEGIN
     l_layerInterface := p_layerInterface;
     RETURN jgetf_NONE(CollisionTypeFactory__s_getInstance_0());
     RETURN 0;
-END CollidableBaseBehavior__m_getCollisionTypeWith_1__pO;
+END CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer;
 

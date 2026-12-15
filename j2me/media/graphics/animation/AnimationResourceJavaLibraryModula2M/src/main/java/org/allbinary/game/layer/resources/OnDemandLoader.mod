@@ -61,7 +61,7 @@ BEGIN
     END;
     RETURN this;
 END OnDemandLoader__new_3;
-PROCEDURE OnDemandLoader__m_init_3__pOIS(this : INTEGER64; p_imageCache : INTEGER64; p_level : INTEGER64; p_loadingString : INTEGER64) : INTEGER64;
+PROCEDURE OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this : INTEGER64; p_imageCache : INTEGER64; p_level : INTEGER64; p_loadingString : INTEGER64) : INTEGER64;
 VAR
     l_imageCache : INTEGER64;
     l_level : INTEGER64;
@@ -95,8 +95,8 @@ BEGIN
         END;
     END;
     RETURN 0;
-END OnDemandLoader__m_init_3__pOIS;
-PROCEDURE OnDemandLoader__m_initAll_2__pOS(this : INTEGER64; p_imageCache : INTEGER64; p_loadingString : INTEGER64) : INTEGER64;
+END OnDemandLoader__m_init_3__pOIS__xImageCache_int_String;
+PROCEDURE OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this : INTEGER64; p_imageCache : INTEGER64; p_loadingString : INTEGER64) : INTEGER64;
 VAR
     l_imageCache : INTEGER64;
     l_loadingString : INTEGER64;
@@ -104,7 +104,7 @@ VAR
     l_portion : INTEGER64;
     l_onDemandResources : INTEGER64;
     l_onDemandIndex : INTEGER64;
-    jfirst_N70819 : BOOLEAN;
+    jfirst_N67639 : BOOLEAN;
 BEGIN
     l_imageCache := p_imageCache;
     l_loadingString := p_loadingString;
@@ -112,13 +112,13 @@ BEGIN
     l_portion := 120;
     l_onDemandResources := 0;
     l_onDemandIndex := jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-    jfirst_N70819 := TRUE;
+    jfirst_N67639 := TRUE;
     LOOP
-        jfirst_N70819 := FALSE;
+        jfirst_N67639 := FALSE;
         IF (NOT jt(jb((jr_predec(l_onDemandIndex) >= 0)))) THEN
             BREAK;
         END;
-        l_onDemandResources := jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
+        l_onDemandResources := jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -133,8 +133,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END OnDemandLoader__m_initAll_2__pOS;
-PROCEDURE OnDemandLoader__m_initLevel_4__pOOIS(this : INTEGER64; p_layerPlacementInterfaceBasicArrayListFactoryInterface : INTEGER64; p_imageCache : INTEGER64; p_level : INTEGER64; p_loadingString : INTEGER64) : INTEGER64;
+END OnDemandLoader__m_initAll_2__pOS__xImageCache_String;
+PROCEDURE OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this : INTEGER64; p_layerPlacementInterfaceBasicArrayListFactoryInterface : INTEGER64; p_imageCache : INTEGER64; p_level : INTEGER64; p_loadingString : INTEGER64) : INTEGER64;
 VAR
     l_layerPlacementInterfaceBasicArrayListFactoryInterface : INTEGER64;
     l_imageCache : INTEGER64;
@@ -146,7 +146,7 @@ VAR
     l_onDemandArray : INTEGER64;
     l_onDemandResources : INTEGER64;
     l_onDemandIndex : INTEGER64;
-    jfirst_N71443 : BOOLEAN;
+    jfirst_N68263 : BOOLEAN;
 BEGIN
     l_layerPlacementInterfaceBasicArrayListFactoryInterface := p_layerPlacementInterfaceBasicArrayListFactoryInterface;
     l_imageCache := p_imageCache;
@@ -168,13 +168,13 @@ BEGIN
     END;
     l_onDemandResources := 0;
     l_onDemandIndex := jr_alen(l_onDemandArray);
-    jfirst_N71443 := TRUE;
+    jfirst_N68263 := TRUE;
     LOOP
-        jfirst_N71443 := FALSE;
+        jfirst_N68263 := FALSE;
         IF (NOT jt(jb((jr_predec(l_onDemandIndex) >= 0)))) THEN
             BREAK;
         END;
-        l_onDemandResources := jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
+        l_onDemandResources := jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -189,5 +189,5 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END OnDemandLoader__m_initLevel_4__pOOIS;
+END OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String;
 

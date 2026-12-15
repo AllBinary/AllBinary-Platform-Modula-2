@@ -122,7 +122,7 @@ BEGIN
     END;
     RETURN this;
 END LogFormatUtil__new_0;
-PROCEDURE LogFormatUtil__m_get_4__pSSSO(this : INTEGER64; p_className : INTEGER64; p_functionName : INTEGER64; p_specialMessage : INTEGER64; p_exception : INTEGER64) : INTEGER64;
+PROCEDURE LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this : INTEGER64; p_className : INTEGER64; p_functionName : INTEGER64; p_specialMessage : INTEGER64; p_exception : INTEGER64) : INTEGER64;
 VAR
     l_className : INTEGER64;
     l_functionName : INTEGER64;
@@ -138,7 +138,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)));
+    jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -156,7 +156,7 @@ BEGIN
     END;
     RETURN jm_toString_0(l_stringBuffer);
     RETURN 0;
-END LogFormatUtil__m_get_4__pSSSO;
+END LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any;
 PROCEDURE LogFormatUtil__m_getS_3__pSSS(this : INTEGER64; p_className : INTEGER64; p_functionName : INTEGER64; p_specialMessage : INTEGER64) : INTEGER64;
 VAR
     l_className : INTEGER64;
@@ -225,7 +225,7 @@ BEGIN
     RETURN l_stringBuffer;
     RETURN 0;
 END LogFormatUtil__m_getF_2__pSS;
-PROCEDURE LogFormatUtil__m_getO_1__pO(this : INTEGER64; p_exception : INTEGER64) : INTEGER64;
+PROCEDURE LogFormatUtil__m_getO_1__pO__xAny(this : INTEGER64; p_exception : INTEGER64) : INTEGER64;
 VAR
     l_exception : INTEGER64;
     l_stringBuffer : INTEGER64;
@@ -254,7 +254,7 @@ BEGIN
             RETURN 0;
         END;
         IF jt(jb((l_exception # jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))))) THEN
-            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception));
+            jm_append_1__hU(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception));
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -269,5 +269,5 @@ BEGIN
         RETURN jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     END;
     RETURN 0;
-END LogFormatUtil__m_getO_1__pO;
+END LogFormatUtil__m_getO_1__pO__xAny;
 

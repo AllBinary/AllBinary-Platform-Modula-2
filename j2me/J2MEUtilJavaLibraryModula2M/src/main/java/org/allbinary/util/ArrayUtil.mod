@@ -59,17 +59,17 @@ BEGIN
     RETURN ArrayUtil__sget_instance();
     RETURN 0;
 END ArrayUtil__s_getInstance_0;
-PROCEDURE ArrayUtil__m_copyOf_2__pAI(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
+PROCEDURE ArrayUtil__m_copyOf_2__pAI__xAnyA_int(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
 BEGIN
     l_original := p_original;
     l_newLength := p_newLength;
-    RETURN jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original));
+    RETURN jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classOfObject(l_original));
     RETURN 0;
-END ArrayUtil__m_copyOf_2__pAI;
-PROCEDURE ArrayUtil__m_copyOfType_3__pAIO(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64; p_newType : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOf_2__pAI__xAnyA_int;
+PROCEDURE ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64; p_newType : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
@@ -89,8 +89,8 @@ BEGIN
     END;
     RETURN l_copy;
     RETURN 0;
-END ArrayUtil__m_copyOfType_3__pAIO;
-PROCEDURE ArrayUtil__m_copyOfbyte_2__pAI(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class;
+PROCEDURE ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
@@ -108,8 +108,8 @@ BEGIN
     END;
     RETURN l_copy;
     RETURN 0;
-END ArrayUtil__m_copyOfbyte_2__pAI;
-PROCEDURE ArrayUtil__m_copyOfshort_2__pAI(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int;
+PROCEDURE ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
@@ -127,8 +127,8 @@ BEGIN
     END;
     RETURN l_copy;
     RETURN 0;
-END ArrayUtil__m_copyOfshort_2__pAI;
-PROCEDURE ArrayUtil__m_copyOfint_2__pAI(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOfshort_2__pAI__xshortA_int;
+PROCEDURE ArrayUtil__m_copyOfint_2__pAI__xintA_int(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
@@ -146,8 +146,8 @@ BEGIN
     END;
     RETURN l_copy;
     RETURN 0;
-END ArrayUtil__m_copyOfint_2__pAI;
-PROCEDURE ArrayUtil__m_copyOflong_2__pAI(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOfint_2__pAI__xintA_int;
+PROCEDURE ArrayUtil__m_copyOflong_2__pAI__xlongA_int(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
@@ -165,8 +165,8 @@ BEGIN
     END;
     RETURN l_copy;
     RETURN 0;
-END ArrayUtil__m_copyOflong_2__pAI;
-PROCEDURE ArrayUtil__m_copyOfchar_2__pAI(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOflong_2__pAI__xlongA_int;
+PROCEDURE ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
@@ -184,8 +184,8 @@ BEGIN
     END;
     RETURN l_copy;
     RETURN 0;
-END ArrayUtil__m_copyOfchar_2__pAI;
-PROCEDURE ArrayUtil__m_copyOffloat_2__pAI(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOfchar_2__pAI__xcharA_int;
+PROCEDURE ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
@@ -203,8 +203,8 @@ BEGIN
     END;
     RETURN l_copy;
     RETURN 0;
-END ArrayUtil__m_copyOffloat_2__pAI;
-PROCEDURE ArrayUtil__m_copyOfdouble_2__pAI(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int;
+PROCEDURE ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
@@ -222,8 +222,8 @@ BEGIN
     END;
     RETURN l_copy;
     RETURN 0;
-END ArrayUtil__m_copyOfdouble_2__pAI;
-PROCEDURE ArrayUtil__m_copyOfboolean_2__pAI(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int;
+PROCEDURE ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(this : INTEGER64; p_original : INTEGER64; p_newLength : INTEGER64) : INTEGER64;
 VAR
     l_original : INTEGER64;
     l_newLength : INTEGER64;
@@ -241,27 +241,27 @@ BEGIN
     END;
     RETURN l_copy;
     RETURN 0;
-END ArrayUtil__m_copyOfboolean_2__pAI;
-PROCEDURE ArrayUtil__m_reverse_1__pA(this : INTEGER64; p_intArray : INTEGER64) : INTEGER64;
+END ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int;
+PROCEDURE ArrayUtil__m_reverse_1__pA__xintA(this : INTEGER64; p_intArray : INTEGER64) : INTEGER64;
 VAR
     l_intArray : INTEGER64;
     l_length : INTEGER64;
     l_temp : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70021 : BOOLEAN;
+    jfirst_N68923 : BOOLEAN;
 BEGIN
     l_intArray := p_intArray;
     l_length := ji((jr_alen(l_intArray) - 1));
     l_temp := 0;
     l_size := jidiv(l_length, 2);
     l_index := 0;
-    jfirst_N70021 := TRUE;
+    jfirst_N68923 := TRUE;
     LOOP
-        IF (NOT jfirst_N70021) THEN
+        IF (NOT jfirst_N68923) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70021 := FALSE;
+        jfirst_N68923 := FALSE;
         IF (NOT jt(jb((l_index <= l_size)))) THEN
             BREAK;
         END;
@@ -282,8 +282,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END ArrayUtil__m_reverse_1__pA;
-PROCEDURE ArrayUtil__m_flip_3__pAII(this : INTEGER64; p_intArray : INTEGER64; p_width : INTEGER64; p_height : INTEGER64) : INTEGER64;
+END ArrayUtil__m_reverse_1__pA__xintA;
+PROCEDURE ArrayUtil__m_flip_3__pAII__xintA_int_int(this : INTEGER64; p_intArray : INTEGER64; p_width : INTEGER64; p_height : INTEGER64) : INTEGER64;
 VAR
     l_intArray : INTEGER64;
     l_width : INTEGER64;
@@ -293,9 +293,9 @@ VAR
     l_index : INTEGER64;
     l_rowIndex : INTEGER64;
     l_y : INTEGER64;
-    jfirst_N70424 : BOOLEAN;
+    jfirst_N69326 : BOOLEAN;
     l_x : INTEGER64;
-    jfirst_N70432 : BOOLEAN;
+    jfirst_N69334 : BOOLEAN;
 BEGIN
     l_intArray := p_intArray;
     l_width := p_width;
@@ -305,22 +305,22 @@ BEGIN
     l_index := 0;
     l_rowIndex := 0;
     l_y := 0;
-    jfirst_N70424 := TRUE;
+    jfirst_N69326 := TRUE;
     LOOP
-        IF (NOT jfirst_N70424) THEN
+        IF (NOT jfirst_N69326) THEN
             l_y := ji((l_y + 1));
         END;
-        jfirst_N70424 := FALSE;
+        jfirst_N69326 := FALSE;
         IF (NOT jt(jb((l_y <= jidiv(l_length, 2))))) THEN
             BREAK;
         END;
         l_x := 0;
-        jfirst_N70432 := TRUE;
+        jfirst_N69334 := TRUE;
         LOOP
-            IF (NOT jfirst_N70432) THEN
+            IF (NOT jfirst_N69334) THEN
                 l_x := ji((l_x + 1));
             END;
-            jfirst_N70432 := FALSE;
+            jfirst_N69334 := FALSE;
             IF (NOT jt(jb((l_x < l_width)))) THEN
                 BREAK;
             END;
@@ -347,8 +347,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END ArrayUtil__m_flip_3__pAII;
-PROCEDURE ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this : INTEGER64; p_twoDimensionalIntArray : INTEGER64) : INTEGER64;
+END ArrayUtil__m_flip_3__pAII__xintA_int_int;
+PROCEDURE ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this : INTEGER64; p_twoDimensionalIntArray : INTEGER64) : INTEGER64;
 VAR
     l_twoDimensionalIntArray : INTEGER64;
     l_stringBuffer : INTEGER64;
@@ -356,9 +356,9 @@ VAR
     l_endIndex : INTEGER64;
     l_endIndex2 : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71144 : BOOLEAN;
+    jfirst_N70046 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N71191 : BOOLEAN;
+    jfirst_N70093 : BOOLEAN;
 BEGIN
     l_twoDimensionalIntArray := p_twoDimensionalIntArray;
     l_stringBuffer := StringMaker__new_0();
@@ -375,12 +375,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N71144 := TRUE;
+    jfirst_N70046 := TRUE;
     LOOP
-        IF (NOT jfirst_N71144) THEN
+        IF (NOT jfirst_N70046) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71144 := FALSE;
+        jfirst_N70046 := FALSE;
         IF (NOT jt(jb((l_index < l_endIndex)))) THEN
             BREAK;
         END;
@@ -389,12 +389,12 @@ BEGIN
             BREAK;
         END;
         l_index2 := 0;
-        jfirst_N71191 := TRUE;
+        jfirst_N70093 := TRUE;
         LOOP
-            IF (NOT jfirst_N71191) THEN
+            IF (NOT jfirst_N70093) THEN
                 l_index2 := ji((l_index2 + 1));
             END;
-            jfirst_N71191 := FALSE;
+            jfirst_N70093 := FALSE;
             IF (NOT jt(jb((l_index2 < l_endIndex2)))) THEN
                 BREAK;
             END;
@@ -424,14 +424,14 @@ BEGIN
     END;
     RETURN jm_toString_0(l_stringBuffer);
     RETURN 0;
-END ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA;
-PROCEDURE ArrayUtil__m_toStringFromObjectArray_1__pA(this : INTEGER64; p_objectArray : INTEGER64) : INTEGER64;
+END ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA;
+PROCEDURE ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this : INTEGER64; p_objectArray : INTEGER64) : INTEGER64;
 VAR
     l_objectArray : INTEGER64;
     l_stringBuffer : INTEGER64;
     l_commonSeps : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71693 : BOOLEAN;
+    jfirst_N70595 : BOOLEAN;
 BEGIN
     l_objectArray := p_objectArray;
     l_stringBuffer := StringMaker__new_0();
@@ -443,12 +443,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N71693 := TRUE;
+    jfirst_N70595 := TRUE;
     LOOP
-        IF (NOT jfirst_N71693) THEN
+        IF (NOT jfirst_N70595) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71693 := FALSE;
+        jfirst_N70595 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_objectArray))))) THEN
             BREAK;
         END;
@@ -466,14 +466,14 @@ BEGIN
     END;
     RETURN jm_toString_0(l_stringBuffer);
     RETURN 0;
-END ArrayUtil__m_toStringFromObjectArray_1__pA;
-PROCEDURE ArrayUtil__m_toStringFromByteArray_1__pA(this : INTEGER64; p_byteArray : INTEGER64) : INTEGER64;
+END ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA;
+PROCEDURE ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this : INTEGER64; p_byteArray : INTEGER64) : INTEGER64;
 VAR
     l_byteArray : INTEGER64;
     l_stringBuffer : INTEGER64;
     l_commonSeps : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N72073 : BOOLEAN;
+    jfirst_N70975 : BOOLEAN;
 BEGIN
     l_byteArray := p_byteArray;
     l_stringBuffer := StringMaker__new_0();
@@ -485,12 +485,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N72073 := TRUE;
+    jfirst_N70975 := TRUE;
     LOOP
-        IF (NOT jfirst_N72073) THEN
+        IF (NOT jfirst_N70975) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N72073 := FALSE;
+        jfirst_N70975 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_byteArray))))) THEN
             BREAK;
         END;
@@ -508,5 +508,5 @@ BEGIN
     END;
     RETURN jm_toString_0(l_stringBuffer);
     RETURN 0;
-END ArrayUtil__m_toStringFromByteArray_1__pA;
+END ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA;
 

@@ -68,7 +68,7 @@ BEGIN
     RETURN AnimationFrameToImageUtil__sget_instance();
     RETURN 0;
 END AnimationFrameToImageUtil__s_getInstance_0;
-PROCEDURE AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this : INTEGER64; p_width : INTEGER64; p_height : INTEGER64; p_animationInterface : INTEGER64) : INTEGER64;
+PROCEDURE AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(this : INTEGER64; p_width : INTEGER64; p_height : INTEGER64; p_animationInterface : INTEGER64) : INTEGER64;
 VAR
     l_width : INTEGER64;
     l_height : INTEGER64;
@@ -81,7 +81,7 @@ BEGIN
     l_width := p_width;
     l_height := p_height;
     l_animationInterface := p_animationInterface;
-    l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1)));
+    l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -105,8 +105,8 @@ BEGIN
     END;
     RETURN l_image;
     RETURN 0;
-END AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO;
-PROCEDURE AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this : INTEGER64; p_width : INTEGER64; p_height : INTEGER64; p_animationInterface : INTEGER64) : INTEGER64;
+END AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation;
+PROCEDURE AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(this : INTEGER64; p_width : INTEGER64; p_height : INTEGER64; p_animationInterface : INTEGER64) : INTEGER64;
 VAR
     l_width : INTEGER64;
     l_height : INTEGER64;
@@ -117,7 +117,7 @@ BEGIN
     l_width := p_width;
     l_height := p_height;
     l_animationInterface := p_animationInterface;
-    l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height);
+    l_image := jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), l_width, l_height);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -131,5 +131,5 @@ BEGIN
     END;
     RETURN l_image;
     RETURN 0;
-END AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO;
+END AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation;
 
