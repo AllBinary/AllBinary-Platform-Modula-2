@@ -76,7 +76,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_addList_1__hO(this, l_list);
+        jm_addList_1__hO__xBasicArrayList(this, l_list);
         IF (jexc # 0) THEN
             BREAK;
         END;

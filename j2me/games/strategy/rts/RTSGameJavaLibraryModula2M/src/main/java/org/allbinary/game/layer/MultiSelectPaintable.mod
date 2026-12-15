@@ -77,7 +77,7 @@ VAR
     l_font : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -100,11 +100,11 @@ VAR
     l_list : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77804 : BOOLEAN;
+    jfirst_N77819 : BOOLEAN;
     l_rtsLayer : INTEGER64;
     l_COMMA_SEP : INTEGER64;
     l_stringBuffer : INTEGER64;
-    jfirst_N78161 : BOOLEAN;
+    jfirst_N78176 : BOOLEAN;
     l_rootName : INTEGER64;
 BEGIN
     l_list := p_list;
@@ -121,12 +121,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jm_size_0(l_list) - 1));
-    jfirst_N77804 := TRUE;
+    jfirst_N77819 := TRUE;
     LOOP
-        IF (NOT jfirst_N77804) THEN
+        IF (NOT jfirst_N77819) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N77804 := FALSE;
+        jfirst_N77819 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -153,12 +153,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1));
-    jfirst_N78161 := TRUE;
+    jfirst_N78176 := TRUE;
     LOOP
-        IF (NOT jfirst_N78161) THEN
+        IF (NOT jfirst_N78176) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N78161 := FALSE;
+        jfirst_N78176 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;

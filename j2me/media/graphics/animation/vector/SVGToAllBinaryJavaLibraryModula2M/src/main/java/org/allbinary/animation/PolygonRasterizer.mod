@@ -64,7 +64,7 @@ VAR
     l_height : INTEGER64;
     l_pointCount : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N66171 : BOOLEAN;
+    jfirst_N66157 : BOOLEAN;
 BEGIN
     l_svgPath := p_svgPath;
     l_pathX := p_pathX;
@@ -77,12 +77,12 @@ BEGIN
         RETURN 0;
     END;
     l_i := 0;
-    jfirst_N66171 := TRUE;
+    jfirst_N66157 := TRUE;
     LOOP
-        IF (NOT jfirst_N66171) THEN
+        IF (NOT jfirst_N66157) THEN
             l_i := ji((l_i + 1));
         END;
-        jfirst_N66171 := FALSE;
+        jfirst_N66157 := FALSE;
         IF (NOT jt(jb((l_i < jr_alen(l_pixelBuffer))))) THEN
             BREAK;
         END;
@@ -116,28 +116,28 @@ VAR
     l_minY : INTEGER64;
     l_maxY : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N66781 : BOOLEAN;
+    jfirst_N66767 : BOOLEAN;
     l_scanlineX : INTEGER64;
     l_scanY : INTEGER64;
-    jfirst_N67299 : BOOLEAN;
+    jfirst_N67285 : BOOLEAN;
     l_intersectCount : INTEGER64;
-    jfirst_N67334 : BOOLEAN;
+    jfirst_N67320 : BOOLEAN;
     l_next : INTEGER64;
     l_x1 : INTEGER64;
     l_y1 : INTEGER64;
     l_x2 : INTEGER64;
     l_y2 : INTEGER64;
     l_interX : INTEGER64;
-    jfirst_N67936 : BOOLEAN;
+    jfirst_N67922 : BOOLEAN;
     l_j : INTEGER64;
-    jfirst_N67944 : BOOLEAN;
+    jfirst_N67930 : BOOLEAN;
     l_temp : INTEGER64;
-    jfirst_N68295 : BOOLEAN;
+    jfirst_N68281 : BOOLEAN;
     l_startX : INTEGER64;
     l_endX : INTEGER64;
     l_rowOffset : INTEGER64;
     l_pixelX : INTEGER64;
-    jfirst_N68580 : BOOLEAN;
+    jfirst_N68566 : BOOLEAN;
 BEGIN
     l_polyX := p_polyX;
     l_polyY := p_polyY;
@@ -164,12 +164,12 @@ BEGIN
     l_minY := l_height;
     l_maxY := 0;
     l_i := 0;
-    jfirst_N66781 := TRUE;
+    jfirst_N66767 := TRUE;
     LOOP
-        IF (NOT jfirst_N66781) THEN
+        IF (NOT jfirst_N66767) THEN
             l_i := ji((l_i + 1));
         END;
-        jfirst_N66781 := FALSE;
+        jfirst_N66767 := FALSE;
         IF (NOT jt(jb((l_i < l_numPoints)))) THEN
             BREAK;
         END;
@@ -208,23 +208,23 @@ BEGIN
         RETURN 0;
     END;
     l_scanY := l_minY;
-    jfirst_N67299 := TRUE;
+    jfirst_N67285 := TRUE;
     LOOP
-        IF (NOT jfirst_N67299) THEN
+        IF (NOT jfirst_N67285) THEN
             l_scanY := ji((l_scanY + 1));
         END;
-        jfirst_N67299 := FALSE;
+        jfirst_N67285 := FALSE;
         IF (NOT jt(jb((l_scanY <= l_maxY)))) THEN
             BREAK;
         END;
         l_intersectCount := 0;
         l_i := 0;
-        jfirst_N67334 := TRUE;
+        jfirst_N67320 := TRUE;
         LOOP
-            IF (NOT jfirst_N67334) THEN
+            IF (NOT jfirst_N67320) THEN
                 l_i := ji((l_i + 1));
             END;
-            jfirst_N67334 := FALSE;
+            jfirst_N67320 := FALSE;
             IF (NOT jt(jb((l_i < l_numPoints)))) THEN
                 BREAK;
             END;
@@ -253,22 +253,22 @@ BEGIN
             BREAK;
         END;
         l_i := 0;
-        jfirst_N67936 := TRUE;
+        jfirst_N67922 := TRUE;
         LOOP
-            IF (NOT jfirst_N67936) THEN
+            IF (NOT jfirst_N67922) THEN
                 l_i := ji((l_i + 1));
             END;
-            jfirst_N67936 := FALSE;
+            jfirst_N67922 := FALSE;
             IF (NOT jt(jb((l_i < ji((l_intersectCount - 1)))))) THEN
                 BREAK;
             END;
             l_j := ji((l_i + 1));
-            jfirst_N67944 := TRUE;
+            jfirst_N67930 := TRUE;
             LOOP
-                IF (NOT jfirst_N67944) THEN
+                IF (NOT jfirst_N67930) THEN
                     l_j := ji((l_j + 1));
                 END;
-                jfirst_N67944 := FALSE;
+                jfirst_N67930 := FALSE;
                 IF (NOT jt(jb((l_j < l_intersectCount)))) THEN
                     BREAK;
                 END;
@@ -295,12 +295,12 @@ BEGIN
             BREAK;
         END;
         l_i := 0;
-        jfirst_N68295 := TRUE;
+        jfirst_N68281 := TRUE;
         LOOP
-            IF (NOT jfirst_N68295) THEN
+            IF (NOT jfirst_N68281) THEN
                 l_i := ji((l_i + 2));
             END;
-            jfirst_N68295 := FALSE;
+            jfirst_N68281 := FALSE;
             IF (NOT jt(jb((l_i < l_intersectCount)))) THEN
                 BREAK;
             END;
@@ -323,12 +323,12 @@ BEGIN
             END;
             l_rowOffset := ji((l_scanY * l_width));
             l_pixelX := l_startX;
-            jfirst_N68580 := TRUE;
+            jfirst_N68566 := TRUE;
             LOOP
-                IF (NOT jfirst_N68580) THEN
+                IF (NOT jfirst_N68566) THEN
                     l_pixelX := ji((l_pixelX + 1));
                 END;
-                jfirst_N68580 := FALSE;
+                jfirst_N68566 := FALSE;
                 IF (NOT jt(jb((l_pixelX <= l_endX)))) THEN
                     BREAK;
                 END;

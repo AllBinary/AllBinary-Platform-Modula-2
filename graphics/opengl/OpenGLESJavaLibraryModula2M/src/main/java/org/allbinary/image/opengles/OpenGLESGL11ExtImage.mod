@@ -111,7 +111,7 @@ BEGIN
         RETURN 0;
     END;
     l_gl11 := l_gl;
-    IF jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl11)) THEN
+    IF jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11)) THEN
         jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
         IF (jexc # 0) THEN
             RETURN 0;

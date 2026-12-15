@@ -122,7 +122,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RETURN Image__new_3(l_display, l_width, l_height);
+    RETURN SwtGraphicsImage__new_3(l_display, l_width, l_height);
     RETURN 0;
 END ImageUtil__m_create_2__pII;
 PROCEDURE ImageUtil__m_createBufferedImage_3__pAIZ(this : INTEGER64; p_bufferedImageArray : INTEGER64; p_percent : INTEGER64; p_scale : INTEGER64) : INTEGER64;
@@ -135,7 +135,7 @@ VAR
     l_bufferedImage : INTEGER64;
     l_imageData : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N91094 : BOOLEAN;
+    jfirst_N96644 : BOOLEAN;
     l_newWidth : INTEGER64;
     l_newHeight : INTEGER64;
 BEGIN
@@ -150,12 +150,12 @@ BEGIN
     l_bufferedImage := 0;
     l_imageData := 0;
     l_index := 0;
-    jfirst_N91094 := TRUE;
+    jfirst_N96644 := TRUE;
     LOOP
-        IF (NOT jfirst_N91094) THEN
+        IF (NOT jfirst_N96644) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N91094 := FALSE;
+        jfirst_N96644 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -169,7 +169,7 @@ BEGIN
         END;
         l_newWidth := (jidiv(ji((jgetf_width(l_imageData) * l_percent)), 100));
         l_newHeight := (jidiv(ji((jgetf_height(l_imageData) * l_percent)), 100));
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
+        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -190,7 +190,7 @@ VAR
     l_bufferedImage : INTEGER64;
     l_imageData : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N91769 : BOOLEAN;
+    jfirst_N97319 : BOOLEAN;
     l_newWidth : INTEGER64;
     l_newHeight : INTEGER64;
 BEGIN
@@ -205,12 +205,12 @@ BEGIN
     l_bufferedImage := 0;
     l_imageData := 0;
     l_index := 0;
-    jfirst_N91769 := TRUE;
+    jfirst_N97319 := TRUE;
     LOOP
-        IF (NOT jfirst_N91769) THEN
+        IF (NOT jfirst_N97319) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N91769 := FALSE;
+        jfirst_N97319 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -224,7 +224,7 @@ BEGIN
         END;
         l_newWidth := jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_width(l_imageData)))) * jf(l_percent))))));
         l_newHeight := jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_height(l_imageData)))) * jf(l_percent))))));
-        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
+        jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -244,7 +244,7 @@ VAR
     l_size : INTEGER64;
     l_scaledBufferedImageArray : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N92372 : BOOLEAN;
+    jfirst_N97922 : BOOLEAN;
 BEGIN
     l_bufferedImageArray := p_bufferedImageArray;
     l_width := p_width;
@@ -256,12 +256,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N92372 := TRUE;
+    jfirst_N97922 := TRUE;
     LOOP
-        IF (NOT jfirst_N92372) THEN
+        IF (NOT jfirst_N97922) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N92372 := FALSE;
+        jfirst_N97922 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -285,7 +285,7 @@ BEGIN
     l_bufferedImage := p_bufferedImage;
     l_newWidth := p_newWidth;
     l_newHeight := p_newHeight;
-    RETURN jm_createBufferedImage5_4__hOIIZ(this, l_bufferedImage, l_newWidth, l_newHeight, 1);
+    RETURN jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1);
     RETURN 0;
 END ImageUtil__m_createBufferedImage4_3__pOII;
 PROCEDURE ImageUtil__m_createBufferedImage5_4__pOIIZ(this : INTEGER64; p_bufferedImage : INTEGER64; p_newWidth : INTEGER64; p_newHeight : INTEGER64; p_scale : INTEGER64) : INTEGER64;
@@ -299,7 +299,7 @@ BEGIN
     l_newWidth := p_newWidth;
     l_newHeight := p_newHeight;
     l_scale := p_scale;
-    RETURN jm_createBufferedImage6_5__hOIIZZ(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
+    RETURN jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
     RETURN 0;
 END ImageUtil__m_createBufferedImage5_4__pOIIZ;
 PROCEDURE ImageUtil__m_createBufferedImage6_5__pOIIZZ(this : INTEGER64; p_bufferedImage : INTEGER64; p_newWidth : INTEGER64; p_newHeight : INTEGER64; p_scale : INTEGER64; p_allowTranslate : INTEGER64) : INTEGER64;
@@ -359,7 +359,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    l_newBufferedImage := Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight);
+    l_newBufferedImage := SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -379,7 +379,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setTransform_1__hO(l_gc, l_affineTransform);
+    jm_setTransform_1__hO__xTransform(l_gc, l_affineTransform);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -391,7 +391,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight);
+    jm_drawImage_9__hOIIUUIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -418,11 +418,11 @@ BEGIN
     l_dy := p_dy;
     l_width := p_width;
     l_height := p_height;
-    l_imageCanvas := Canvas__new_2(l_parent, SWT__sget_NONE());
+    l_imageCanvas := SwtWidgetsCanvas__new_2(l_parent, SWT__sget_NONE());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addPaintListener_1__hO(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height));
+    jm_addPaintListener_1__hO__xPaintListener(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -536,7 +536,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_drawImage_9__hOIIUIIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this));
+    jm_drawImage_9__hOIIUUIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

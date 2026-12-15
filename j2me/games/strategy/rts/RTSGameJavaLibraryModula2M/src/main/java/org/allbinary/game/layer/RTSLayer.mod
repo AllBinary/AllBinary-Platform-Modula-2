@@ -281,7 +281,7 @@ VAR
     l_viewPosition2 : INTEGER64;
 BEGIN
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -298,11 +298,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setTiledLayer_1__hO(l_viewPosition2, l_tiledLayer);
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition2, l_tiledLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_updateWaypointBehavior_1__hO(this, l_geographicMapInterface);
+    jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -313,7 +313,7 @@ VAR
     l_geographicMapInterface : INTEGER64;
 BEGIN
     l_geographicMapInterface := p_geographicMapInterface;
-    jm_update_1__hO(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
+    jm_update_1__hO__xBasicGeographicMap(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -324,7 +324,7 @@ VAR
     l_rtsPlayerLayerInterface : INTEGER64;
 BEGIN
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
-    jm_addListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this);
+    jm_addListener_1__hO__xAllBinaryLayer(ViewPositionEventHandler__s_getInstance_0(), this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -405,7 +405,7 @@ BEGIN
     l_allBinaryLayerManager := p_allBinaryLayerManager;
     LOOP
         IF jt(jm_isCompleted_0(this)) THEN
-            jm_processBuiltTick_1__hO(this, l_allBinaryLayerManager);
+            jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -463,7 +463,7 @@ VAR
     l_viewY : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    MultiPlayerGameLayer__m_paintFirst_1__hO(this, l_graphics);
+    MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -479,7 +479,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintXY_3__hOII(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -617,7 +617,7 @@ VAR
     l_waypointBehaviorBase : INTEGER64;
 BEGIN
     l_targetGameLayer := p_targetGameLayer;
-    l_anotherTargetDistance := jm_getDistance_2__hOO(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer);
+    l_anotherTargetDistance := jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -625,7 +625,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setTargetWithDistance_2__hOI(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance);
+    jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

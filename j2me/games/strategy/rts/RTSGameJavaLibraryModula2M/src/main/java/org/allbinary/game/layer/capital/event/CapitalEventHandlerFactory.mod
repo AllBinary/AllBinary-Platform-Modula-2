@@ -31,7 +31,7 @@ END CapitalEventHandlerFactory__sset_capitalEventHandlerArray;
 PROCEDURE CapitalEventHandlerFactory__clinit() : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N67645 : BOOLEAN;
+    jfirst_N68855 : BOOLEAN;
 BEGIN
     IF (CapitalEventHandlerFactory__sinit # 0) THEN
         RETURN 0;
@@ -40,12 +40,12 @@ BEGIN
     Object__clinit();
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray := jr_newArray(10);
     l_index := ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
-    jfirst_N67645 := TRUE;
+    jfirst_N68855 := TRUE;
     LOOP
-        IF (NOT jfirst_N67645) THEN
+        IF (NOT jfirst_N68855) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N67645 := FALSE;
+        jfirst_N68855 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -100,16 +100,16 @@ END CapitalEventHandlerFactory__s_getInstance_1__pO;
 PROCEDURE CapitalEventHandlerFactory__s_removeAll_0() : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N67944 : BOOLEAN;
+    jfirst_N69154 : BOOLEAN;
 BEGIN
     CapitalEventHandlerFactory__clinit();
     l_index := ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
-    jfirst_N67944 := TRUE;
+    jfirst_N69154 := TRUE;
     LOOP
-        IF (NOT jfirst_N67944) THEN
+        IF (NOT jfirst_N69154) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N67944 := FALSE;
+        jfirst_N69154 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;

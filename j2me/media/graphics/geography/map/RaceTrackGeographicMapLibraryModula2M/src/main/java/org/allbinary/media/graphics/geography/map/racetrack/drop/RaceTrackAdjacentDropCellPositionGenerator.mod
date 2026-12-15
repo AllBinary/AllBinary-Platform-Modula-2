@@ -101,7 +101,7 @@ VAR
     l_geographicMapCellPosition : INTEGER64;
     l_raceTrackGeographicMapCellType : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75470 : BOOLEAN;
+    jfirst_N75528 : BOOLEAN;
 BEGIN
     l_column := p_column;
     l_row := p_row;
@@ -134,9 +134,9 @@ BEGIN
     l_geographicMapCellPosition := 0;
     l_raceTrackGeographicMapCellType := 0;
     l_index := jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this));
-    jfirst_N75470 := TRUE;
+    jfirst_N75528 := TRUE;
     LOOP
-        jfirst_N75470 := FALSE;
+        jfirst_N75528 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -144,11 +144,11 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition);
+        l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jnot(jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_raceTrackGeographicMapCellType))) THEN
+        IF jt(jnot(jm_isPath_1__hO__xRaceTrackGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_raceTrackGeographicMapCellType))) THEN
             l_nonRoadGeographicMapCellPosition := l_geographicMapCellPosition;
             BREAK;
         END;
@@ -170,7 +170,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RaceTrackDropCellPositionGenerator__m_update_2__hOO(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
+    RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -194,7 +194,7 @@ VAR
     l_list : INTEGER64;
     l_geographicMapCellType : INTEGER64;
     l_index2 : INTEGER64;
-    jfirst_N77226 : BOOLEAN;
+    jfirst_N77284 : BOOLEAN;
 BEGIN
     l_allBinaryLayerManager := p_allBinaryLayerManager;
     l_index := p_index;
@@ -213,8 +213,8 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    IF jt(jnot(jm_isCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_geographicMapCellPosition))) THEN
-        l_direction := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil(this), l_randomGeographicMapCellPosition, l_geographicMapCellPosition);
+    IF jt(jnot(jm_isCellPositionWithDrop_1__hO__xGeographicMapCellPosition(l_dropCellPositionHistory, l_geographicMapCellPosition))) THEN
+        l_direction := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil(this), l_randomGeographicMapCellPosition, l_geographicMapCellPosition);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -229,7 +229,7 @@ BEGIN
                 RETURN 0;
             END;
         END;
-        jm_put_2__hSO(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), jgetf_NAME(DirectionFactory__s_getInstance_0()), l_direction);
+        jm_put_2__hSO__xString_Direction(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), jgetf_NAME(DirectionFactory__s_getInstance_0()), l_direction);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -249,38 +249,38 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        l_layerInterface := jm_getNextInstance_4__hOIII(jm_getRandomInstance_0(RaceTrackAdjacentDropLayerFactory__s_getInstance_0()), RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), l_x, l_y, l_z);
+        l_layerInterface := jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getRandomInstance_0(RaceTrackAdjacentDropLayerFactory__s_getInstance_0()), RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), l_x, l_y, l_z);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
         l_baseRaceTrackGeographicMap := RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this);
-        l_list := jm_getAll_4__hOOOO(RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil(this), l_baseRaceTrackGeographicMap, l_randomGeographicMapCellPosition, l_layerInterface, BasicArrayListD__new_0());
+        l_list := jm_getAll_4__hOOOO__xBaseRaceTrackGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayListD(RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil(this), l_baseRaceTrackGeographicMap, l_randomGeographicMapCellPosition, l_layerInterface, BasicArrayListD__new_0());
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        IF jt(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_list)) THEN
+        IF jt(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_list)) THEN
             RETURN 0;
         END;
         l_geographicMapCellType := 0;
         l_index2 := jm_size_0(l_list);
-        jfirst_N77226 := TRUE;
+        jfirst_N77284 := TRUE;
         LOOP
-            jfirst_N77226 := FALSE;
+            jfirst_N77284 := FALSE;
             IF (NOT jt(jb((jr_predec(l_index2) >= 0)))) THEN
                 BREAK;
             END;
-            l_geographicMapCellType := jm_getCellTypeAt_1__hO(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), jm_get_1__hI(l_list, l_index2));
+            l_geographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), jm_get_1__hI(l_list, l_index2));
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            IF jt(jm_isPath_1__hO(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this), l_geographicMapCellType)) THEN
+            IF jt(jm_isPath_1__hO__xGeographicMapCellType(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this), l_geographicMapCellType)) THEN
                 RETURN 0;
             END;
         END;
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_addAll_2__hOO(l_dropCellPositionHistory, l_list, l_layerInterface);
+        jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer(l_dropCellPositionHistory, l_list, l_layerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

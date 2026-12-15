@@ -98,15 +98,15 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_add_1__hO(l_list, l_LEFT);
+        jm_add_1__hO__xTouchButton(l_list, l_LEFT);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_add_1__hO(l_list, l_RIGHT);
+        jm_add_1__hO__xTouchButton(l_list, l_RIGHT);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_add_1__hO(l_list, l_START);
+        jm_add_1__hO__xTouchButton(l_list, l_START);
         IF (jexc # 0) THEN
             BREAK;
         END;

@@ -70,11 +70,11 @@ BEGIN
     SimpleGeographicMap__uset_name(this, l_name);
     SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(this, l_cellTypeIdToGeographicMapCellType);
     SimpleGeographicMap__uset_tiledLayer(this, l_tiledLayer);
-    jm_setBackgroundBasicColor_1__hO(this, l_backgroundBasicColor);
+    jm_setBackgroundBasicColor_1__hO__xBasicColor(this, l_backgroundBasicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setForegroundBasicColor_1__hO(this, l_foregroundBasicColor);
+    jm_setForegroundBasicColor_1__hO__xBasicColor(this, l_foregroundBasicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

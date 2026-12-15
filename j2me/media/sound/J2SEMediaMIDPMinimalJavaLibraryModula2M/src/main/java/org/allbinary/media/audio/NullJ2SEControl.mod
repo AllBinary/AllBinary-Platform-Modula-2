@@ -14,7 +14,7 @@
 (*  *)
 (* Generated Code Do Not Modify *)
 (* jpackage org.allbinary.media.audio *)
-(* jclass NullJ2SEControl extends Control *)
+(* jclass NullJ2SEControl extends SoundControl *)
 VAR NullJ2SEControl__sinit : INTEGER64 = 0;
 PROCEDURE NullJ2SEControl__clinit() : INTEGER64;
 BEGIN
@@ -22,7 +22,7 @@ BEGIN
         RETURN 0;
     END;
     NullJ2SEControl__sinit := 1;
-    Control__clinit();
+    SoundControl__clinit();
     RETURN 0;
 END NullJ2SEControl__clinit;
 PROCEDURE NullJ2SEControl__initFields(this : INTEGER64) : INTEGER64;
@@ -34,7 +34,7 @@ VAR
     l_type : INTEGER64;
 BEGIN
     l_type := p_type;
-    Control__init_1(this, l_type);
+    SoundControl__init_1(this, l_type);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -78,7 +78,7 @@ VAR
     l_font : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -98,7 +98,7 @@ VAR
     l_list : INTEGER64;
     l_total : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77123 : BOOLEAN;
+    jfirst_N77138 : BOOLEAN;
     l_geographicMapCellPosition : INTEGER64;
 BEGIN
     WaypointInfoHudPaintable__m_updateSelectionInfo_0(this);
@@ -112,9 +112,9 @@ BEGIN
     END;
     l_total := 0;
     l_index := jm_size_0(l_list);
-    jfirst_N77123 := TRUE;
+    jfirst_N77138 := TRUE;
     LOOP
-        jfirst_N77123 := FALSE;
+        jfirst_N77138 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -141,7 +141,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics);
+    WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

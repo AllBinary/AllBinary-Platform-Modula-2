@@ -179,7 +179,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_track_1__hO(this, l_geographicMapCellPosition);
+        jm_track_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -194,8 +194,8 @@ VAR
     l_geographicMapCellPosition : INTEGER64;
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    IF jt(jnot(jm_contains_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition))) THEN
-        jm_add_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
+    IF jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition))) THEN
+        jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -224,7 +224,7 @@ VAR
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     l_localList := GeographicMapCellHistory__uget_list(this);
-    l_index := jm_indexOf_1__hO(l_localList, l_geographicMapCellPosition);
+    l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -347,8 +347,8 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jnot(jm_contains_1__hO(l_localList, l_geographicMapCellPosition))) THEN
-            jm_add_1__hO(l_inPathButNotTrackedList, l_geographicMapCellPosition);
+        IF jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition))) THEN
+            jm_add_1__hO__xGeographicMapCellPosition(l_inPathButNotTrackedList, l_geographicMapCellPosition);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -367,7 +367,7 @@ VAR
     l_value : INTEGER64;
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_index := jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
+    l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -392,7 +392,7 @@ VAR
     l_TRUE : INTEGER64;
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_index := jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
+    l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -404,7 +404,7 @@ BEGIN
         END;
         l_TRUE := jgetf_TRUE(GeographicMapCellHistory__uget_booleanFactory(this));
         IF jt(jb((l_value # l_TRUE))) THEN
-            jm_set_2__hIO(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE);
+            jm_set_2__hIO__xint_Boolean(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -485,7 +485,7 @@ BEGIN
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        jm_set_2__hIO(l_localVisitedList, l_index, l_localFalseBoolean);
+        jm_set_2__hIO__xint_Boolean(l_localVisitedList, l_index, l_localFalseBoolean);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -523,7 +523,7 @@ BEGIN
         END;
     END;
     l_height := ji((2 * GeographicMapCellHistory__uget_fontHeight(this)));
-    jm_paintXY_3__hOII(GeographicMapCellHistory__uget_animation(this), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this))), ji((l_y + (l_height))));
+    jm_paintXY_3__hOII__xGraphics_int_int(GeographicMapCellHistory__uget_animation(this), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this))), ji((l_y + (l_height))));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -545,7 +545,7 @@ BEGIN
     l_graphics := p_graphics;
     l_geographicMapInterface := p_geographicMapInterface;
     LOOP
-        jm_process_1__hO(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics);
         IF (jexc # 0) THEN
             BREAK;
         END;

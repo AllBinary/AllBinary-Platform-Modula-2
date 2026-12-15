@@ -88,9 +88,9 @@ VAR
     l_mapArray : INTEGER64;
     l_startIndex2 : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77438 : BOOLEAN;
+    jfirst_N77453 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N77446 : BOOLEAN;
+    jfirst_N77461 : BOOLEAN;
 BEGIN
     l_mapArray := jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this)));
     IF (jexc # 0) THEN
@@ -101,22 +101,22 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jr_alen(l_mapArray) - 1));
-    jfirst_N77438 := TRUE;
+    jfirst_N77453 := TRUE;
     LOOP
-        IF (NOT jfirst_N77438) THEN
+        IF (NOT jfirst_N77453) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N77438 := FALSE;
+        jfirst_N77453 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
         l_index2 := l_startIndex2;
-        jfirst_N77446 := TRUE;
+        jfirst_N77461 := TRUE;
         LOOP
-            IF (NOT jfirst_N77446) THEN
+            IF (NOT jfirst_N77461) THEN
                 l_index2 := ji((l_index2 - 1));
             END;
-            jfirst_N77446 := FALSE;
+            jfirst_N77461 := FALSE;
             IF (NOT jt(jb((l_index2 >= 0)))) THEN
                 BREAK;
             END;
@@ -160,8 +160,8 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    IF jt(jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)) THEN
-        l_layer := jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition);
+    IF jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)) THEN
+        l_layer := jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

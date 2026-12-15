@@ -75,7 +75,7 @@ VAR
     l_layerInterface : INTEGER64;
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_layerInterface := jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    l_layerInterface := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -60,7 +60,7 @@ VAR
 BEGIN
     l_allbinaryLayerManager := p_allbinaryLayerManager;
     l_gameKeyEvent := p_gameKeyEvent;
-    jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

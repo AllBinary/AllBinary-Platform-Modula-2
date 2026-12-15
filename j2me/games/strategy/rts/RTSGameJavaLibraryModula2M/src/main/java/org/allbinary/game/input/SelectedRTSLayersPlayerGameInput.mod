@@ -145,7 +145,7 @@ VAR
     l_rtsLayer : INTEGER64;
 BEGIN
     l_rtsLayer := p_rtsLayer;
-    IF jt(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)) THEN
+    IF jt(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)) THEN
         RETURN 1;
     ELSE
         RETURN 0;
@@ -156,7 +156,7 @@ PROCEDURE SelectedRTSLayersPlayerGameInput__m_upgrade_0(this : INTEGER64) : INTE
 VAR
     l_anyChanged : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N90781 : BOOLEAN;
+    jfirst_N90874 : BOOLEAN;
     l_rtsLayer : INTEGER64;
     l_capital : INTEGER64;
     l_upgradeCost : INTEGER64;
@@ -164,12 +164,12 @@ VAR
 BEGIN
     l_anyChanged := 0;
     l_index := ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1));
-    jfirst_N90781 := TRUE;
+    jfirst_N90874 := TRUE;
     LOOP
-        IF (NOT jfirst_N90781) THEN
+        IF (NOT jfirst_N90874) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N90781 := FALSE;
+        jfirst_N90874 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -239,7 +239,7 @@ PROCEDURE SelectedRTSLayersPlayerGameInput__m_downgrade_0(this : INTEGER64) : IN
 VAR
     l_anyChanged : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N91596 : BOOLEAN;
+    jfirst_N91689 : BOOLEAN;
     l_rtsLayer : INTEGER64;
     l_downgradeCost : INTEGER64;
     l_capital : INTEGER64;
@@ -247,9 +247,9 @@ VAR
 BEGIN
     l_anyChanged := 0;
     l_index := jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this));
-    jfirst_N91596 := TRUE;
+    jfirst_N91689 := TRUE;
     LOOP
-        jfirst_N91596 := FALSE;
+        jfirst_N91689 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -337,7 +337,7 @@ VAR
     l_size : INTEGER64;
     l_key : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N92598 : BOOLEAN;
+    jfirst_N92691 : BOOLEAN;
     l_gameKeyEvent : INTEGER64;
     l_e : INTEGER64;
 BEGIN
@@ -349,12 +349,12 @@ BEGIN
         END;
         l_key := 0;
         l_index := 0;
-        jfirst_N92598 := TRUE;
+        jfirst_N92691 := TRUE;
         LOOP
-            IF (NOT jfirst_N92598) THEN
+            IF (NOT jfirst_N92691) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N92598 := FALSE;
+            jfirst_N92691 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -424,8 +424,8 @@ BEGIN
             RETURN 0;
         END;
     ELSE
-        IF jt(jnot(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))) THEN
-            jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
+        IF jt(jnot(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))) THEN
+            jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -463,7 +463,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer);
+    jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -488,7 +488,7 @@ BEGIN
         END;
     END;
     IF jt(jb((l_selectedLayer # CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) THEN
-        jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
+        jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -509,7 +509,7 @@ PROCEDURE SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this : INTE
 VAR
     l_stringBuffer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N94374 : BOOLEAN;
+    jfirst_N94467 : BOOLEAN;
     l_rtsLayer : INTEGER64;
 BEGIN
     l_stringBuffer := StringMaker__new_0();
@@ -529,12 +529,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1));
-    jfirst_N94374 := TRUE;
+    jfirst_N94467 := TRUE;
     LOOP
-        IF (NOT jfirst_N94374) THEN
+        IF (NOT jfirst_N94467) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N94374 := FALSE;
+        jfirst_N94467 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -556,7 +556,7 @@ PROCEDURE SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this : IN
 VAR
     l_stringBuffer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N94746 : BOOLEAN;
+    jfirst_N94839 : BOOLEAN;
     l_rtsLayer : INTEGER64;
 BEGIN
     l_stringBuffer := StringMaker__new_0();
@@ -576,12 +576,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1));
-    jfirst_N94746 := TRUE;
+    jfirst_N94839 := TRUE;
     LOOP
-        IF (NOT jfirst_N94746) THEN
+        IF (NOT jfirst_N94839) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N94746 := FALSE;
+        jfirst_N94839 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -606,16 +606,16 @@ END SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0;
 PROCEDURE SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N94977 : BOOLEAN;
+    jfirst_N95070 : BOOLEAN;
     l_rtsLayer : INTEGER64;
 BEGIN
     l_index := ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1));
-    jfirst_N94977 := TRUE;
+    jfirst_N95070 := TRUE;
     LOOP
-        IF (NOT jfirst_N94977) THEN
+        IF (NOT jfirst_N95070) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N94977 := FALSE;
+        jfirst_N95070 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;

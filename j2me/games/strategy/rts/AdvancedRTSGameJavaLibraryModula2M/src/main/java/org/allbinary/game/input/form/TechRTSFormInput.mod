@@ -74,7 +74,7 @@ VAR
     l_geographicMapInterface : INTEGER64;
 BEGIN
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -108,7 +108,7 @@ BEGIN
     l_layerManager := p_layerManager;
     l_item := p_item;
     l_itemIndex := p_itemIndex;
-    RTSFormInput__m_process_1__hO(this, l_layerManager);
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

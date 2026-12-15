@@ -84,7 +84,7 @@ VAR
     l_font : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -128,21 +128,21 @@ VAR
     l_graphics : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77858 : BOOLEAN;
+    jfirst_N77873 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_size := jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this));
     l_index := 0;
-    jfirst_N77858 := TRUE;
+    jfirst_N77873 := TRUE;
     LOOP
-        IF (NOT jfirst_N77858) THEN
+        IF (NOT jfirst_N77873) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N77858 := FALSE;
+        jfirst_N77873 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

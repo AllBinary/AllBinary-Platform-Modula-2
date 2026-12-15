@@ -63,7 +63,7 @@ VAR
     l_rtsLayer : INTEGER64;
 BEGIN
     l_rtsLayer := p_rtsLayer;
-    RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer);
+    RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this, l_rtsLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

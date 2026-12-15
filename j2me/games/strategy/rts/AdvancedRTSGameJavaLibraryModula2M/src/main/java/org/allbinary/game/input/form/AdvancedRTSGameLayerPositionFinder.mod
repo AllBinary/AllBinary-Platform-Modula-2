@@ -75,12 +75,12 @@ VAR
     l_layerInterface : INTEGER64;
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_layerInterface := jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    l_layerInterface := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF jt(jb((l_layerInterface = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()))) THEN
-        l_layerInterface := jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+        l_layerInterface := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

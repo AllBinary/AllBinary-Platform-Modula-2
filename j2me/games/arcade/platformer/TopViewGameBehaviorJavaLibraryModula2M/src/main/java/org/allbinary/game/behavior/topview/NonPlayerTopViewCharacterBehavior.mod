@@ -114,7 +114,7 @@ BEGIN
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent);
+            jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer), l_terrainEvent);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;

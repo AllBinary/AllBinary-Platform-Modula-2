@@ -65,11 +65,11 @@ BEGIN
         RETURN 0;
     END;
     Driver__initFields(this);
-    jm_setTurnSpeed_1__hO(this, l_turnSpeed);
+    jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill);
+    jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

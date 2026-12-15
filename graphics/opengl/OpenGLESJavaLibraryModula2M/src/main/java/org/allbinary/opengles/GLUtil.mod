@@ -112,7 +112,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_position_2__hOI(this, l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -160,7 +160,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_position_2__hOI(this, l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -204,7 +204,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_position_2__hOI(this, l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

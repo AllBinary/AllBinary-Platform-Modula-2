@@ -56,15 +56,15 @@ BEGIN
         RETURN 0;
     END;
     Aggression__initFields(this);
-    jm_setRam_1__hO(this, l_ram);
+    jm_setRam_1__hO__xInteger(this, l_ram);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setProjectile_1__hO(this, l_projectile);
+    jm_setProjectile_1__hO__xInteger(this, l_projectile);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setDrops_1__hO(this, l_drops);
+    jm_setDrops_1__hO__xInteger(this, l_drops);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

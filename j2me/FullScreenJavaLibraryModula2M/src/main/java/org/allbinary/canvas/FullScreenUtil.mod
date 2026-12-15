@@ -80,7 +80,7 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jb((l_commandListener # 0))) THEN
-        jm_init_1__hO(this, l_fullScreenInterface);
+        jm_init_1__hO__xCanvas(this, l_fullScreenInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

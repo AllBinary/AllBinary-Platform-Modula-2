@@ -321,7 +321,7 @@ VAR
     l_size : INTEGER64;
     l_key : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N81940 : BOOLEAN;
+    jfirst_N82018 : BOOLEAN;
     l_gameKeyEvent : INTEGER64;
     l_e : INTEGER64;
 BEGIN
@@ -333,12 +333,12 @@ BEGIN
         END;
         l_key := 0;
         l_index := 0;
-        jfirst_N81940 := TRUE;
+        jfirst_N82018 := TRUE;
         LOOP
-            IF (NOT jfirst_N81940) THEN
+            IF (NOT jfirst_N82018) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N81940 := FALSE;
+            jfirst_N82018 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;

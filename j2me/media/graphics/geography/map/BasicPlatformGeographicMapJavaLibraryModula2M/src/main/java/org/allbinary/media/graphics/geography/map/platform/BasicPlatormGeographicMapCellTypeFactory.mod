@@ -86,8 +86,8 @@ BEGIN
     l_idsWithTypeList := 0;
     l_key := 0;
     l_basicPlatormGeographicMapCellType := 0;
-    WHILE jt(jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) DO
-        l_key := jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
+    WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) DO
+        l_key := jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
         IF (jexc # 0) THEN
             BREAK;
         END;

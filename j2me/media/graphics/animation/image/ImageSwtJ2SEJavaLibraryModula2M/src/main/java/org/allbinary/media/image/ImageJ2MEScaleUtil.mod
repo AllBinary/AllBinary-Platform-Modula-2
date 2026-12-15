@@ -76,7 +76,7 @@ VAR
     l_height : INTEGER64;
     l_scaledImages : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71406 : BOOLEAN;
+    jfirst_N71433 : BOOLEAN;
 BEGIN
     l_images := p_images;
     l_width := p_width;
@@ -86,9 +86,9 @@ BEGIN
         RETURN 0;
     END;
     l_index := jr_alen(l_images);
-    jfirst_N71406 := TRUE;
+    jfirst_N71433 := TRUE;
     LOOP
-        jfirst_N71406 := FALSE;
+        jfirst_N71433 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -113,7 +113,7 @@ BEGIN
     l_image := p_image;
     l_width := p_width;
     l_height := p_height;
-    l_scaledImage := jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1);
+    l_scaledImage := jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

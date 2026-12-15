@@ -210,7 +210,7 @@ BEGIN
                 BREAK;
             END;
         END;
-        MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
+        MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -350,7 +350,7 @@ BEGIN
     END;
     RETURN 0;
 END MultipassWaypointPathRunnable__m_processEndRunnable_0;
-(* jclass FirstRunnable extends WaypointPathRunnableBase *)
+(* jclass FirstRunnable extends ARunnable *)
 (* jfield FirstRunnable jouter multipassWaypointPathRunnable *)
 (* jouter FirstRunnable MultipassWaypointPathRunnable *)
 VAR FirstRunnable__sinit : INTEGER64 = 0;
@@ -360,47 +360,48 @@ BEGIN
         RETURN 0;
     END;
     FirstRunnable__sinit := 1;
-    WaypointPathRunnableBase__clinit();
+    ARunnable__clinit();
     RETURN 0;
 END FirstRunnable__clinit;
 PROCEDURE FirstRunnable__initFields(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN 0;
 END FirstRunnable__initFields;
-PROCEDURE MultipassWaypointPathRunnable__init_1(this : INTEGER64; p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
+PROCEDURE FirstRunnable__init_2(this : INTEGER64; p_jouter : INTEGER64; p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
 VAR
     l_multipassWaypointPathRunnable : INTEGER64;
 BEGIN
+    FirstRunnable__uset_jouter(this, p_jouter);
     l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable;
-    WaypointPathRunnableBase__init_0(this);
+    ARunnable__init_0(this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    MultipassWaypointPathRunnable__initFields(this);
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    FirstRunnable__initFields(this);
+    FirstRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     RETURN 0;
-END MultipassWaypointPathRunnable__init_1;
-PROCEDURE MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
+END FirstRunnable__init_2;
+PROCEDURE FirstRunnable__new_2(p_jouter : INTEGER64; p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
 VAR
     this : INTEGER64;
 BEGIN
-    MultipassWaypointPathRunnable__clinit();
-    this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+    FirstRunnable__clinit();
+    this := jnew(jcid_FirstRunnable, jsize_FirstRunnable);
+    FirstRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN this;
-END MultipassWaypointPathRunnable__new_1;
-PROCEDURE MultipassWaypointPathRunnable__m_run_0(this : INTEGER64) : INTEGER64;
+END FirstRunnable__new_2;
+PROCEDURE FirstRunnable__m_run_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_processFirstRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+    jm_processFirstRunnable_0(FirstRunnable__uget_multipassWaypointPathRunnable(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN 0;
-END MultipassWaypointPathRunnable__m_run_0;
-(* jclass SecondRunnable extends WaypointPathRunnableBase *)
+END FirstRunnable__m_run_0;
+(* jclass SecondRunnable extends ARunnable *)
 (* jfield SecondRunnable jouter multipassWaypointPathRunnable *)
 (* jouter SecondRunnable MultipassWaypointPathRunnable *)
 VAR SecondRunnable__sinit : INTEGER64 = 0;
@@ -410,47 +411,48 @@ BEGIN
         RETURN 0;
     END;
     SecondRunnable__sinit := 1;
-    WaypointPathRunnableBase__clinit();
+    ARunnable__clinit();
     RETURN 0;
 END SecondRunnable__clinit;
 PROCEDURE SecondRunnable__initFields(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN 0;
 END SecondRunnable__initFields;
-PROCEDURE MultipassWaypointPathRunnable__init_1(this : INTEGER64; p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
+PROCEDURE SecondRunnable__init_2(this : INTEGER64; p_jouter : INTEGER64; p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
 VAR
     l_multipassWaypointPathRunnable : INTEGER64;
 BEGIN
+    SecondRunnable__uset_jouter(this, p_jouter);
     l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable;
-    WaypointPathRunnableBase__init_0(this);
+    ARunnable__init_0(this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    MultipassWaypointPathRunnable__initFields(this);
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    SecondRunnable__initFields(this);
+    SecondRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     RETURN 0;
-END MultipassWaypointPathRunnable__init_1;
-PROCEDURE MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
+END SecondRunnable__init_2;
+PROCEDURE SecondRunnable__new_2(p_jouter : INTEGER64; p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
 VAR
     this : INTEGER64;
 BEGIN
-    MultipassWaypointPathRunnable__clinit();
-    this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+    SecondRunnable__clinit();
+    this := jnew(jcid_SecondRunnable, jsize_SecondRunnable);
+    SecondRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN this;
-END MultipassWaypointPathRunnable__new_1;
-PROCEDURE MultipassWaypointPathRunnable__m_run_0(this : INTEGER64) : INTEGER64;
+END SecondRunnable__new_2;
+PROCEDURE SecondRunnable__m_run_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_processSecondRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+    jm_processSecondRunnable_0(SecondRunnable__uget_multipassWaypointPathRunnable(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN 0;
-END MultipassWaypointPathRunnable__m_run_0;
-(* jclass EndRunnable extends WaypointPathRunnableBase *)
+END SecondRunnable__m_run_0;
+(* jclass EndRunnable extends ARunnable *)
 (* jfield EndRunnable jouter multipassWaypointPathRunnable *)
 (* jouter EndRunnable MultipassWaypointPathRunnable *)
 VAR EndRunnable__sinit : INTEGER64 = 0;
@@ -460,46 +462,47 @@ BEGIN
         RETURN 0;
     END;
     EndRunnable__sinit := 1;
-    WaypointPathRunnableBase__clinit();
+    ARunnable__clinit();
     RETURN 0;
 END EndRunnable__clinit;
 PROCEDURE EndRunnable__initFields(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN 0;
 END EndRunnable__initFields;
-PROCEDURE MultipassWaypointPathRunnable__init_1(this : INTEGER64; p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
+PROCEDURE EndRunnable__init_2(this : INTEGER64; p_jouter : INTEGER64; p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
 VAR
     l_multipassWaypointPathRunnable : INTEGER64;
 BEGIN
+    EndRunnable__uset_jouter(this, p_jouter);
     l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable;
-    WaypointPathRunnableBase__init_0(this);
+    ARunnable__init_0(this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    MultipassWaypointPathRunnable__initFields(this);
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    EndRunnable__initFields(this);
+    EndRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     RETURN 0;
-END MultipassWaypointPathRunnable__init_1;
-PROCEDURE MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
+END EndRunnable__init_2;
+PROCEDURE EndRunnable__new_2(p_jouter : INTEGER64; p_multipassWaypointPathRunnable : INTEGER64) : INTEGER64;
 VAR
     this : INTEGER64;
 BEGIN
-    MultipassWaypointPathRunnable__clinit();
-    this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+    EndRunnable__clinit();
+    this := jnew(jcid_EndRunnable, jsize_EndRunnable);
+    EndRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN this;
-END MultipassWaypointPathRunnable__new_1;
-PROCEDURE MultipassWaypointPathRunnable__m_run_0(this : INTEGER64) : INTEGER64;
+END EndRunnable__new_2;
+PROCEDURE EndRunnable__m_run_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_processEndRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+    jm_processEndRunnable_0(EndRunnable__uget_multipassWaypointPathRunnable(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN 0;
-END MultipassWaypointPathRunnable__m_run_0;
+END EndRunnable__m_run_0;
 (* jclass MultipassWaypointPathRunnable_1 extends ARunnable *)
 (* jfield MultipassWaypointPathRunnable_1 jouter *)
 (* jouter MultipassWaypointPathRunnable_1 MultipassWaypointPathRunnable *)

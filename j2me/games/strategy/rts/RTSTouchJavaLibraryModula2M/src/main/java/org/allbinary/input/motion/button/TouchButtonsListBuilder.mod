@@ -97,7 +97,7 @@ VAR
     l_baseTouchInput : INTEGER64;
 BEGIN
     l_baseTouchInput := p_baseTouchInput;
-    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput);
+    jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

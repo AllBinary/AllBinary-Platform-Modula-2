@@ -66,13 +66,13 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF jt(jb((l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)))) THEN
     ELSIF jt(jb((l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)))) THEN
-        RETURN CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        RETURN CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
     ELSE
         IF jt(jb((jt(jb((jt(jb((jt(jb((jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer)))) OR jt(jb((jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer))))))) OR jt(jb((jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer))))))) OR jt(jb((jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer))))))) THEN
             RETURN 0;
@@ -96,18 +96,18 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF jt(jb((l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)))) THEN
     ELSIF jt(jb((l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)))) THEN
-        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     ELSE
-        jm_collideNone_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

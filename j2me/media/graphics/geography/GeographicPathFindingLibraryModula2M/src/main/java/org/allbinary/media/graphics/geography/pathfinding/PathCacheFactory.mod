@@ -90,7 +90,7 @@ VAR
 BEGIN
     l_pathId := p_pathId;
     l_list := p_list;
-    jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list);
+    jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -101,7 +101,7 @@ VAR
     l_pathId : INTEGER64;
 BEGIN
     l_pathId := p_pathId;
-    jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId);
+    jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -127,7 +127,7 @@ VAR
     l_listCanBeNull : INTEGER64;
 BEGIN
     l_pathIdInteger := p_pathIdInteger;
-    l_listCanBeNull := jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger);
+    l_listCanBeNull := jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -104,7 +104,7 @@ VAR
     l_height : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

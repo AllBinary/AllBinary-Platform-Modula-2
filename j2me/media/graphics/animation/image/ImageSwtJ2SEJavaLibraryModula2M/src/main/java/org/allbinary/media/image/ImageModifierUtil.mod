@@ -107,9 +107,9 @@ VAR
     l_bx : INTEGER64;
     l_index3 : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74799 : BOOLEAN;
+    jfirst_N75051 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N74807 : BOOLEAN;
+    jfirst_N75059 : BOOLEAN;
 BEGIN
     l_unusedOriginalImage := p_unusedOriginalImage;
     l_image := p_image;
@@ -150,22 +150,22 @@ BEGIN
         l_bx := 0;
         l_index3 := 0;
         l_index := 0;
-        jfirst_N74799 := TRUE;
+        jfirst_N75051 := TRUE;
         LOOP
-            IF (NOT jfirst_N74799) THEN
+            IF (NOT jfirst_N75051) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N74799 := FALSE;
+            jfirst_N75051 := FALSE;
             IF (NOT jt(jb((l_index < l_width)))) THEN
                 BREAK;
             END;
             l_index2 := 0;
-            jfirst_N74807 := TRUE;
+            jfirst_N75059 := TRUE;
             LOOP
-                IF (NOT jfirst_N74807) THEN
+                IF (NOT jfirst_N75059) THEN
                     l_index2 := ji((l_index2 + 1));
                 END;
-                jfirst_N74807 := FALSE;
+                jfirst_N75059 := FALSE;
                 IF (NOT jt(jb((l_index2 < l_height)))) THEN
                     BREAK;
                 END;
@@ -226,7 +226,7 @@ VAR
     l_imageData : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N76794 : BOOLEAN;
+    jfirst_N77046 : BOOLEAN;
 BEGIN
     l_unusedOriginalImage := p_unusedOriginalImage;
     l_image := p_image;
@@ -234,7 +234,7 @@ BEGIN
     l_basicColor := p_basicColor;
     IF jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) THEN
         IF jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) THEN
-            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -285,12 +285,12 @@ BEGIN
     IF jt(jb((jgetf_depth(l_imageData) = 24))) THEN
         l_size := jr_alen(jgetf_data(l_imageData));
         l_index := 0;
-        jfirst_N76794 := TRUE;
+        jfirst_N77046 := TRUE;
         LOOP
-            IF (NOT jfirst_N76794) THEN
+            IF (NOT jfirst_N77046) THEN
                 l_index := ji((l_index + 4));
             END;
-            jfirst_N76794 := FALSE;
+            jfirst_N77046 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -342,7 +342,7 @@ BEGIN
     l_alphaInt := p_alphaInt;
     IF jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) THEN
         IF jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) THEN
-            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -354,7 +354,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt);
+    jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -398,7 +398,7 @@ VAR
     l_size : INTEGER64;
     l_originalImage : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N78557 : BOOLEAN;
+    jfirst_N78809 : BOOLEAN;
     l_image : INTEGER64;
     l_e : INTEGER64;
     l_commonStrings : INTEGER64;
@@ -412,12 +412,12 @@ BEGIN
         l_size := jr_alen(l_newImageArray);
         l_originalImage := 0;
         l_index := 0;
-        jfirst_N78557 := TRUE;
+        jfirst_N78809 := TRUE;
         LOOP
-            IF (NOT jfirst_N78557) THEN
+            IF (NOT jfirst_N78809) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N78557 := FALSE;
+            jfirst_N78809 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -425,7 +425,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_image := jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
+            l_image := jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
             IF (jexc # 0) THEN
                 BREAK;
             END;

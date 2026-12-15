@@ -131,7 +131,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer);
+    jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

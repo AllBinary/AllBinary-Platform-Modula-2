@@ -88,7 +88,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this));
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -75,7 +75,7 @@ VAR
     l_geographicMapInterface : INTEGER64;
 BEGIN
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -131,7 +131,7 @@ BEGIN
         END;
         RETURN 0;
     END;
-    RETURN BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface);
+    RETURN BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface);
     RETURN 0;
 END BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO;
 PROCEDURE BuildingAdvancedRTSFormInput__m_add_3__pOOO(this : INTEGER64; p_rtsPlayerLayerInterface : INTEGER64; p_layerManager : INTEGER64; p_layerInterface : INTEGER64) : INTEGER64;
@@ -143,7 +143,7 @@ BEGIN
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
     l_layerManager := p_layerManager;
     l_layerInterface := p_layerInterface;
-    jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface);
+    jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -157,7 +157,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    BuildingRTSFormInput__m_add_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
+    BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

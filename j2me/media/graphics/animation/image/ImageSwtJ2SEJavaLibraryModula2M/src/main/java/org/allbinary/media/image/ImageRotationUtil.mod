@@ -96,7 +96,7 @@ BEGIN
     l_originalImage2 := l_originalImage;
     IF jt(jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) THEN
         IF jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) THEN
-            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -125,7 +125,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
+        jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

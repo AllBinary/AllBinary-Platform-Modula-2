@@ -91,7 +91,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RETURN jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
+    RETURN jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
     RETURN 0;
 END LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO;
 PROCEDURE LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this : INTEGER64; p_geographicMapInterface : INTEGER64; p_topLeftGeographicMapCellPosition : INTEGER64; p_layerInterface : INTEGER64; p_reusableList : INTEGER64) : INTEGER64;
@@ -125,7 +125,7 @@ BEGIN
     IF jt(jb((l_rows = 0))) THEN
         l_rows := 1;
     END;
-    RETURN jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
+    RETURN jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
     RETURN 0;
 END LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO;
 

@@ -187,7 +187,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        IF jt(jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point)) THEN
+        IF jt(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point)) THEN
             HumanRTSPlayerGameInput__uset_isDragging(this, jm_processSticky_4__hOUOO(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point));
             IF (jexc # 0) THEN
                 RETURN 0;
@@ -198,14 +198,14 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        IF jt(jm_isInForm_1__hO(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point)) THEN
+        IF jt(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point)) THEN
             jm_processAtPoint_4__hOUOO(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
         ELSIF jt(jm_isStickyItemSelected_0(l_rtsFormInput)) THEN
             l_previousRtsFormInput := l_rtsFormInput;
-            jm_select_1__hO(this, l_motionGestureEvent);
+            jm_select_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -222,7 +222,7 @@ BEGIN
                 RETURN 0;
             END;
         ELSE
-            jm_select_1__hO(this, l_motionGestureEvent);
+            jm_select_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -254,7 +254,7 @@ VAR
     l_stringBuffer : INTEGER64;
     l_rtsLayer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N100889 : BOOLEAN;
+    jfirst_N101017 : BOOLEAN;
     l_viewPosition : INTEGER64;
     l_gameLayer : INTEGER64;
     l_lastRTSLayer : INTEGER64;
@@ -335,12 +335,12 @@ BEGIN
     END;
     l_rtsLayer := 0;
     l_index := ji((jm_size_0(l_rtsLayerList) - 1));
-    jfirst_N100889 := TRUE;
+    jfirst_N101017 := TRUE;
     LOOP
-        IF (NOT jfirst_N100889) THEN
+        IF (NOT jfirst_N101017) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N100889 := FALSE;
+        jfirst_N101017 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -397,7 +397,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_addSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer);
+            jm_addSelectedRTSLayer_1__hO__xRTSLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -417,7 +417,7 @@ BEGIN
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            jm_setSelectedRtsLayer_1__hO(this, l_lastRTSLayer);
+            jm_setSelectedRtsLayer_1__hO__xRTSLayer(this, l_lastRTSLayer);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -433,19 +433,19 @@ PROCEDURE HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO(this :
 VAR
     l_layerManager : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N102105 : BOOLEAN;
+    jfirst_N102233 : BOOLEAN;
     l_motionGestureEvent : INTEGER64;
     l_motionGestureInput : INTEGER64;
     l_point : INTEGER64;
 BEGIN
     l_layerManager := p_layerManager;
     l_index := ji((jm_size_0(jm_getMotionGestureInputList_0(this)) - 1));
-    jfirst_N102105 := TRUE;
+    jfirst_N102233 := TRUE;
     LOOP
-        IF (NOT jfirst_N102105) THEN
+        IF (NOT jfirst_N102233) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N102105 := FALSE;
+        jfirst_N102233 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -494,12 +494,12 @@ VAR
 BEGIN
     l_layerManager := p_layerManager;
     IF jt(jb((jm_size_0(jm_getMotionGestureInputList_0(this)) > 0))) THEN
-        l_endDrag := jm_processDraggingMotionInput_1__hO(this, l_layerManager);
+        l_endDrag := jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
         IF jt(jnot(HumanRTSPlayerGameInput__uget_isDragging(this))) THEN
-            jm_processSelectionBoxMotionInput_1__hO(this, l_layerManager);
+            jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -524,11 +524,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str("setSelectedRtsFormInput"));
+    jm_putF_3__hSOS(HumanRTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str("setSelectedRtsFormInput"));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO(this, l_selectedRtsFormInput);
+    RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput(this, l_selectedRtsFormInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -557,7 +557,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_setSelectedRtsLayer_1__hO(this, l_rtsLayer);
+        jm_setSelectedRtsLayer_1__hO__xRTSLayer(this, l_rtsLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -584,11 +584,11 @@ VAR
 BEGIN
     l_scrollSelectionForm := p_scrollSelectionForm;
     l_rtfFormInput := p_rtfFormInput;
-    jm_setCurrentScrollSelectionForm_1__hO(jm_getRtsPlayerLayerInterface_0(this), l_scrollSelectionForm);
+    jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm(jm_getRtsPlayerLayerInterface_0(this), l_scrollSelectionForm);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setSelectedRtsFormInput_1__hO(this, l_rtfFormInput);
+    jm_setSelectedRtsFormInput_1__hO__xRTSFormInput(this, l_rtfFormInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -630,18 +630,18 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_updateFormForLayer_1__hO(this, l_rtsLayer);
+        jm_updateFormForLayer_1__hO__xRTSLayer(this, l_rtsLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
         IF jt(jb((jm_getGameState_0(l_gameCanvas) = jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this))))) THEN
             IF jt(jm_isSelfUpgradeable_0(l_rtsLayer)) THEN
-                jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, RTSTouchButtonsBuilder__new_0());
+                jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder(l_gameCanvas, RTSTouchButtonsBuilder__new_0());
                 IF (jexc # 0) THEN
                     RETURN 0;
                 END;
             ELSE
-                jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0());
+                jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0());
                 IF (jexc # 0) THEN
                     RETURN 0;
                 END;
@@ -657,7 +657,7 @@ BEGIN
                     RETURN 0;
                 END;
             END;
-            jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, l_endLevelTouchButtonsBuilder);
+            jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder(l_gameCanvas, l_endLevelTouchButtonsBuilder);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -680,7 +680,7 @@ BEGIN
             RETURN 0;
         END;
         IF jt(jb((jm_getGameState_0(l_gameCanvas) = jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this))))) THEN
-            jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0());
+            jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0());
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -695,17 +695,17 @@ BEGIN
                     RETURN 0;
                 END;
             END;
-            jm_updateCurrentTouchInputFactory_1__hO(l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder);
+            jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, l_endLevelNoBuildingSelectedTouchButtonsBuilder);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
         END;
     END;
-    jm_setSelectedGeographicCellPosition_1__hO(jm_getSelectedRtsFormInput_0(this), l_geographicMapCellPosition);
+    jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition(jm_getSelectedRtsFormInput_0(this), l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtSLayer);
+    jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtSLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -739,7 +739,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_update_1__hO(HumanRTSPlayerGameInput__uget_multiSelectPaintable(this), l_list);
+        jm_update_1__hO__xBasicArrayList(HumanRTSPlayerGameInput__uget_multiSelectPaintable(this), l_list);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -773,7 +773,7 @@ VAR
     l_rectY2 : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    RTSPlayerGameInput__m_paint_1__hO(this, l_graphics);
+    RTSPlayerGameInput__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -824,7 +824,7 @@ VAR
     l_motionGestureEvent : INTEGER64;
 BEGIN
     l_motionGestureEvent := p_motionGestureEvent;
-    jm_add_1__hO(jm_getMotionGestureInputList_0(this), l_motionGestureEvent);
+    jm_add_1__hO__xMotionGestureEvent(jm_getMotionGestureInputList_0(this), l_motionGestureEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

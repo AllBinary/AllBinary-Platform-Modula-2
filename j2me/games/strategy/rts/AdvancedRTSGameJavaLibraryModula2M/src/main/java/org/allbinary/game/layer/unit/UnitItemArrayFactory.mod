@@ -96,7 +96,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    RETURN jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
+    RETURN jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
     RETURN 0;
 END UnitItemArrayFactory__m_createFlagItem_2__pOO;
 PROCEDURE UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this : INTEGER64; p_flagResources : INTEGER64; p_name : INTEGER64; p_layerInterfaceFactoryInterface : INTEGER64) : INTEGER64;
@@ -140,16 +140,16 @@ PROCEDURE UnitItemArrayFactory__m_indexOf_1__pO(this : INTEGER64; p_basicGameRes
 VAR
     l_basicGameResources : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N78789 : BOOLEAN;
+    jfirst_N79033 : BOOLEAN;
 BEGIN
     l_basicGameResources := p_basicGameResources;
     l_index := ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1));
-    jfirst_N78789 := TRUE;
+    jfirst_N79033 := TRUE;
     LOOP
-        IF (NOT jfirst_N78789) THEN
+        IF (NOT jfirst_N79033) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N78789 := FALSE;
+        jfirst_N79033 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;

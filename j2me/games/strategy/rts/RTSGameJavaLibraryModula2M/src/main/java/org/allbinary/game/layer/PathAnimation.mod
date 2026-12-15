@@ -107,7 +107,7 @@ VAR
     l_point : INTEGER64;
     l_start : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N76923 : BOOLEAN;
+    jfirst_N76938 : BOOLEAN;
     l_e : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
@@ -146,12 +146,12 @@ BEGIN
                 l_point := 0;
                 l_start := ji((l_size - 2));
                 l_index := 0;
-                jfirst_N76923 := TRUE;
+                jfirst_N76938 := TRUE;
                 LOOP
-                    IF (NOT jfirst_N76923) THEN
+                    IF (NOT jfirst_N76938) THEN
                         l_index := ji((l_index + 1));
                     END;
-                    jfirst_N76923 := FALSE;
+                    jfirst_N76938 := FALSE;
                     IF (NOT jt(jb((l_index < ji((l_size - 1)))))) THEN
                         BREAK;
                     END;
@@ -164,7 +164,7 @@ BEGIN
                         IF (jexc # 0) THEN
                             BREAK;
                         END;
-                    ELSIF jt(jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition)) THEN
+                    ELSIF jt(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition)) THEN
                         jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this));
                         IF (jexc # 0) THEN
                             BREAK;
@@ -199,7 +199,7 @@ BEGIN
                     IF (jexc # 0) THEN
                         BREAK;
                     END;
-                    jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer);
+                    jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer);
                     IF (jexc # 0) THEN
                         BREAK;
                     END;

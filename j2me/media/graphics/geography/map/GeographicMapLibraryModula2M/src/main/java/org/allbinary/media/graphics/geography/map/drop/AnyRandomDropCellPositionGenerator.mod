@@ -113,8 +113,8 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition)) THEN
-            jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
+        IF jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)) THEN
+            jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
             IF (jexc # 0) THEN
                 BREAK;
             END;

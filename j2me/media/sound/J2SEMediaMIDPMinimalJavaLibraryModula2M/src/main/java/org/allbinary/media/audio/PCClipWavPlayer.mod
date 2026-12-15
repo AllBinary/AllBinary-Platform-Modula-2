@@ -56,11 +56,11 @@ BEGIN
         RETURN 0;
     END;
     LOOP
-        l_audioInputStream := AudioSystem__s_getAudioInputStream_1__hO(l_inputStream);
+        l_audioInputStream := AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_clip := jm_create_1__hO(this, l_audioInputStream);
+        l_clip := jm_create_1__hO__xAudioInputStream(this, l_audioInputStream);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -105,7 +105,7 @@ BEGIN
 END PCClipWavPlayer__new_1;
 PROCEDURE PCClipWavPlayer__m_close_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this));
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -134,7 +134,7 @@ BEGIN
 END PCClipWavPlayer__m_getContentType_0;
 PROCEDURE PCClipWavPlayer__m_start_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this));
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -174,7 +174,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_open_1__hO(l_clip, l_audioInputStream);
+    jm_open_1__hO__xAudioInputStream(l_clip, l_audioInputStream);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -183,7 +183,7 @@ BEGIN
 END PCClipWavPlayer__m_create_1__pO;
 PROCEDURE PCClipWavPlayer__m_stop_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this));
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -270,7 +270,7 @@ VAR
     l_event : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N85687 : BOOLEAN;
+    jfirst_N85747 : BOOLEAN;
     l_listener : INTEGER64;
 BEGIN
     l_event := p_event;
@@ -280,12 +280,12 @@ BEGIN
             RETURN 0;
         END;
         l_index := 0;
-        jfirst_N85687 := TRUE;
+        jfirst_N85747 := TRUE;
         LOOP
-            IF (NOT jfirst_N85687) THEN
+            IF (NOT jfirst_N85747) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N85687 := FALSE;
+            jfirst_N85747 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;

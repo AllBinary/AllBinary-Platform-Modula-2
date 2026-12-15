@@ -75,7 +75,7 @@ VAR
     l_geologicalGeographicMapCellPosition : INTEGER64;
     l_geologicalResource : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79331 : BOOLEAN;
+    jfirst_N79346 : BOOLEAN;
     l_maxResourceLoad : INTEGER64;
     l_waypointInfoHudPaintable : INTEGER64;
     l_unitWaypointBehavior : INTEGER64;
@@ -98,9 +98,9 @@ BEGIN
         l_geologicalGeographicMapCellPosition := 0;
         l_geologicalResource := 0;
         l_index := jm_size_0(l_occupyList);
-        jfirst_N79331 := TRUE;
+        jfirst_N79346 := TRUE;
         LOOP
-            jfirst_N79331 := FALSE;
+            jfirst_N79346 := FALSE;
             IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
                 BREAK;
             END;
@@ -153,12 +153,12 @@ BEGIN
                     BREAK;
                 END;
                 IF jt(jm_isDestroyed_0(l_rtsLayer)) THEN
-                    jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+                    jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer);
                     IF (jexc # 0) THEN
                         BREAK;
                     END;
                 ELSE
-                    jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer);
+                    jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer);
                     IF (jexc # 0) THEN
                         BREAK;
                     END;

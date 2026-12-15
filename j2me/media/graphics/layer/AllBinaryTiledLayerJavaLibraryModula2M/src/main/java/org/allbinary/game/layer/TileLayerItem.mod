@@ -121,7 +121,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics);
+    jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

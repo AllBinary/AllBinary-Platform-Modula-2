@@ -132,7 +132,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -146,7 +146,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -160,7 +160,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -201,9 +201,9 @@ VAR
     l_pixels : INTEGER64;
     l_imageData : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N81788 : BOOLEAN;
+    jfirst_N81920 : BOOLEAN;
     l_row : INTEGER64;
-    jfirst_N81903 : BOOLEAN;
+    jfirst_N82035 : BOOLEAN;
 BEGIN
     l_image := jm_getFontBitmap_3__hNUU(this, 0, TrueTypeFontUtil__uget_cellSize(this), jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
     IF (jexc # 0) THEN
@@ -234,12 +234,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N81788 := TRUE;
+    jfirst_N81920 := TRUE;
     LOOP
-        IF (NOT jfirst_N81788) THEN
+        IF (NOT jfirst_N81920) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N81788 := FALSE;
+        jfirst_N81920 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_pixels))))) THEN
             BREAK;
         END;
@@ -252,12 +252,12 @@ BEGIN
         RETURN 0;
     END;
     l_row := 0;
-    jfirst_N81903 := TRUE;
+    jfirst_N82035 := TRUE;
     LOOP
-        IF (NOT jfirst_N81903) THEN
+        IF (NOT jfirst_N82035) THEN
             l_row := ji((l_row + 1));
         END;
-        jfirst_N81903 := FALSE;
+        jfirst_N82035 := FALSE;
         IF (NOT jt(jb((l_row < l_height)))) THEN
             BREAK;
         END;
@@ -301,7 +301,7 @@ VAR
     l_x : INTEGER64;
     l_y : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N82923 : BOOLEAN;
+    jfirst_N83055 : BOOLEAN;
 BEGIN
     l_filename := p_filename;
     l_cellSize := p_cellSize;
@@ -332,12 +332,12 @@ BEGIN
     l_x := 0;
     l_y := 0;
     l_index := 0;
-    jfirst_N82923 := TRUE;
+    jfirst_N83055 := TRUE;
     LOOP
-        IF (NOT jfirst_N82923) THEN
+        IF (NOT jfirst_N83055) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N82923 := FALSE;
+        jfirst_N83055 := FALSE;
         IF (NOT jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) THEN
             BREAK;
         END;
@@ -402,7 +402,7 @@ VAR
     l_fontSize : INTEGER64;
     l_commonStrings : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N84071 : BOOLEAN;
+    jfirst_N84203 : BOOLEAN;
     l_shortPatternIndex : INTEGER64;
     l_w : INTEGER64;
 BEGIN
@@ -413,12 +413,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N84071 := TRUE;
+    jfirst_N84203 := TRUE;
     LOOP
-        IF (NOT jfirst_N84071) THEN
+        IF (NOT jfirst_N84203) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N84071 := FALSE;
+        jfirst_N84203 := FALSE;
         IF (NOT jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) THEN
             BREAK;
         END;

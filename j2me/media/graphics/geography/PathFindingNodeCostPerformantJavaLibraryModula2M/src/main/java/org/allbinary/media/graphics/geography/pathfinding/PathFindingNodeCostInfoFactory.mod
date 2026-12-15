@@ -81,11 +81,11 @@ BEGIN
     l_geographicMapInterface := p_geographicMapInterface;
     l_comingFromGeographicMapCellPosition := p_comingFromGeographicMapCellPosition;
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_geographicMapCellType := jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_comingFromGeographicMapCellPosition);
+    l_geographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_comingFromGeographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_geographicMapCellType2 := jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_geographicMapCellPosition);
+    l_geographicMapCellType2 := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

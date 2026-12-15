@@ -77,7 +77,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_buildingEventListenerInterface := (l_eventListenerInterface);
-    jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject);
+    jm_onBuildingEvent_1__hO__xRTSLayerEvent(l_buildingEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

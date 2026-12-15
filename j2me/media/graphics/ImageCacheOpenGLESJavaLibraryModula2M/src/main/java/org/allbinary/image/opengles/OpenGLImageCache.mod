@@ -87,18 +87,18 @@ PROCEDURE OpenGLImageCache__m_update_1__pO(this : INTEGER64; p_gl : INTEGER64) :
 VAR
     l_gl : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77471 : BOOLEAN;
+    jfirst_N77576 : BOOLEAN;
     l_openGLESImage : INTEGER64;
 BEGIN
     l_gl := p_gl;
     OpenGLImageCache__uset_gl(this, l_gl);
     l_index := ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1));
-    jfirst_N77471 := TRUE;
+    jfirst_N77576 := TRUE;
     LOOP
-        IF (NOT jfirst_N77471) THEN
+        IF (NOT jfirst_N77576) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N77471 := FALSE;
+        jfirst_N77576 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -107,7 +107,7 @@ BEGIN
             BREAK;
         END;
         IF jt(jb((l_openGLESImage # OpenGLESImage__sget_NULL_OPENGL_IMAGE()))) THEN
-            jm_set_1__hO(l_openGLESImage, l_gl);
+            jm_set_1__hO__xGL10(l_openGLESImage, l_gl);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -143,12 +143,12 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_image := jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2);
+    l_image := jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF jt(jb((l_image # NullImage__sget_NULL_IMAGE()))) THEN
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -165,16 +165,16 @@ VAR
 BEGIN
     l_key := p_key;
     l_inputStream := p_inputStream;
-    l_cachedImage := jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key);
+    l_cachedImage := jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_image := jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage);
+    l_image := jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF jt(jb((l_image # NullImage__sget_NULL_IMAGE()))) THEN
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -194,17 +194,17 @@ VAR
 BEGIN
     l_image := p_image;
     LOOP
-        IF jt(jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image)) THEN
+        IF jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)) THEN
             jthrow(RuntimeException__new_0());
             IF (jexc # 0) THEN
                 BREAK;
             END;
         END;
-        jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image);
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image);
         IF (jexc # 0) THEN
             BREAK;
         END;

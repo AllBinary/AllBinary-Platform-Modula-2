@@ -120,7 +120,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface);
+    jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

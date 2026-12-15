@@ -79,8 +79,8 @@ VAR
     l_miniMapLayer : INTEGER64;
 BEGIN
     l_miniMapLayer := p_miniMapLayer;
-    IF jt(jnot(jm_contains_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer))) THEN
-        jm_add_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer);
+    IF jt(jnot(jm_contains_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer))) THEN
+        jm_add_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(this), l_miniMapLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -104,11 +104,11 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapCellPositionEventHandler__uget_list(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -118,15 +118,15 @@ PROCEDURE GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(this : INTEGE
 VAR
     l_eventObject : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70512 : BOOLEAN;
+    jfirst_N70527 : BOOLEAN;
     l_miniMapLayer : INTEGER64;
     l_e : INTEGER64;
 BEGIN
     l_eventObject := p_eventObject;
     l_index := jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this));
-    jfirst_N70512 := TRUE;
+    jfirst_N70527 := TRUE;
     LOOP
-        jfirst_N70512 := FALSE;
+        jfirst_N70527 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -135,7 +135,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_onGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject);
+            jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -156,7 +156,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -167,20 +167,20 @@ VAR
     l_eventObject : INTEGER64;
     l_list : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70951 : BOOLEAN;
+    jfirst_N70966 : BOOLEAN;
     l_miniMapLayer : INTEGER64;
     l_e : INTEGER64;
     l_eventListenerInterface : INTEGER64;
     l_geographicMapCellPositionEventListenerInterface : INTEGER64;
     l_size : INTEGER64;
-    jfirst_N71359 : BOOLEAN;
+    jfirst_N71374 : BOOLEAN;
 BEGIN
     l_eventObject := p_eventObject;
     l_list := GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(this);
     l_index := jm_size_0(GeographicMapCellPositionEventHandler__uget_list(this));
-    jfirst_N70951 := TRUE;
+    jfirst_N70966 := TRUE;
     LOOP
-        jfirst_N70951 := FALSE;
+        jfirst_N70966 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -189,7 +189,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_miniMapLayer, l_eventObject);
+            jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer, l_eventObject);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -217,12 +217,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N71359 := TRUE;
+    jfirst_N71374 := TRUE;
     LOOP
-        IF (NOT jfirst_N71359) THEN
+        IF (NOT jfirst_N71374) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71359 := FALSE;
+        jfirst_N71374 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -232,7 +232,7 @@ BEGIN
                 BREAK;
             END;
             l_geographicMapCellPositionEventListenerInterface := (l_eventListenerInterface);
-            jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
+            jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -264,7 +264,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_geographicMapCellPositionEventListenerInterface := (l_eventListenerInterface);
-    jm_onGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
+    jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -94,7 +94,7 @@ BEGIN
     l_canvas := p_canvas;
     LOOP
         IF jt(jb((jt(Desktop__s_isDesktopSupported_0()) AND jt(jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action())))))) THEN
-            jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)));
+            jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)));
             IF (jexc # 0) THEN
                 BREAK;
             END;

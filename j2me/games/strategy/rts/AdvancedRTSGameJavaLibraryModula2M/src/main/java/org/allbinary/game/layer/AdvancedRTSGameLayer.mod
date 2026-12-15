@@ -103,14 +103,14 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setWaypointBehavior_1__hO(this, WaypointBehaviorBase__new_0());
+    jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this, WaypointBehaviorBase__new_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     AdvancedRTSGameLayer__uset_shakeListener(this, jgetf_shakeListener(l_advancedRTSProperties));
     AdvancedRTSGameLayer__uset_vibration(this, jgetf_vibration(l_advancedRTSProperties));
     AdvancedRTSGameLayer__uset_duration(this, jgetf_duration(l_advancedRTSProperties));
-    jm_setParentLayer_1__hO(this, l_parentLayer);
+    jm_setParentLayer_1__hO__xPathFindingLayerInterface(this, l_parentLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -133,7 +133,7 @@ VAR
     l_geographicMapInterface : INTEGER64;
 BEGIN
     l_geographicMapInterface := p_geographicMapInterface;
-    RTSLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface);
+    RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -168,11 +168,11 @@ VAR
     l_rtsPlayerLayerInterface : INTEGER64;
 BEGIN
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
-    RTSLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface);
+    RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface);
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -289,7 +289,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_buildingDirection := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition);
+    l_buildingDirection := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -441,7 +441,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
+    jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

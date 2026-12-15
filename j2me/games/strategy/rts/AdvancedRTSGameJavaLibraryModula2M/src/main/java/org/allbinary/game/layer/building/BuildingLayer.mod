@@ -93,11 +93,11 @@ BEGIN
         RETURN 0;
     END;
     BuildingLayer__initFields(this);
-    jm_setCollidableInferface_1__hO(this, CollidableRTSBehavior__new_1(1));
+    jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(this, CollidableRTSBehavior__new_1(1));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()));
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, SelectSound__s_getInstance_0()));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -169,7 +169,7 @@ BEGIN
     ELSE
         BuildingLayer__uset_local(this, 0);
     END;
-    AdvancedRTSGameLayer__m_initVisibility_1__hO(this, l_rtsPlayerLayerInterface);
+    AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -180,7 +180,7 @@ VAR
     l_rtsPlayerLayerInterface : INTEGER64;
 BEGIN
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
-    AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface);
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -286,7 +286,7 @@ BEGIN
             END;
         END;
     ELSE
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager);
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -429,9 +429,9 @@ VAR
     l_surroundGeographicMapCellPosition : INTEGER64;
     l_list : INTEGER64;
     l_index2 : INTEGER64;
-    jfirst_N90315 : BOOLEAN;
+    jfirst_N91561 : BOOLEAN;
     l_index : INTEGER64;
-    jfirst_N90408 : BOOLEAN;
+    jfirst_N91654 : BOOLEAN;
 BEGIN
     l_occupyList := jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this));
     IF (jexc # 0) THEN
@@ -454,12 +454,12 @@ BEGIN
     l_surroundGeographicMapCellPosition := 0;
     l_list := 0;
     l_index2 := ji((jm_size_0(l_occupyList) - 1));
-    jfirst_N90315 := TRUE;
+    jfirst_N91561 := TRUE;
     LOOP
-        IF (NOT jfirst_N90315) THEN
+        IF (NOT jfirst_N91561) THEN
             l_index2 := ji((l_index2 - 1));
         END;
-        jfirst_N90315 := FALSE;
+        jfirst_N91561 := FALSE;
         IF (NOT jt(jb((l_index2 >= 0)))) THEN
             BREAK;
         END;
@@ -472,12 +472,12 @@ BEGIN
             BREAK;
         END;
         l_index := ji((jm_size_0(l_surroundList) - 1));
-        jfirst_N90408 := TRUE;
+        jfirst_N91654 := TRUE;
         LOOP
-            IF (NOT jfirst_N90408) THEN
+            IF (NOT jfirst_N91654) THEN
                 l_index := ji((l_index - 1));
             END;
-            jfirst_N90408 := FALSE;
+            jfirst_N91654 := FALSE;
             IF (NOT jt(jb((l_index >= 0)))) THEN
                 BREAK;
             END;
@@ -485,16 +485,16 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            IF jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) # l_NO_DIRECTION))) THEN
+            IF jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) # l_NO_DIRECTION))) THEN
                 l_list := BasicArrayListS__new_1(1);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_add_1__hO(l_list, l_surroundGeographicMapCellPosition);
+                jm_add_1__hO__xGeographicMapCellPosition(l_list, l_surroundGeographicMapCellPosition);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_add_1__hO(l_pathsList, l_list);
+                jm_add_1__hO__xBasicArrayList(l_pathsList, l_list);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -503,7 +503,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_put_2__hOO(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList);
+        jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -519,7 +519,7 @@ VAR
     l_pathsList : INTEGER64;
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_pathsList := jm_get_1__hO(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition);
+    l_pathsList := jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -542,15 +542,15 @@ VAR
 BEGIN
     l_graphics := p_graphics;
     IF jt(jm_isVisible_0(this)) THEN
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics);
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics);
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_damageFloatersPaintableInterface(this), l_graphics);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_paint_1__hO(BuildingLayer__uget_healthBar(this), l_graphics);
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_healthBar(this), l_graphics);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -599,7 +599,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList);
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -607,7 +607,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList);
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -622,7 +622,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList);
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -630,7 +630,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList);
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

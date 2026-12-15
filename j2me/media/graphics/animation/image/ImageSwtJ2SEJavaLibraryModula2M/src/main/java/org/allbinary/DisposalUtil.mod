@@ -84,7 +84,7 @@ BEGIN
     END;
     IF jt(jm_isMutable_0(l_image)) THEN
         l_mutableImage := l_image;
-        jm_disposeResource_1__hO(this, jm_getImage_0(l_mutableImage));
+        jm_disposeResource_1__hO__xResource(this, jm_getImage_0(l_mutableImage));
         IF (jexc # 0) THEN
             RETURN 0;
         END;

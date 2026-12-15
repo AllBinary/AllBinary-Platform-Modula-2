@@ -51,7 +51,7 @@ BEGIN
     END;
     PathFindingNode__initFields(this);
     PathFindingNode__uset_parent(this, l_parent);
-    jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition);
+    jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

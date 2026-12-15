@@ -76,7 +76,7 @@ VAR
     l_preResourceImageUtil : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71876 : BOOLEAN;
+    jfirst_N71903 : BOOLEAN;
 BEGIN
     l_features := Features__s_getInstance_0();
     IF (jexc # 0) THEN
@@ -97,12 +97,12 @@ BEGIN
         END;
         l_size := jr_alen(l_imageArray);
         l_index := 0;
-        jfirst_N71876 := TRUE;
+        jfirst_N71903 := TRUE;
         LOOP
-            IF (NOT jfirst_N71876) THEN
+            IF (NOT jfirst_N71903) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N71876 := FALSE;
+            jfirst_N71903 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -121,7 +121,7 @@ BEGIN
     END;
     RETURN 0;
 END ChoiceGroupImageUtil__m_init_0;
-PROCEDURE ChoiceGroupImageUtil__m_update_1__pO(this : INTEGER64; p_gl : INTEGER64) : INTEGER64;
+PROCEDURE ChoiceGroupImageUtil__m_update_1__pO__xGL(this : INTEGER64; p_gl : INTEGER64) : INTEGER64;
 VAR
     l_gl : INTEGER64;
     l_features : INTEGER64;
@@ -130,7 +130,7 @@ VAR
     l_preResourceImageUtil : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N72379 : BOOLEAN;
+    jfirst_N72406 : BOOLEAN;
 BEGIN
     l_gl := p_gl;
     l_features := Features__s_getInstance_0();
@@ -152,12 +152,12 @@ BEGIN
         END;
         l_size := jr_alen(l_imageArray);
         l_index := 0;
-        jfirst_N72379 := TRUE;
+        jfirst_N72406 := TRUE;
         LOOP
-            IF (NOT jfirst_N72379) THEN
+            IF (NOT jfirst_N72406) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N72379 := FALSE;
+            jfirst_N72406 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -175,8 +175,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END ChoiceGroupImageUtil__m_update_1__pO;
-PROCEDURE ChoiceGroupImageUtil__m_update_1__pO(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
+END ChoiceGroupImageUtil__m_update_1__pO__xGL;
+PROCEDURE ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this : INTEGER64; p_graphics : INTEGER64) : INTEGER64;
 VAR
     l_graphics : INTEGER64;
     l_features : INTEGER64;
@@ -185,7 +185,7 @@ VAR
     l_preResourceImageUtil : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N72885 : BOOLEAN;
+    jfirst_N72912 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
     l_features := Features__s_getInstance_0();
@@ -207,12 +207,12 @@ BEGIN
         END;
         l_size := jr_alen(l_imageArray);
         l_index := 0;
-        jfirst_N72885 := TRUE;
+        jfirst_N72912 := TRUE;
         LOOP
-            IF (NOT jfirst_N72885) THEN
+            IF (NOT jfirst_N72912) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N72885 := FALSE;
+            jfirst_N72912 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -230,5 +230,5 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END ChoiceGroupImageUtil__m_update_1__pO;
+END ChoiceGroupImageUtil__m_update_1__pO__xGraphics;
 

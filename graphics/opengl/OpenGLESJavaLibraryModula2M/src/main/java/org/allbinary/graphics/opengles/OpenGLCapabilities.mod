@@ -334,7 +334,7 @@ BEGIN
         END;
         IF jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) THEN
             IF jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this)) THEN
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
+                jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -355,7 +355,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -373,7 +373,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+            jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -527,7 +527,7 @@ VAR
     l_list : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79144 : BOOLEAN;
+    jfirst_N80327 : BOOLEAN;
     l_e : INTEGER64;
     l_commonStrings : INTEGER64;
 BEGIN
@@ -620,7 +620,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_list := jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
+        l_list := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -629,12 +629,12 @@ BEGIN
             BREAK;
         END;
         l_index := 0;
-        jfirst_N79144 := TRUE;
+        jfirst_N80327 := TRUE;
         LOOP
-            IF (NOT jfirst_N79144) THEN
+            IF (NOT jfirst_N80327) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N79144 := FALSE;
+            jfirst_N80327 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;

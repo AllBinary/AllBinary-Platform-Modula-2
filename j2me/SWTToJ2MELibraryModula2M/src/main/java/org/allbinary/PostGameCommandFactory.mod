@@ -73,7 +73,7 @@ VAR
     l_canvas : INTEGER64;
 BEGIN
     l_canvas := p_canvas;
-    jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
+    jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

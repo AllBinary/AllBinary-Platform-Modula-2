@@ -79,8 +79,8 @@ VAR
     l_gameLayer : INTEGER64;
 BEGIN
     l_gameLayer := p_gameLayer;
-    IF jt(jnot(jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer))) THEN
-        jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer);
+    IF jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer))) THEN
+        jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -104,11 +104,11 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -117,14 +117,14 @@ END GeographicMapEventHandler__m_removeListener_1__pO;
 PROCEDURE GeographicMapEventHandler__m_fireEvent_0(this : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N69961 : BOOLEAN;
+    jfirst_N69976 : BOOLEAN;
     l_gameLayer : INTEGER64;
     l_e : INTEGER64;
 BEGIN
     l_index := jm_size_0(GeographicMapEventHandler__uget_list(this));
-    jfirst_N69961 := TRUE;
+    jfirst_N69976 := TRUE;
     LOOP
-        jfirst_N69961 := FALSE;
+        jfirst_N69976 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;

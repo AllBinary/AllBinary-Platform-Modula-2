@@ -67,7 +67,7 @@ BEGIN
     END;
     RETURN 0;
 END OpenGLGLUUtils__m_makeByteBuffer_2__pOZ;
-PROCEDURE OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this : INTEGER64; p_gl : INTEGER64; p_glVersion : INTEGER64; p_target : INTEGER64; p_level : INTEGER64; p_generateMipMap : INTEGER64; p_openGLESImage : INTEGER64; p_border : INTEGER64; p_flip : INTEGER64) : INTEGER64;
+PROCEDURE OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(this : INTEGER64; p_gl : INTEGER64; p_glVersion : INTEGER64; p_target : INTEGER64; p_level : INTEGER64; p_generateMipMap : INTEGER64; p_openGLESImage : INTEGER64; p_border : INTEGER64; p_flip : INTEGER64) : INTEGER64;
 VAR
     l_gl : INTEGER64;
     l_glVersion : INTEGER64;
@@ -91,8 +91,8 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ;
-PROCEDURE OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this : INTEGER64; p_gl : INTEGER64; p_glVersion : INTEGER64; p_target : INTEGER64; p_level : INTEGER64; p_generateMipMap : INTEGER64; p_bitmap : INTEGER64; p_border : INTEGER64; p_flip : INTEGER64) : INTEGER64;
+END OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean;
+PROCEDURE OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(this : INTEGER64; p_gl : INTEGER64; p_glVersion : INTEGER64; p_target : INTEGER64; p_level : INTEGER64; p_generateMipMap : INTEGER64; p_bitmap : INTEGER64; p_border : INTEGER64; p_flip : INTEGER64) : INTEGER64;
 VAR
     l_gl : INTEGER64;
     l_glVersion : INTEGER64;
@@ -116,5 +116,5 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ;
+END OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean;
 

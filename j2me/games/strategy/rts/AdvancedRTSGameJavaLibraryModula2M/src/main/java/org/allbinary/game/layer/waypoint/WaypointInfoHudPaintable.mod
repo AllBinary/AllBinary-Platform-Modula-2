@@ -65,7 +65,7 @@ VAR
     l_font : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -116,11 +116,11 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this));
+    jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -124,12 +124,12 @@ VAR
     l_allBinaryGameLayerManager : INTEGER64;
 BEGIN
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this), l_allBinaryGameLayerManager);
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this), l_allBinaryGameLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF jt(jb((RTSPlayerGameInput__uget_selectedRtsFormInput(this) # NullRTSFormInputFactory__s_getInstance_0()))) THEN
-        jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRtsFormInput(this), l_allBinaryGameLayerManager);
+        jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRtsFormInput(this), l_allBinaryGameLayerManager);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -244,13 +244,13 @@ VAR
     l_size : INTEGER64;
     l_key : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N97708 : BOOLEAN;
+    jfirst_N97809 : BOOLEAN;
     l_gameKeyEvent : INTEGER64;
     l_e : INTEGER64;
 BEGIN
     l_layerManager := p_layerManager;
     LOOP
-        jm_processMotionInput_1__hO(this, l_layerManager);
+        jm_processMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -260,12 +260,12 @@ BEGIN
         END;
         l_key := 0;
         l_index := 0;
-        jfirst_N97708 := TRUE;
+        jfirst_N97809 := TRUE;
         LOOP
-            IF (NOT jfirst_N97708) THEN
+            IF (NOT jfirst_N97809) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N97708 := FALSE;
+            jfirst_N97809 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -285,11 +285,11 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent);
+            jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent);
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent);
+            jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -378,7 +378,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        l_layer := jm_getLayerInterface_1__hO(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition);
+        l_layer := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -394,7 +394,7 @@ BEGIN
             END;
         END;
         l_foundRTSLayer := l_layer;
-        jm_setSelectedRTSLayer_2__hOO(this, l_foundRTSLayer, l_geographicMapCellPosition);
+        jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(this, l_foundRTSLayer, l_geographicMapCellPosition);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -417,7 +417,7 @@ VAR
 BEGIN
     l_rtsLayer := p_rtsLayer;
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer);
+    jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -434,7 +434,7 @@ VAR
     l_width : INTEGER64;
     l_height : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N100237 : BOOLEAN;
+    jfirst_N100338 : BOOLEAN;
     l_rtsLayer : INTEGER64;
     l_point : INTEGER64;
 BEGIN
@@ -467,12 +467,12 @@ BEGIN
     l_height := 0;
     IF jt(jb((jm_size_0(l_list) > 0))) THEN
         l_index := ji((jm_size_0(l_list) - 1));
-        jfirst_N100237 := TRUE;
+        jfirst_N100338 := TRUE;
         LOOP
-            IF (NOT jfirst_N100237) THEN
+            IF (NOT jfirst_N100338) THEN
                 l_index := ji((l_index - 1));
             END;
-            jfirst_N100237 := FALSE;
+            jfirst_N100338 := FALSE;
             IF (NOT jt(jb((l_index >= 0)))) THEN
                 BREAK;
             END;
@@ -535,7 +535,7 @@ VAR
     l_selectedRtsFormInput : INTEGER64;
 BEGIN
     l_selectedRtsFormInput := p_selectedRtsFormInput;
-    jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("RTSFormInput: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str("setSelectedRtsFormInput"));
+    jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("RTSFormInput: ")), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str("setSelectedRtsFormInput"));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

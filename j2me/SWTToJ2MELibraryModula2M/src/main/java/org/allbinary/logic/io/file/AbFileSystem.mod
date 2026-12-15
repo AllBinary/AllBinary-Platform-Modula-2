@@ -169,7 +169,7 @@ BEGIN
     END;
     jsave_N70261 := jexc;
     jexc := 0;
-    jm_close_1__hO(this, l_closeable);
+    jm_close_1__hO__xAny(this, l_closeable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

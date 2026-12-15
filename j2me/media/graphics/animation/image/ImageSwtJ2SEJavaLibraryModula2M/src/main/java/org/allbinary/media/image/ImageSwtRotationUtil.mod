@@ -143,7 +143,7 @@ BEGIN
     l_newSwtImage := p_newSwtImage;
     l_gc := p_gc;
     l_totalAngle := p_totalAngle;
-    RETURN jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
+    RETURN jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
     RETURN 0;
 END ImageSwtRotationUtil__m_rotateImage_4__pOOOI;
 PROCEDURE ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this : INTEGER64; p_bufferedImage : INTEGER64; p_newSwtImage : INTEGER64; p_gc : INTEGER64; p_totalAngle : INTEGER64) : INTEGER64;
@@ -157,7 +157,7 @@ BEGIN
     l_newSwtImage := p_newSwtImage;
     l_gc := p_gc;
     l_totalAngle := p_totalAngle;
-    RETURN jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
+    RETURN jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
     RETURN 0;
 END ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI;
 PROCEDURE ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this : INTEGER64; p_bufferedImage : INTEGER64; p_numberOfFrames : INTEGER64; p_totalAngle : INTEGER64) : INTEGER64;
@@ -169,7 +169,7 @@ VAR
     l_angle : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N76485 : BOOLEAN;
+    jfirst_N76648 : BOOLEAN;
 BEGIN
     l_bufferedImage := p_bufferedImage;
     l_numberOfFrames := p_numberOfFrames;
@@ -181,17 +181,17 @@ BEGIN
     l_angle := 0;
     l_size := jr_alen(l_bufferedImageArray);
     l_index := 0;
-    jfirst_N76485 := TRUE;
+    jfirst_N76648 := TRUE;
     LOOP
-        IF (NOT jfirst_N76485) THEN
+        IF (NOT jfirst_N76648) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N76485 := FALSE;
+        jfirst_N76648 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
         l_angle := ji(((jidiv(l_totalAngle, l_size)) * l_index));
-        jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle));
+        jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -216,7 +216,7 @@ VAR
     l_rowIndex : INTEGER64;
     l_nextBufferedImage : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77475 : BOOLEAN;
+    jfirst_N77638 : BOOLEAN;
 BEGIN
     l_bufferedImageArray := p_bufferedImageArray;
     l_columns := 9;
@@ -257,12 +257,12 @@ BEGIN
     l_rowIndex := 0;
     l_nextBufferedImage := 0;
     l_index := 0;
-    jfirst_N77475 := TRUE;
+    jfirst_N77638 := TRUE;
     LOOP
-        IF (NOT jfirst_N77475) THEN
+        IF (NOT jfirst_N77638) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N77475 := FALSE;
+        jfirst_N77638 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

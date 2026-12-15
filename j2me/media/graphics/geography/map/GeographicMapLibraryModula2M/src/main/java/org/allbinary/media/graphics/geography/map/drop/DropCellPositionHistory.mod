@@ -88,11 +88,11 @@ VAR
 BEGIN
     l_cellPosition := p_cellPosition;
     l_layerInterface := p_layerInterface;
-    jm_add_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+    jm_add_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_add_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
+    jm_add_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -103,21 +103,21 @@ VAR
     l_list : INTEGER64;
     l_layerInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69148 : BOOLEAN;
+    jfirst_N69163 : BOOLEAN;
 BEGIN
     l_list := p_list;
     l_layerInterface := p_layerInterface;
     l_index := ji((jm_size_0(l_list) - 1));
-    jfirst_N69148 := TRUE;
+    jfirst_N69163 := TRUE;
     LOOP
-        IF (NOT jfirst_N69148) THEN
+        IF (NOT jfirst_N69163) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N69148 := FALSE;
+        jfirst_N69163 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
+        jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -133,7 +133,7 @@ VAR
     l_index : INTEGER64;
 BEGIN
     l_cellPosition := p_cellPosition;
-    l_index := jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+    l_index := jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -157,7 +157,7 @@ BEGIN
     l_layerInterface := p_layerInterface;
     l_index := 0;
     WHILE jt(jb((l_index # ((-1))))) DO
-        l_index := jm_indexOf_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
+        l_index := jm_indexOf_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -194,27 +194,27 @@ VAR
     l_cellPosition : INTEGER64;
 BEGIN
     l_cellPosition := p_cellPosition;
-    RETURN jm_contains_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+    RETURN jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
     RETURN 0;
 END DropCellPositionHistory__m_isCellPositionWithDrop_1__pO;
 PROCEDURE DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this : INTEGER64; p_list : INTEGER64) : INTEGER64;
 VAR
     l_list : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69994 : BOOLEAN;
+    jfirst_N70009 : BOOLEAN;
 BEGIN
     l_list := p_list;
     l_index := ji((jm_size_0(l_list) - 1));
-    jfirst_N69994 := TRUE;
+    jfirst_N70009 := TRUE;
     LOOP
-        IF (NOT jfirst_N69994) THEN
+        IF (NOT jfirst_N70009) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N69994 := FALSE;
+        jfirst_N70009 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        IF jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index))) THEN
+        IF jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index))) THEN
             RETURN 1;
         END;
     END;
@@ -229,17 +229,17 @@ VAR
     l_list : INTEGER64;
     l_cellPosition : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70245 : BOOLEAN;
+    jfirst_N70260 : BOOLEAN;
 BEGIN
     l_list := p_list;
     l_cellPosition := 0;
     l_index := ji((jm_size_0(l_list) - 1));
-    jfirst_N70245 := TRUE;
+    jfirst_N70260 := TRUE;
     LOOP
-        IF (NOT jfirst_N70245) THEN
+        IF (NOT jfirst_N70260) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N70245 := FALSE;
+        jfirst_N70260 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -247,7 +247,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jm_isCellPositionWithDrop_1__hO(this, l_cellPosition)) THEN
+        IF jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, l_cellPosition)) THEN
             RETURN l_cellPosition;
         END;
     END;
@@ -263,7 +263,7 @@ VAR
     l_index : INTEGER64;
 BEGIN
     l_cellPosition := p_cellPosition;
-    l_index := jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+    l_index := jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -98,7 +98,7 @@ VAR
     l_startPathFindingNode : INTEGER64;
 BEGIN
     l_startPathFindingNode := p_startPathFindingNode;
-    jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode);
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -109,7 +109,7 @@ VAR
     l_endPathFindingNode : INTEGER64;
 BEGIN
     l_endPathFindingNode := p_endPathFindingNode;
-    jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode);
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

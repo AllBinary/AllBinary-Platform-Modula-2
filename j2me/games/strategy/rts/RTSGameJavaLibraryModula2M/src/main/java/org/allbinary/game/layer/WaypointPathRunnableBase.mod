@@ -108,7 +108,7 @@ BEGIN
     l_pathFindingLayer := WaypointPathRunnableBase__uget_pathFindingLayer(this);
     l_targetLayer := WaypointPathRunnableBase__uget_targetPathFindingLayer(this);
     IF jt(jb((l_targetLayer # 0))) THEN
-        l_distance := jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer);
+        l_distance := jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

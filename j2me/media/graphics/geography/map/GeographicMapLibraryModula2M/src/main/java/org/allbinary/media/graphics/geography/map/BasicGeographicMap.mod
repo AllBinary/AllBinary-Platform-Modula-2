@@ -191,7 +191,7 @@ BEGIN
         IF (NOT jt(jb((l_index < 4)))) THEN
             BREAK;
         END;
-        IF jt(jb((l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition)))) THEN
+        IF jt(jb((l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)))) THEN
             RETURN 1;
         END;
     END;
@@ -463,7 +463,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RETURN jm_getCellTypeAt_1__hO(this, l_cellPosition);
+    RETURN jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
     RETURN 0;
 END BasicGeographicMap__m_getCellTypeAtXY_2__pII;
 PROCEDURE BasicGeographicMap__m_getGeographicMapCellPositionFactory_0(this : INTEGER64) : INTEGER64;
@@ -517,7 +517,7 @@ VAR
     l_cellPosition : INTEGER64;
 BEGIN
     l_cellPosition := p_cellPosition;
-    RETURN SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
+    RETURN SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
     RETURN 0;
 END BasicGeographicMap__m_getCellTypeAt_1__pO;
 PROCEDURE BasicGeographicMap__m_getForegroundBasicColor_0(this : INTEGER64) : INTEGER64;

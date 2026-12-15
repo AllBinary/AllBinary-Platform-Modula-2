@@ -75,7 +75,7 @@ BEGIN
     l_geographicMap := p_geographicMap;
     l_geographicMapCellPosition := GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this);
     IF jt(jb((l_geographicMapCellPosition # GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)))) THEN
-        GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO(l_geographicMap, l_geographicMapCellPosition));
+        GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap, l_geographicMapCellPosition));
         IF (jexc # 0) THEN
             RETURN 0;
         END;

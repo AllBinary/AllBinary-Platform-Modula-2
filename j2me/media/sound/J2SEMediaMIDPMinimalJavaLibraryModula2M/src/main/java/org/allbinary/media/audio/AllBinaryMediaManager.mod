@@ -157,8 +157,8 @@ VAR
 BEGIN
     AllBinaryMediaManager__clinit();
     l_resource := p_resource;
-    IF jt(jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR())) THEN
-        RETURN AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())));
+    IF jt(jb((jt(jb((jt(jb((l_resource # 0))) AND jt(jb((Manager__sget_TONE_DEVICE_LOCATOR() # 0)))))) AND jt(jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()))))) THEN
+        RETURN AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0())));
     ELSIF jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) THEN
         LOOP
             l_inputStream := jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource);

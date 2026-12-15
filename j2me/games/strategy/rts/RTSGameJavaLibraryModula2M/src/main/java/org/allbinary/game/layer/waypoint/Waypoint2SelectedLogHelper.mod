@@ -173,7 +173,7 @@ BEGIN
     l_anotherTargetDistance := p_anotherTargetDistance;
     l_isShorterThanCurrentTargetDistance := p_isShorterThanCurrentTargetDistance;
     l_isCurrentTargetDestroyed := p_isCurrentTargetDestroyed;
-    IF jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) AND jt(jm_isInSensorRange_2__hOI(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))))) THEN
+    IF jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) AND jt(jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))))) THEN
         l_stringBuffer := StringMaker__new_0();
         IF (jexc # 0) THEN
             RETURN 0;
@@ -560,7 +560,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -781,7 +781,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

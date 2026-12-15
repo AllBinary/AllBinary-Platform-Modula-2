@@ -160,12 +160,12 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jm_isSelected_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this))) THEN
-        jm_addWaypointFromUser_1__hO(this, l_advancedRTSGameLayer);
+        jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer(this, l_advancedRTSGameLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     ELSIF jt(jm_shouldAddWaypointFromBuilding_0(l_advancedRTSGameLayer)) THEN
-        jm_addWaypointFromBuilding_1__hO(this, l_advancedRTSGameLayer);
+        jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer(this, l_advancedRTSGameLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -185,7 +185,7 @@ VAR
 BEGIN
     l_advancedRTSGameLayer := p_advancedRTSGameLayer;
     IF jt(jb((jt(jb((l_advancedRTSGameLayer = jm_getWaypointLayer_0(PrimaryWaypointHelper__s_getInstance_0())))) OR jt(jb((jm_getParentLayer_0(l_advancedRTSGameLayer) = jm_getParentLayer_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)))))))) THEN
-        IF jt(jnot(jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer))) THEN
+        IF jt(jnot(jm_contains_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer))) THEN
             jm_addWaypointFromBuilding_2__hOO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_advancedRTSGameLayer);
             IF (jexc # 0) THEN
                 RETURN 0;
@@ -196,7 +196,7 @@ BEGIN
                     RETURN 0;
                 END;
             END;
-            jm_add_1__hO(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer);
+            jm_add_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -220,7 +220,7 @@ VAR
 BEGIN
     l_index := p_index;
     l_rtsLayer := p_rtsLayer;
-    IF jt(jm_canInsertWaypoint_2__hIO(this, l_index, l_rtsLayer)) THEN
+    IF jt(jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(this, l_index, l_rtsLayer)) THEN
         jm_insertWaypoint_4__hOIOS(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_index, l_rtsLayer, jm_getName_0(this));
         IF (jexc # 0) THEN
             RETURN 0;
@@ -231,7 +231,7 @@ BEGIN
                 RETURN 0;
             END;
         END;
-        jm_addAt_2__hIO(UnitWaypointBehavior__uget_targetList(this), l_index, l_rtsLayer);
+        jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this), l_index, l_rtsLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -279,11 +279,11 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jb((l_size > 0))) THEN
-        l_geographicMapCellPositionBasicArrayList := jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_pathsList);
+        l_geographicMapCellPositionBasicArrayList := jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_pathsList);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_setGeographicMapCellHistoryPath_1__hO(this, l_geographicMapCellPositionBasicArrayList);
+        jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(this, l_geographicMapCellPositionBasicArrayList);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -328,7 +328,7 @@ BEGIN
     l_index := p_index;
     l_rtsLayer := p_rtsLayer;
     IF jt(jb((jm_size_0(UnitWaypointBehavior__uget_targetList(this)) > 4))) THEN
-    ELSIF jt(jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this), l_rtsLayer)) THEN
+    ELSIF jt(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this), l_rtsLayer)) THEN
     ELSE
         RETURN 1;
     END;
@@ -360,21 +360,21 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    IF jt(jm_contains_1__hO(l_list, l_geographicMapCellPosition)) THEN
+    IF jt(jm_contains_1__hO__xGeographicMapCellPosition(l_list, l_geographicMapCellPosition)) THEN
         IF jt(jm_insertWaypoint_2__hIO(this, 0, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this))) THEN
             jm_moveAwayFromBuilding_1__hO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this));
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            jm_setCurrentTargetLayerInterface_1__hO(this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this));
+            jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer(this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this));
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            l_pathsList := jm_getMoveOutOfBuildAreaPath_1__hO(l_buildingLayer, l_geographicMapCellPosition);
+            l_pathsList := jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition(l_buildingLayer, l_geographicMapCellPosition);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            jm_setClosestGeographicMapCellHistory_1__hO(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_pathsList);
+            jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_pathsList);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;

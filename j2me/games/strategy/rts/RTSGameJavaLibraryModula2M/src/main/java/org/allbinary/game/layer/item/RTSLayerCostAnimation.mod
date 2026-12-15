@@ -176,11 +176,11 @@ BEGIN
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jm_process_1__hO(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+    Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

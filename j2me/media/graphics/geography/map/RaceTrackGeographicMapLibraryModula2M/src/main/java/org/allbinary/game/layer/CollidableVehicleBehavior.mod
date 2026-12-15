@@ -72,23 +72,23 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF jt(jb((l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)))) THEN
         l_collidableDestroyableDamageableLayer := (l_ownerLayer);
-        jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
+        jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     ELSIF jt(jb((l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)))) THEN
-        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     ELSE
-        jm_collideVehicle_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -161,11 +161,11 @@ BEGIN
         END;
     ELSE
     END;
-    jm_collideFriction_1__hO(this, l_ownerVehicleLayerInterface);
+    jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this, l_ownerVehicleLayerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_collideFriction_1__hO(this, l_vehiclePropertiesCompositeInterface);
+    jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this, l_vehiclePropertiesCompositeInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

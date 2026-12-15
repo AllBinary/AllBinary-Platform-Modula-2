@@ -141,7 +141,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_add_1__hO(l_reusableList, l_geographicMapCellPosition);
+            jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -208,8 +208,8 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            IF jt(jb((jt(jnot(jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition))) AND jt(jnot(jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition)))))) THEN
-                jm_add_1__hO(l_reusableList, l_geographicMapCellPosition);
+            IF jt(jb((jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition))) AND jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition)))))) THEN
+                jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -278,7 +278,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_add_1__hO(l_reusableSurroundingList, l_geographicMapCellPosition);
+            jm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList, l_geographicMapCellPosition);
             IF (jexc # 0) THEN
                 BREAK;
             END;

@@ -66,7 +66,7 @@ VAR
     l_allBinaryGameLayerManager : INTEGER64;
 BEGIN
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager;
-    WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -91,7 +91,7 @@ VAR
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
     l_startGeographicMapCellPosition := l_geographicMapCellPosition;
-    l_endGeographicMapCellPosition := jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition);
+    l_endGeographicMapCellPosition := jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -172,7 +172,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_list := jm_createN_4__hOOIO(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState);
+        l_list := jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -212,25 +212,25 @@ VAR
     l_endList : INTEGER64;
     l_endGeographicMapCellPosition : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N82012 : BOOLEAN;
+    jfirst_N82027 : BOOLEAN;
 BEGIN
     l_startGeographicMapCellPosition := p_startGeographicMapCellPosition;
     l_endList := jm_getEndGeographicMapCellPositionList_0(MultipassNoCacheWaypoint__uget_ownerLayer(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_endGeographicMapCellPosition := jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList);
+    l_endGeographicMapCellPosition := jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_endList);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF jt(jb((l_startGeographicMapCellPosition = l_endGeographicMapCellPosition))) THEN
         l_index := ji((jm_size_0(l_endList) - 1));
-        jfirst_N82012 := TRUE;
+        jfirst_N82027 := TRUE;
         LOOP
-            IF (NOT jfirst_N82012) THEN
+            IF (NOT jfirst_N82027) THEN
                 l_index := ji((l_index - 1));
             END;
-            jfirst_N82012 := FALSE;
+            jfirst_N82027 := FALSE;
             IF (NOT jt(jb((l_index >= 0)))) THEN
                 BREAK;
             END;
@@ -301,7 +301,7 @@ BEGIN
                 BREAK;
             END;
             IF jt(jm_isDestroyed_0(l_rtsLayer)) THEN
-                jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+                jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -310,7 +310,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer);
+                jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;

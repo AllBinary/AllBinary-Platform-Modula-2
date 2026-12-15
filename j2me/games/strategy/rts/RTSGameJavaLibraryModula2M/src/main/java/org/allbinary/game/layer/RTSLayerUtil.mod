@@ -115,7 +115,7 @@ VAR
     l_size : INTEGER64;
     l_partInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N80758 : BOOLEAN;
+    jfirst_N80816 : BOOLEAN;
 BEGIN
     l_rtsLayer := p_rtsLayer;
     jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) - 1)));
@@ -129,9 +129,9 @@ BEGIN
     l_size := jr_alen(l_partInterfaceArray);
     l_partInterface := 0;
     l_index := l_size;
-    jfirst_N80758 := TRUE;
+    jfirst_N80816 := TRUE;
     LOOP
-        jfirst_N80758 := FALSE;
+        jfirst_N80816 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -160,7 +160,7 @@ VAR
     l_size : INTEGER64;
     l_partInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N81212 : BOOLEAN;
+    jfirst_N81270 : BOOLEAN;
 BEGIN
     l_rtsLayer := p_rtsLayer;
     jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) + 1)));
@@ -174,9 +174,9 @@ BEGIN
     l_size := jr_alen(l_partInterfaceArray);
     l_partInterface := 0;
     l_index := l_size;
-    jfirst_N81212 := TRUE;
+    jfirst_N81270 := TRUE;
     LOOP
-        jfirst_N81212 := FALSE;
+        jfirst_N81270 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -232,7 +232,7 @@ VAR
     l_partInterface : INTEGER64;
     l_weaponProperties : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N82102 : BOOLEAN;
+    jfirst_N82160 : BOOLEAN;
 BEGIN
     l_rtsLayer := p_rtsLayer;
     l_total := 0;
@@ -244,12 +244,12 @@ BEGIN
     l_partInterface := 0;
     l_weaponProperties := 0;
     l_index := ji((l_size - 1));
-    jfirst_N82102 := TRUE;
+    jfirst_N82160 := TRUE;
     LOOP
-        IF (NOT jfirst_N82102) THEN
+        IF (NOT jfirst_N82160) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N82102 := FALSE;
+        jfirst_N82160 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -261,7 +261,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_total := ji((l_total + jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties)));
+        l_total := ji((l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties)));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -283,7 +283,7 @@ VAR
     l_downgradeWeaponCost : INTEGER64;
     l_currentWeaponCost : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N82592 : BOOLEAN;
+    jfirst_N82650 : BOOLEAN;
 BEGIN
     l_rtsLayer := p_rtsLayer;
     l_partInterfaceArray := jm_getPartInterfaceArray_0(l_rtsLayer);
@@ -297,12 +297,12 @@ BEGIN
     l_downgradeWeaponCost := 0;
     l_currentWeaponCost := 0;
     l_index := ji((l_size - 1));
-    jfirst_N82592 := TRUE;
+    jfirst_N82650 := TRUE;
     LOOP
-        IF (NOT jfirst_N82592) THEN
+        IF (NOT jfirst_N82650) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N82592 := FALSE;
+        jfirst_N82650 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -314,11 +314,11 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_downgradeWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)));
+        l_downgradeWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)));
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties);
+        l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -346,7 +346,7 @@ VAR
     l_upgradedWeaponCost : INTEGER64;
     l_currentWeaponCost : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N83355 : BOOLEAN;
+    jfirst_N83413 : BOOLEAN;
 BEGIN
     l_rtsLayer := p_rtsLayer;
     l_upgradeCost := 0;
@@ -360,12 +360,12 @@ BEGIN
     l_upgradedWeaponCost := 0;
     l_currentWeaponCost := 0;
     l_index := ji((l_size - 1));
-    jfirst_N83355 := TRUE;
+    jfirst_N83413 := TRUE;
     LOOP
-        IF (NOT jfirst_N83355) THEN
+        IF (NOT jfirst_N83413) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N83355 := FALSE;
+        jfirst_N83413 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -377,11 +377,11 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_upgradedWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)));
+        l_upgradedWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)));
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO(this, l_weaponProperties);
+        l_currentWeaponCost := jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this, l_weaponProperties);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -402,17 +402,17 @@ VAR
     l_list : INTEGER64;
     l_rtsLayer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N83874 : BOOLEAN;
+    jfirst_N83932 : BOOLEAN;
 BEGIN
     l_list := p_list;
     l_rtsLayer := 0;
     l_index := ji((jm_size_0(l_list) - 1));
-    jfirst_N83874 := TRUE;
+    jfirst_N83932 := TRUE;
     LOOP
-        IF (NOT jfirst_N83874) THEN
+        IF (NOT jfirst_N83932) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N83874 := FALSE;
+        jfirst_N83932 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -449,7 +449,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setGeographicMapInterface_1__hA(l_layerManager, jr_aput(jr_newArray(1), 0, l_baseRaceTrackGeographicMap));
+    jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA(l_layerManager, jr_aput(jr_newArray(1), 0, l_baseRaceTrackGeographicMap));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

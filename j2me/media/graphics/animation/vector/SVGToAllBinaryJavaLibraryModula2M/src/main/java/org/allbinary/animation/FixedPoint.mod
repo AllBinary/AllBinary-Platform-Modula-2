@@ -59,22 +59,22 @@ BEGIN
     RETURN FixedPoint__sget_instance();
     RETURN 0;
 END FixedPoint__s_getInstance_0;
-PROCEDURE FixedPoint__m_toFixed_1__pD(this : INTEGER64; p_val : INTEGER64) : INTEGER64;
+PROCEDURE FixedPoint__m_toFixed_1__pD__xdouble(this : INTEGER64; p_val : INTEGER64) : INTEGER64;
 VAR
     l_val : INTEGER64;
 BEGIN
     l_val := p_val;
     RETURN jr_d2i((jd((jf(l_val) * jf(jd(65536.0))))));
     RETURN 0;
-END FixedPoint__m_toFixed_1__pD;
-PROCEDURE FixedPoint__m_toFixed_1__pD(this : INTEGER64; p_val : INTEGER64) : INTEGER64;
+END FixedPoint__m_toFixed_1__pD__xdouble;
+PROCEDURE FixedPoint__m_toFixed_1__pD__xfloat(this : INTEGER64; p_val : INTEGER64) : INTEGER64;
 VAR
     l_val : INTEGER64;
 BEGIN
     l_val := p_val;
     RETURN jr_d2i((jd2f(jd((jf(l_val) * jf(jd(65536.0)))))));
     RETURN 0;
-END FixedPoint__m_toFixed_1__pD;
+END FixedPoint__m_toFixed_1__pD__xfloat;
 PROCEDURE FixedPoint__m_mul_2__pII(this : INTEGER64; p_a : INTEGER64; p_b : INTEGER64) : INTEGER64;
 VAR
     l_a : INTEGER64;

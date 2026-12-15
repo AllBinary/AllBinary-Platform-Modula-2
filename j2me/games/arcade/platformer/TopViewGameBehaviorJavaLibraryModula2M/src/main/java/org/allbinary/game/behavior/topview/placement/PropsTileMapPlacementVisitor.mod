@@ -68,9 +68,9 @@ VAR
     l_size : INTEGER64;
     l_size2 : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70340 : BOOLEAN;
+    jfirst_N70367 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N70348 : BOOLEAN;
+    jfirst_N70375 : BOOLEAN;
     l_randomInt : INTEGER64;
 BEGIN
     l_lastMap := p_lastMap;
@@ -90,22 +90,22 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N70340 := TRUE;
+    jfirst_N70367 := TRUE;
     LOOP
-        IF (NOT jfirst_N70340) THEN
+        IF (NOT jfirst_N70367) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70340 := FALSE;
+        jfirst_N70367 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
         l_index2 := 0;
-        jfirst_N70348 := TRUE;
+        jfirst_N70375 := TRUE;
         LOOP
-            IF (NOT jfirst_N70348) THEN
+            IF (NOT jfirst_N70375) THEN
                 l_index2 := ji((l_index2 + 1));
             END;
-            jfirst_N70348 := FALSE;
+            jfirst_N70375 := FALSE;
             IF (NOT jt(jb((l_index2 < l_size2)))) THEN
                 BREAK;
             END;
@@ -211,11 +211,11 @@ VAR
     l_countY : INTEGER64;
     l_index3 : INTEGER64;
     l_index4 : INTEGER64;
-    jfirst_N71962 : BOOLEAN;
+    jfirst_N71989 : BOOLEAN;
     l_index5 : INTEGER64;
-    jfirst_N72182 : BOOLEAN;
+    jfirst_N72209 : BOOLEAN;
     l_index6 : INTEGER64;
-    jfirst_N72190 : BOOLEAN;
+    jfirst_N72217 : BOOLEAN;
     l_x : INTEGER64;
     l_y : INTEGER64;
 BEGIN
@@ -231,12 +231,12 @@ BEGIN
     l_countY := 0;
     l_index3 := ji((l_index - 1));
     l_index4 := ji((l_index2 - 1));
-    jfirst_N71962 := TRUE;
+    jfirst_N71989 := TRUE;
     LOOP
-        IF (NOT jfirst_N71962) THEN
+        IF (NOT jfirst_N71989) THEN
             l_index4 := ji((l_index4 - 1));
         END;
-        jfirst_N71962 := FALSE;
+        jfirst_N71989 := FALSE;
         IF (NOT jt(jb((l_index4 > 0)))) THEN
             BREAK;
         END;
@@ -247,22 +247,22 @@ BEGIN
         IF jt(jb((jt(jb((jr_aget(jr_aget(l_mapArray, l_index3), l_index4) # 14))) OR jt(jb((jr_aget(jr_aget(l_mapData, l_index3), l_index4) # 0)))))) THEN
             IF jt(jb((jt(jb((l_countX > 10))) AND jt(jb((l_countY > 10)))))) THEN
                 l_index5 := ji((l_index3 + 1));
-                jfirst_N72182 := TRUE;
+                jfirst_N72209 := TRUE;
                 LOOP
-                    IF (NOT jfirst_N72182) THEN
+                    IF (NOT jfirst_N72209) THEN
                         l_index5 := ji((l_index5 + 1));
                     END;
-                    jfirst_N72182 := FALSE;
+                    jfirst_N72209 := FALSE;
                     IF (NOT jt(jb((l_index5 < ji((l_index - 1)))))) THEN
                         BREAK;
                     END;
                     l_index6 := ji((l_index4 + 1));
-                    jfirst_N72190 := TRUE;
+                    jfirst_N72217 := TRUE;
                     LOOP
-                        IF (NOT jfirst_N72190) THEN
+                        IF (NOT jfirst_N72217) THEN
                             l_index6 := ji((l_index6 + 1));
                         END;
-                        jfirst_N72190 := FALSE;
+                        jfirst_N72217 := FALSE;
                         IF (NOT jt(jb((l_index6 < ji((l_index2 - 1)))))) THEN
                             BREAK;
                         END;

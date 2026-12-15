@@ -84,7 +84,7 @@ VAR
     l_list : INTEGER64;
     l_unitWaypointBehavior : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79143 : BOOLEAN;
+    jfirst_N79158 : BOOLEAN;
     l_ownedWaypointLayer : INTEGER64;
     l_waypointLayer : INTEGER64;
     l_e : INTEGER64;
@@ -102,12 +102,12 @@ BEGIN
             BREAK;
         END;
         l_index := ji((jm_size_0(l_list) - 1));
-        jfirst_N79143 := TRUE;
+        jfirst_N79158 := TRUE;
         LOOP
-            IF (NOT jfirst_N79143) THEN
+            IF (NOT jfirst_N79158) THEN
                 l_index := ji((l_index - 1));
             END;
-            jfirst_N79143 := FALSE;
+            jfirst_N79158 := FALSE;
             IF (NOT jt(jb((l_index >= 0)))) THEN
                 BREAK;
             END;
@@ -115,7 +115,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer);
+            jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -132,7 +132,7 @@ BEGIN
             BREAK;
         END;
         IF jt(jb((l_waypointLayer # NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()))) THEN
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer);
+            jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer);
             IF (jexc # 0) THEN
                 BREAK;
             END;

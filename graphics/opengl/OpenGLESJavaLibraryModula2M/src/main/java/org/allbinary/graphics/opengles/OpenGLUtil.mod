@@ -141,11 +141,11 @@ BEGIN
     l_gl := p_gl;
     l_loadTextures := p_loadTextures;
     LOOP
-        jm_load_1__hO(l_loadTextures, l_gl);
+        jm_load_1__hO__xGL10(l_loadTextures, l_gl);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), l_gl);
+        jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), l_gl);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -187,11 +187,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_update_1__hO(l_progressCanvas, l_graphics);
+    jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
+    jm_update_1__hO__xGL10((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -199,7 +199,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_set_1__hO(this, l_gl);
+    jm_set_1__hO__xGL10(this, l_gl);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -211,12 +211,12 @@ VAR
     l_encapsulateImage : INTEGER64;
 BEGIN
     l_image := p_image;
-    l_encapsulateImage := jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
+    l_encapsulateImage := jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF jt(jb((l_encapsulateImage # l_image))) THEN
-        jm_add_1__hO(OpenGLUtil__uget_list(this), l_encapsulateImage);
+        jm_add_1__hO__xImage(OpenGLUtil__uget_list(this), l_encapsulateImage);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -238,8 +238,8 @@ VAR
     l_runnable : INTEGER64;
 BEGIN
     l_runnable := p_runnable;
-    IF jt(jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable))) THEN
-        jm_add_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable);
+    IF jt(jnot(jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable))) THEN
+        jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -255,7 +255,7 @@ VAR
     l_runnable : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N88818 : BOOLEAN;
+    jfirst_N88931 : BOOLEAN;
 BEGIN
     l_runnable := 0;
     l_size := jm_size_0(OpenGLUtil__uget_runnableList(this));
@@ -263,12 +263,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N88818 := TRUE;
+    jfirst_N88931 := TRUE;
     LOOP
-        IF (NOT jfirst_N88818) THEN
+        IF (NOT jfirst_N88931) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N88818 := FALSE;
+        jfirst_N88931 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -296,7 +296,7 @@ VAR
     l_size : INTEGER64;
     l_image : INTEGER64;
     l_index2 : INTEGER64;
-    jfirst_N89117 : BOOLEAN;
+    jfirst_N89230 : BOOLEAN;
 BEGIN
     l_gl := p_gl;
     l_size := jm_size_0(OpenGLUtil__uget_list(this));
@@ -305,12 +305,12 @@ BEGIN
     END;
     l_image := 0;
     l_index2 := 0;
-    jfirst_N89117 := TRUE;
+    jfirst_N89230 := TRUE;
     LOOP
-        IF (NOT jfirst_N89117) THEN
+        IF (NOT jfirst_N89230) THEN
             l_index2 := ji((l_index2 + 1));
         END;
-        jfirst_N89117 := FALSE;
+        jfirst_N89230 := FALSE;
         IF (NOT jt(jb((l_index2 < l_size)))) THEN
             BREAK;
         END;
@@ -318,7 +318,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_set_1__hO(l_image, l_gl);
+        jm_set_1__hO__xGL10(l_image, l_gl);
         IF (jexc # 0) THEN
             BREAK;
         END;

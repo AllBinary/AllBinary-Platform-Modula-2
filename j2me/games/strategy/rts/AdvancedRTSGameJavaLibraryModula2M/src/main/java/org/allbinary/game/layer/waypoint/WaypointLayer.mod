@@ -57,11 +57,11 @@ BEGIN
         RETURN 0;
     END;
     WaypointLayer__initFields(this);
-    jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1));
+    jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()));
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -89,7 +89,7 @@ VAR
 BEGIN
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface;
     WaypointLayer__uset_percentCompleteP(this, 100);
-    jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface);
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -101,7 +101,7 @@ VAR
 BEGIN
     l_graphics := p_graphics;
     IF jt(jm_isVisible_0(this)) THEN
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics);
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

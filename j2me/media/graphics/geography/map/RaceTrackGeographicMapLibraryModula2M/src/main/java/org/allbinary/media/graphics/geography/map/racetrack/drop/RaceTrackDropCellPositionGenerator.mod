@@ -90,7 +90,7 @@ VAR
     l_raceTrackGeographicMapCellTypeFactory : INTEGER64;
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition);
+    l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -160,10 +160,10 @@ BEGIN
         END;
         l_total := 0;
         l_ahead := l_index;
-        WHILE jt(jm_isDropAllowedAt_1__hO(this, jm_get_1__hI(l_trackedList, l_ahead))) DO
+        WHILE jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, jm_get_1__hI(l_trackedList, l_ahead))) DO
             l_total := ji((l_total + 1));
             IF jt(jb((l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this)))) THEN
-                jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
+                jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -195,7 +195,7 @@ BEGIN
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        jm_drop_2__hOI(this, l_allBinaryGameLayerManager, l_index);
+        jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this, l_allBinaryGameLayerManager, l_index);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -216,7 +216,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_drop_2__hOI(this, l_allBinaryLayerManager, l_index);
+        jm_drop_2__hOI__xAllBinaryLayerManager_int(this, l_allBinaryLayerManager, l_index);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

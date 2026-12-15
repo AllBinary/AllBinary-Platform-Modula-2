@@ -128,7 +128,7 @@ BEGIN
         END;
         RETURN l_image;
     ELSE
-        RETURN jm_createImage_1__hO(this, l_originalImage);
+        RETURN jm_createImage_1__hO__xImage(this, l_originalImage);
     END;
     RETURN 0;
 END ImageCopyUtil__m_createImageForRotation_1__pO;
@@ -152,11 +152,11 @@ BEGIN
     l_originalImage2 := l_originalImage;
     IF jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) THEN
         IF jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) THEN
-            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage);
+            l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -211,14 +211,14 @@ BEGIN
     END;
     IF jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) THEN
         IF jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage)) THEN
-            RETURN jm_createImage2_4__hOIIZ(this, l_originalImage, l_width, l_height, l_mutable);
+            RETURN jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_width, l_height, l_mutable);
         END;
         IF jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) THEN
-            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage);
+            l_originalImage2 := SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -236,7 +236,7 @@ BEGIN
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+            l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -258,7 +258,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     RETURN 0;
                 END;
-                l_image := SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                l_image := SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
                 IF (jexc # 0) THEN
                     RETURN 0;
                 END;
@@ -324,7 +324,7 @@ BEGIN
             RETURN 0;
         END;
         IF jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) THEN
-            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+            l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -347,7 +347,7 @@ BEGIN
                 jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLWidth)))))))))));
                 jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLHeight)))))))))));
             END;
-            l_image := SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage);
+            l_image := SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -404,7 +404,7 @@ BEGIN
                     jsetf_scaleY(l_openGLESImageProperties, jd(1.0));
                 END;
             END;
-            l_image := SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage);
+            l_image := SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -421,7 +421,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     RETURN 0;
                 END;
-                l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
                 IF (jexc # 0) THEN
                     RETURN 0;
                 END;
@@ -442,7 +442,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     RETURN 0;
                 END;
-                l_image := SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                l_image := SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
                 IF (jexc # 0) THEN
                     RETURN 0;
                 END;
@@ -478,15 +478,15 @@ VAR
     l_width : INTEGER64;
     l_height : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N91548 : BOOLEAN;
+    jfirst_N91888 : BOOLEAN;
     l_index : INTEGER64;
-    jfirst_N91698 : BOOLEAN;
+    jfirst_N92038 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N91706 : BOOLEAN;
+    jfirst_N92046 : BOOLEAN;
     l_originalImmutableImage : INTEGER64;
-    jfirst_N90394 : BOOLEAN;
-    jfirst_N90544 : BOOLEAN;
-    jfirst_N90552 : BOOLEAN;
+    jfirst_N90734 : BOOLEAN;
+    jfirst_N90884 : BOOLEAN;
+    jfirst_N90892 : BOOLEAN;
 BEGIN
     l_originalImage := p_originalImage;
     l_canvasScale := p_canvasScale;
@@ -514,7 +514,7 @@ BEGIN
             l_newHeight := l_newWidth;
         END;
     END;
-    l_image := jm_createImageWH_4__hOIIZ(this, l_originalImage, l_newWidth, l_newHeight, 1);
+    l_image := jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_newWidth, l_newHeight, 1);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -549,12 +549,12 @@ BEGIN
             RETURN 0;
         END;
         l_i := 0;
-        jfirst_N91548 := TRUE;
+        jfirst_N91888 := TRUE;
         LOOP
-            IF (NOT jfirst_N91548) THEN
+            IF (NOT jfirst_N91888) THEN
                 l_i := ji((l_i + 1));
             END;
-            jfirst_N91548 := FALSE;
+            jfirst_N91888 := FALSE;
             IF (NOT jt(jb((l_i < l_height)))) THEN
                 BREAK;
             END;
@@ -567,22 +567,22 @@ BEGIN
             RETURN 0;
         END;
         l_index := l_halfWidthDelta;
-        jfirst_N91698 := TRUE;
+        jfirst_N92038 := TRUE;
         LOOP
-            IF (NOT jfirst_N91698) THEN
+            IF (NOT jfirst_N92038) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N91698 := FALSE;
+            jfirst_N92038 := FALSE;
             IF (NOT jt(jb((l_index < l_width)))) THEN
                 BREAK;
             END;
             l_index2 := l_halfHeightDelta;
-            jfirst_N91706 := TRUE;
+            jfirst_N92046 := TRUE;
             LOOP
-                IF (NOT jfirst_N91706) THEN
+                IF (NOT jfirst_N92046) THEN
                     l_index2 := ji((l_index2 + 1));
                 END;
-                jfirst_N91706 := FALSE;
+                jfirst_N92046 := FALSE;
                 IF (NOT jt(jb((l_index2 < l_height)))) THEN
                     BREAK;
                 END;
@@ -634,12 +634,12 @@ BEGIN
             RETURN 0;
         END;
         l_i := 0;
-        jfirst_N90394 := TRUE;
+        jfirst_N90734 := TRUE;
         LOOP
-            IF (NOT jfirst_N90394) THEN
+            IF (NOT jfirst_N90734) THEN
                 l_i := ji((l_i + 1));
             END;
-            jfirst_N90394 := FALSE;
+            jfirst_N90734 := FALSE;
             IF (NOT jt(jb((l_i < l_height)))) THEN
                 BREAK;
             END;
@@ -652,22 +652,22 @@ BEGIN
             RETURN 0;
         END;
         l_index := l_halfWidthDelta;
-        jfirst_N90544 := TRUE;
+        jfirst_N90884 := TRUE;
         LOOP
-            IF (NOT jfirst_N90544) THEN
+            IF (NOT jfirst_N90884) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N90544 := FALSE;
+            jfirst_N90884 := FALSE;
             IF (NOT jt(jb((l_index < l_width)))) THEN
                 BREAK;
             END;
             l_index2 := l_halfHeightDelta;
-            jfirst_N90552 := TRUE;
+            jfirst_N90892 := TRUE;
             LOOP
-                IF (NOT jfirst_N90552) THEN
+                IF (NOT jfirst_N90892) THEN
                     l_index2 := ji((l_index2 + 1));
                 END;
-                jfirst_N90552 := FALSE;
+                jfirst_N90892 := FALSE;
                 IF (NOT jt(jb((l_index2 < l_height)))) THEN
                     BREAK;
                 END;

@@ -79,23 +79,23 @@ VAR
     l_x : INTEGER64;
     l_y : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75991 : BOOLEAN;
+    jfirst_N76026 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+    ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_index := jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this));
-    jfirst_N75991 := TRUE;
+    jfirst_N76026 := TRUE;
     LOOP
-        jfirst_N75991 := FALSE;
+        jfirst_N76026 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
-        jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y);
         IF (jexc # 0) THEN
             BREAK;
         END;

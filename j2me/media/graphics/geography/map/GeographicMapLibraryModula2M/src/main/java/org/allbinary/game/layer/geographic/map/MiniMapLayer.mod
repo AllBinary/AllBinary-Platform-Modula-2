@@ -118,7 +118,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_index := jm_indexOf_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
+    l_index := jm_indexOf_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -146,7 +146,7 @@ VAR
     l_size : INTEGER64;
     l_nextColorCompositeInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73839 : BOOLEAN;
+    jfirst_N73866 : BOOLEAN;
     l_geographicMapCellPosition : INTEGER64;
     l_point : INTEGER64;
     l_basicColor : INTEGER64;
@@ -163,12 +163,12 @@ BEGIN
     END;
     l_nextColorCompositeInterface := 0;
     l_index := 0;
-    jfirst_N73839 := TRUE;
+    jfirst_N73866 := TRUE;
     LOOP
-        IF (NOT jfirst_N73839) THEN
+        IF (NOT jfirst_N73866) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N73839 := FALSE;
+        jfirst_N73866 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -193,7 +193,7 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jb((l_layerIndex = ((-1))))) THEN
-        jm_add_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
+        jm_add_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -201,11 +201,11 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_add_1__hO(MiniMapLayer__uget_basicColorList(this), l_basicColor);
+        jm_add_1__hO__xBasicColor(MiniMapLayer__uget_basicColorList(this), l_basicColor);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_add_1__hO(MiniMapLayer__uget_positionList(this), l_point);
+        jm_add_1__hO__xGPoint(MiniMapLayer__uget_positionList(this), l_point);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -214,7 +214,7 @@ BEGIN
             RETURN 0;
         END;
     ELSE
-        jm_set_2__hIO(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point);
+        jm_set_2__hIO__xint_GPoint(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -230,7 +230,7 @@ VAR
     l_point : INTEGER64;
     l_basicColor : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74695 : BOOLEAN;
+    jfirst_N74722 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
     l_localPositionList := MiniMapLayer__uget_positionList(this);
@@ -242,9 +242,9 @@ BEGIN
     l_point := 0;
     l_basicColor := 0;
     l_index := l_length;
-    jfirst_N74695 := TRUE;
+    jfirst_N74722 := TRUE;
     LOOP
-        jfirst_N74695 := FALSE;
+        jfirst_N74722 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -260,7 +260,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(this), l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(MiniMapLayer__uget_animationInterface(this), l_basicColor);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -279,11 +279,11 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics);
+    jm_paint_1__hO__xGraphics(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintDots_1__hO(this, l_graphics);
+    jm_paintDots_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

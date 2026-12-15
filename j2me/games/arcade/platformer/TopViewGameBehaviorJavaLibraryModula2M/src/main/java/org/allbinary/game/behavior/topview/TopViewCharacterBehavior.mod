@@ -86,19 +86,19 @@ VAR
     l_size : INTEGER64;
     l_basicTopViewGeographicMapCellTypeFactory : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70375 : BOOLEAN;
+    jfirst_N70390 : BOOLEAN;
 BEGIN
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray;
     l_geographicMapCellTypeArray := p_geographicMapCellTypeArray;
     l_size := jr_alen(l_geographicMapInterfaceArray);
     l_basicTopViewGeographicMapCellTypeFactory := 0;
     l_index := 0;
-    jfirst_N70375 := TRUE;
+    jfirst_N70390 := TRUE;
     LOOP
-        IF (NOT jfirst_N70375) THEN
+        IF (NOT jfirst_N70390) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70375 := FALSE;
+        jfirst_N70390 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

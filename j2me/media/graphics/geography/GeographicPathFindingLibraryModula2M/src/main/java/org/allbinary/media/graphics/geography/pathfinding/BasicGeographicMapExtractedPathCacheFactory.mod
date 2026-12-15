@@ -76,7 +76,7 @@ BEGIN
             IF (NOT jt(jb((l_index >= BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this))))) THEN
                 BREAK;
             END;
-            jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths));
+            jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths));
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -107,7 +107,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), l_list);
+    jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__uget_list(this), l_list);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

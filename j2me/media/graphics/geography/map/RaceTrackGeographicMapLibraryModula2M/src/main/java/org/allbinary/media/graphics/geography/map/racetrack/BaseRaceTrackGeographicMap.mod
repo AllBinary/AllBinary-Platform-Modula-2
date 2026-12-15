@@ -188,7 +188,7 @@ VAR
     l_cellPosition : INTEGER64;
 BEGIN
     l_cellPosition := p_cellPosition;
-    RETURN BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
+    RETURN BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
     RETURN 0;
 END BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO;
 PROCEDURE BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(this : INTEGER64) : INTEGER64;

@@ -117,7 +117,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+        l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -144,7 +144,7 @@ BEGIN
                     IF (jexc # 0) THEN
                         BREAK;
                     END;
-                    jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this));
+                    jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this));
                     IF (jexc # 0) THEN
                         BREAK;
                     END;
@@ -188,7 +188,7 @@ BEGIN
     RETURN MapSelectionGameInputProcessor__uget_playerGameInput(this);
     RETURN 0;
 END MapSelectionGameInputProcessor__m_getPlayerGameInput_0;
-(* jclass MapSelectionRunnable extends Processor *)
+(* jclass MapSelectionRunnable extends ABRunnable *)
 (* jfield MapSelectionRunnable jouter inputProcessor *)
 (* jouter MapSelectionRunnable MapSelectionGameInputProcessor *)
 VAR MapSelectionRunnable__sinit : INTEGER64 = 0;
@@ -198,39 +198,40 @@ BEGIN
         RETURN 0;
     END;
     MapSelectionRunnable__sinit := 1;
-    Processor__clinit();
+    ABRunnable__clinit();
     RETURN 0;
 END MapSelectionRunnable__clinit;
 PROCEDURE MapSelectionRunnable__initFields(this : INTEGER64) : INTEGER64;
 BEGIN
     RETURN 0;
 END MapSelectionRunnable__initFields;
-PROCEDURE MapSelectionGameInputProcessor__init_1(this : INTEGER64; p_inputProcessor : INTEGER64) : INTEGER64;
+PROCEDURE MapSelectionRunnable__init_2(this : INTEGER64; p_jouter : INTEGER64; p_inputProcessor : INTEGER64) : INTEGER64;
 VAR
     l_inputProcessor : INTEGER64;
 BEGIN
+    MapSelectionRunnable__uset_jouter(this, p_jouter);
     l_inputProcessor := p_inputProcessor;
-    Processor__init_0(this);
+    ABRunnable__init_0(this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    MapSelectionGameInputProcessor__initFields(this);
-    MapSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor);
+    MapSelectionRunnable__initFields(this);
+    MapSelectionRunnable__uset_inputProcessor(this, l_inputProcessor);
     RETURN 0;
-END MapSelectionGameInputProcessor__init_1;
-PROCEDURE MapSelectionGameInputProcessor__new_1(p_inputProcessor : INTEGER64) : INTEGER64;
+END MapSelectionRunnable__init_2;
+PROCEDURE MapSelectionRunnable__new_2(p_jouter : INTEGER64; p_inputProcessor : INTEGER64) : INTEGER64;
 VAR
     this : INTEGER64;
 BEGIN
-    MapSelectionGameInputProcessor__clinit();
-    this := jnew(jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor);
-    MapSelectionGameInputProcessor__init_1(this, p_inputProcessor);
+    MapSelectionRunnable__clinit();
+    this := jnew(jcid_MapSelectionRunnable, jsize_MapSelectionRunnable);
+    MapSelectionRunnable__init_2(this, p_jouter, p_inputProcessor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     RETURN this;
-END MapSelectionGameInputProcessor__new_1;
-PROCEDURE MapSelectionGameInputProcessor__m_run_0(this : INTEGER64) : INTEGER64;
+END MapSelectionRunnable__new_2;
+PROCEDURE MapSelectionRunnable__m_run_0(this : INTEGER64) : INTEGER64;
 VAR
     l_track : INTEGER64;
     l_wave : INTEGER64;
@@ -247,23 +248,23 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_track := ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionGameInputProcessor__uget_inputProcessor(this)))) + 1));
+        l_track := ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionRunnable__uget_inputProcessor(this)))) + 1));
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_wave := jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionGameInputProcessor__uget_inputProcessor(this)), l_track);
+        l_wave := jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(this)), l_track);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(this)))), l_wave);
+        jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)))), l_wave);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(this)), 0);
+        jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)), 0);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionGameInputProcessor__uget_inputProcessor(this)));
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(this)));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -297,5 +298,5 @@ BEGIN
         RETURN 0;
     END;
     RETURN 0;
-END MapSelectionGameInputProcessor__m_run_0;
+END MapSelectionRunnable__m_run_0;
 

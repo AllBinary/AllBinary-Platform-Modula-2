@@ -79,16 +79,16 @@ END WaypointEventHandlerFactory__s_getInstance_1__pO;
 PROCEDURE WaypointEventHandlerFactory__s_removeAll_0() : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N67895 : BOOLEAN;
+    jfirst_N69105 : BOOLEAN;
 BEGIN
     WaypointEventHandlerFactory__clinit();
     l_index := ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1));
-    jfirst_N67895 := TRUE;
+    jfirst_N69105 := TRUE;
     LOOP
-        IF (NOT jfirst_N67895) THEN
+        IF (NOT jfirst_N69105) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N67895 := FALSE;
+        jfirst_N69105 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;

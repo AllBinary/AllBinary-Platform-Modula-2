@@ -65,7 +65,7 @@ VAR
     l_currentRTSLayer : INTEGER64;
     l_unitLayer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N78922 : BOOLEAN;
+    jfirst_N78937 : BOOLEAN;
 BEGIN
     l_anyType := p_anyType;
     l_selectedLayer := l_anyType;
@@ -82,12 +82,12 @@ BEGIN
         l_currentRTSLayer := 0;
         l_unitLayer := 0;
         l_index := ji((jm_size_0(l_list) - 1));
-        jfirst_N78922 := TRUE;
+        jfirst_N78937 := TRUE;
         LOOP
-            IF (NOT jfirst_N78922) THEN
+            IF (NOT jfirst_N78937) THEN
                 l_index := ji((l_index - 1));
             END;
-            jfirst_N78922 := FALSE;
+            jfirst_N78937 := FALSE;
             IF (NOT jt(jb((l_index >= 0)))) THEN
                 BREAK;
             END;
@@ -97,11 +97,11 @@ BEGIN
             END;
             IF jt(jb((jm_getType_0(l_currentRTSLayer) = UnitLayer__s_getStaticType_0()))) THEN
                 l_unitLayer := l_currentRTSLayer;
-                jm_setParentLayer_1__hO(l_unitLayer, l_rtsGameLayer);
+                jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_set_2__hOO(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer);
+                jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;

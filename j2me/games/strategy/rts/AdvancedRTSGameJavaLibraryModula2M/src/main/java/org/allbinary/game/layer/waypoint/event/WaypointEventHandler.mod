@@ -58,7 +58,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_waypointEventListenerInterface := (l_eventListenerInterface);
-    jm_onWaypointEvent_1__hO(l_waypointEventListenerInterface, l_eventObject);
+    jm_onWaypointEvent_1__hO__xRTSLayerEvent(l_waypointEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -74,7 +74,7 @@ VAR
     l_geographicMapCellPosition : INTEGER64;
 BEGIN
     l_geographicMapCellPosition := p_geographicMapCellPosition;
-    RETURN jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    RETURN jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
     RETURN 0;
 END RTSGameLayerPositionFinder__m_getLayerInterface_1__pO;
 

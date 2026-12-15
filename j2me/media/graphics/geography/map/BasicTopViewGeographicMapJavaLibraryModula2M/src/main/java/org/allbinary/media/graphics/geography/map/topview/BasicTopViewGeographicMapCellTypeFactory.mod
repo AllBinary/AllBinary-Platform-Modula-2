@@ -52,7 +52,7 @@ VAR
     l_key : INTEGER64;
     l_basicPlatormGeographicMapCellType : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69310 : BOOLEAN;
+    jfirst_N69353 : BOOLEAN;
 BEGIN
     l_tileTypeToTileIdsMap := p_tileTypeToTileIdsMap;
     l_maxTileId := p_maxTileId;
@@ -100,7 +100,7 @@ BEGIN
     l_STAIRS_UP_CELL_TYPE := l_BLOCK_CELL_TYPE;
     l_STAIRS_DOWN_CELL_TYPE := l_BLOCK_CELL_TYPE;
     l_OTHER_CELL_TYPE := l_BLOCK_CELL_TYPE;
-    l_keyArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap);
+    l_keyArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -109,12 +109,12 @@ BEGIN
     l_key := 0;
     l_basicPlatormGeographicMapCellType := 0;
     l_index := 0;
-    jfirst_N69310 := TRUE;
+    jfirst_N69353 := TRUE;
     LOOP
-        IF (NOT jfirst_N69310) THEN
+        IF (NOT jfirst_N69353) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N69310 := FALSE;
+        jfirst_N69353 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -230,7 +230,7 @@ VAR
     l_cellType : INTEGER64;
 BEGIN
     l_cellType := p_cellType;
-    IF jt(jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)) THEN
+    IF jt(jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)) THEN
         RETURN 1;
     END;
     RETURN 0;

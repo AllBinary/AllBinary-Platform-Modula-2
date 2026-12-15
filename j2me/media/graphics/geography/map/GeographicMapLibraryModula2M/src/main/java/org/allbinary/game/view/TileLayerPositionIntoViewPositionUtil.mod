@@ -72,7 +72,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer);
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
