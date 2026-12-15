@@ -135,7 +135,7 @@ VAR
     l_directionCompositeInterface : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79276 : BOOLEAN;
+    jfirst_N79412 : BOOLEAN;
     l_x : INTEGER64;
     l_y : INTEGER64;
     l_yDistance : INTEGER64;
@@ -160,12 +160,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N79276 := TRUE;
+    jfirst_N79412 := TRUE;
     LOOP
-        IF (NOT jfirst_N79276) THEN
+        IF (NOT jfirst_N79412) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N79276 := FALSE;
+        jfirst_N79412 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -245,7 +245,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
+    jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

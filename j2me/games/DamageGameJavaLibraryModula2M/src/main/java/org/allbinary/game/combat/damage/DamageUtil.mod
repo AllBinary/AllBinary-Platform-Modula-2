@@ -135,7 +135,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_putF_3__hSOS(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this));
+        jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this));
         IF (jexc # 0) THEN
             RETURN 0;
         END;

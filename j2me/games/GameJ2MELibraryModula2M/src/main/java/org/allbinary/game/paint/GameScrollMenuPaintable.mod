@@ -45,7 +45,7 @@ BEGIN
         RETURN 0;
     END;
     GameScrollMenuPaintable__initFields(this);
-    jm_setColor_1__hO(this, l_basicColor);
+    jm_setColor_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -94,7 +94,7 @@ VAR
     l_item : INTEGER64;
     l_stringComponent : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74560 : BOOLEAN;
+    jfirst_N74595 : BOOLEAN;
 BEGIN
     l_basicColor := p_basicColor;
     l_mainGameDemoStatePaintable := jm_getMainDemoStatePaintable_0(this);
@@ -109,23 +109,23 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor);
+    jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_item := 0;
     l_stringComponent := 0;
     l_index := ji((jm_size_0(l_scrollSelectionForm) - 1));
-    jfirst_N74560 := TRUE;
+    jfirst_N74595 := TRUE;
     LOOP
-        IF (NOT jfirst_N74560) THEN
+        IF (NOT jfirst_N74595) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N74560 := FALSE;
+        jfirst_N74595 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -138,7 +138,7 @@ BEGIN
             BREAK;
         END;
         IF jt(jb((l_stringComponent # 0))) THEN
-            jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor);
+            jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor);
             IF (jexc # 0) THEN
                 BREAK;
             END;

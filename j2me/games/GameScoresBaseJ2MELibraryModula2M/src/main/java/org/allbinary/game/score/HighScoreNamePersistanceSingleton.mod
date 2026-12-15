@@ -134,7 +134,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_delete_3__hOOI(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
+        jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -153,7 +153,7 @@ VAR
     l_abeClientInformation : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
-    RETURN jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this));
+    RETURN jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this));
     RETURN 0;
 END HighScoreNamePersistanceSingleton__m_getRecordId_1__pO;
 PROCEDURE HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this : INTEGER64; p_abeClientInformation : INTEGER64; p_gameInfo : INTEGER64; p_deleteId : INTEGER64) : INTEGER64;
@@ -174,7 +174,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -238,7 +238,7 @@ BEGIN
     LOOP
         IF jt(jb((HighScoreNamePersistanceSingleton__uget_name(this) = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))) THEN
             l_LOADING_ID := jr_str("Loading id: ");
-            l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+            l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -262,7 +262,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                l_recordAsBytes := jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id);
+                l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -297,7 +297,7 @@ BEGIN
     IF ((jexc # 0) AND (jr_catch(jcid_Exception))) THEN
         l_e := jexc;
         jexc := 0;
-        jm_save_3__hOOS(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this));
+        jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -362,7 +362,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         IF (jexc # 0) THEN
             BREAK;
         END;

@@ -50,7 +50,7 @@ BEGIN
     RectangleFilledAdjustedAnimation__initFields(this);
     RectangleFilledAdjustedAnimation__uset_offsetX(this, l_offsetX);
     RectangleFilledAdjustedAnimation__uset_offsetY(this, l_offsetY);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -85,7 +85,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))));
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -117,7 +117,7 @@ VAR
     l_basicColor : INTEGER64;
 BEGIN
     l_basicColor := p_basicColor;
-    RectangleFilledAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+    RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -148,20 +148,20 @@ BEGIN
             BREAK;
         END;
         IF jt(jb((jt(jb((jt(jb((jt(jb((l_pickedUpLayerType = jgetf_BEAM(l_pickedUpLayerTypeFactory)))) OR jt(jb((l_pickedUpLayerType = jgetf_MINE(l_pickedUpLayerTypeFactory))))))) OR jt(jb((l_pickedUpLayerType = jgetf_PROJECTILE(l_pickedUpLayerTypeFactory))))))) OR jt(jb((l_pickedUpLayerType = jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory))))))) THEN
-            jm_add_1__hO(this, l_pickedUpLayerInterfaceFactoryInterface);
+            jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
         ELSIF jt(jb((jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) = jgetf_PART(l_pickedUpLayerTypeFactory)))) THEN
             l_collidableDestroyableDamageableLayer := PickupBehavior__uget_ownerLayerInterface(this);
-            jm_addPart_1__hO(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
+            jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
         ELSIF jt(jb((l_pickedUpLayerType = jgetf_NONE(l_pickedUpLayerTypeFactory)))) THEN
         ELSE
             l_pickupProcessorInterface := l_pickedUpLayerInterfaceFactoryInterface;
-            jm_doPickup_1__hO(this, l_pickupProcessorInterface);
+            jm_doPickup_1__hO__xPickupProcessorInterface(this, l_pickupProcessorInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -199,7 +199,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addAt_2__hOI(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
+    jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -234,9 +234,9 @@ VAR
     l_nextCountedLayerInterfaceFactory : INTEGER64;
     l_countedPickedUpLayerInterfaceFactory : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74677 : BOOLEAN;
+    jfirst_N74692 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N74775 : BOOLEAN;
+    jfirst_N74790 : BOOLEAN;
 BEGIN
     l_pickedUpLayerTypeArray := p_pickedUpLayerTypeArray;
     l_collidableDestroyableDamageableLayer := PickupBehavior__uget_ownerLayerInterface(this);
@@ -248,12 +248,12 @@ BEGIN
     l_nextCountedLayerInterfaceFactory := 0;
     l_countedPickedUpLayerInterfaceFactory := 0;
     l_index := PickupBehavior__uget_countedIndex(this);
-    jfirst_N74677 := TRUE;
+    jfirst_N74692 := TRUE;
     LOOP
-        IF (NOT jfirst_N74677) THEN
+        IF (NOT jfirst_N74692) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N74677 := FALSE;
+        jfirst_N74692 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -266,9 +266,9 @@ BEGIN
             BREAK;
         END;
         l_index2 := jr_alen(l_pickedUpLayerTypeArray);
-        jfirst_N74775 := TRUE;
+        jfirst_N74790 := TRUE;
         LOOP
-            jfirst_N74775 := FALSE;
+            jfirst_N74790 := FALSE;
             IF (NOT jt(jb((jr_predec(l_index2) >= 0)))) THEN
                 BREAK;
             END;
@@ -297,7 +297,7 @@ VAR
     l_size : INTEGER64;
     l_nextCountedLayerInterfaceFactory : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75310 : BOOLEAN;
+    jfirst_N75325 : BOOLEAN;
 BEGIN
     l_slotIndex := p_slotIndex;
     l_currentSlot := 0;
@@ -309,12 +309,12 @@ BEGIN
     l_size := jr_alen(l_partInterfaceArray);
     l_nextCountedLayerInterfaceFactory := 0;
     l_index := PickupBehavior__uget_countedIndex(this);
-    jfirst_N75310 := TRUE;
+    jfirst_N75325 := TRUE;
     LOOP
-        IF (NOT jfirst_N75310) THEN
+        IF (NOT jfirst_N75325) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75310 := FALSE;
+        jfirst_N75325 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

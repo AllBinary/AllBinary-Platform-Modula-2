@@ -394,7 +394,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paint_1__hO(ProgressCanvas__uget_paintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -405,7 +405,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -417,7 +417,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

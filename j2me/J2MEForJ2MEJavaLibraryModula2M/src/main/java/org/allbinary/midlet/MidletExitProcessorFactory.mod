@@ -73,7 +73,7 @@ VAR
     l_midlet : INTEGER64;
 BEGIN
     l_midlet := p_midlet;
-    IF jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO(l_midlet)) OR jt(J2MEUtil__s_isJ2ME_0())))) THEN
+    IF jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet)) OR jt(J2MEUtil__s_isJ2ME_0())))) THEN
         RETURN Processor__s_getInstance_0();
     ELSE
         RETURN MidletExitProcessor__new_1(l_midlet);

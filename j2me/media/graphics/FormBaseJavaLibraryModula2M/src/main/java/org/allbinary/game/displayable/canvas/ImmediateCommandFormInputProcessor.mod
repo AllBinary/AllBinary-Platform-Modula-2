@@ -72,7 +72,7 @@ VAR
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
     LOOP
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -108,7 +108,7 @@ VAR
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
     LOOP
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -144,7 +144,7 @@ VAR
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
     LOOP
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -180,7 +180,7 @@ VAR
 BEGIN
     l_motionGestureEvent := p_motionGestureEvent;
     LOOP
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent);
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         IF (jexc # 0) THEN
             BREAK;
         END;

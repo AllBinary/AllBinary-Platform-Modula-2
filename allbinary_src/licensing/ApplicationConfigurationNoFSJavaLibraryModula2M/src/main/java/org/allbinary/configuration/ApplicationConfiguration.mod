@@ -138,7 +138,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        IF jt(jm_isFeature_1__hO(l_features, l_gameFeature)) THEN
+        IF jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) THEN
             IF jt(jnot(jm_isFullscreen_0(this))) THEN
                 jm_setFullscreen_1__hZ(this, 1);
                 IF (jexc # 0) THEN

@@ -103,7 +103,7 @@ VAR
     l_originalImage : INTEGER64;
 BEGIN
     l_originalImage := p_originalImage;
-    RETURN jm_createImage_1__hO(this, l_originalImage);
+    RETURN jm_createImage_1__hO__xImage(this, l_originalImage);
     RETURN 0;
 END ImageCopyUtil__m_createImageForRotation_1__pO;
 PROCEDURE ImageCopyUtil__m_createImage_1__pO(this : INTEGER64; p_originalImage : INTEGER64) : INTEGER64;
@@ -124,7 +124,7 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jm_isMutable_0(l_image)) THEN
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
+        jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -192,7 +192,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this));
+        jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this));
         IF (jexc # 0) THEN
             RETURN 0;
         END;

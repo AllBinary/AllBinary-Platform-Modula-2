@@ -92,7 +92,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -146,10 +146,10 @@ VAR
     l_displayInfo : INTEGER64;
     l_beginWidth : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N83722 : BOOLEAN;
+    jfirst_N83800 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -171,12 +171,12 @@ BEGIN
     END;
     l_beginWidth := 0;
     l_index := ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1));
-    jfirst_N83722 := TRUE;
+    jfirst_N83800 := TRUE;
     LOOP
-        IF (NOT jfirst_N83722) THEN
+        IF (NOT jfirst_N83800) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N83722 := FALSE;
+        jfirst_N83800 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -199,7 +199,7 @@ BEGIN
         RETURN 0;
     END;
     StartIntermissionPaintable__uset_hasChanged(this, 0);
-    jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics);
+    jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -209,7 +209,7 @@ PROCEDURE StartIntermissionPaintable__m_update_0(this : INTEGER64) : INTEGER64;
 VAR
     l_level : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N84468 : BOOLEAN;
+    jfirst_N84546 : BOOLEAN;
 BEGIN
     l_level := jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this))));
     IF (jexc # 0) THEN
@@ -220,12 +220,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1));
-    jfirst_N84468 := TRUE;
+    jfirst_N84546 := TRUE;
     LOOP
-        IF (NOT jfirst_N84468) THEN
+        IF (NOT jfirst_N84546) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N84468 := FALSE;
+        jfirst_N84546 := FALSE;
         IF (NOT jt(jb((l_index >= 1)))) THEN
             BREAK;
         END;

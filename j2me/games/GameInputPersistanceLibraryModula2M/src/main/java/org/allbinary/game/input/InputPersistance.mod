@@ -84,12 +84,12 @@ VAR
     l_value : INTEGER64;
     l_gameActionInputIdAsString : INTEGER64;
     l_e : INTEGER64;
-    jsave_N72849 : INTEGER64;
+    jsave_N72892 : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
     l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
     LOOP
-        l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -138,7 +138,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_recordAsBytes := jm_getRecord_2__hOI(InputPersistance__uget_tsUtil(this), l_recordStore, l_id);
+            l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(InputPersistance__uget_tsUtil(this), l_recordStore, l_id);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -238,7 +238,7 @@ BEGIN
                         END;
                     ELSE
                     END;
-                    jm_put_2__hOO(l_hashtable, l_input, l_gameActionInput);
+                    jm_put_2__hOO__xInput_Input(l_hashtable, l_input, l_gameActionInput);
                     IF (jexc # 0) THEN
                         BREAK;
                     END;
@@ -246,7 +246,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_add_1__hO(InputPersistance__uget_valueList(this), l_hashtable);
+                jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -270,7 +270,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N72849 := jexc;
+    jsave_N72892 := jexc;
     jexc := 0;
     IF jt(jb((l_recordStore # 0))) THEN
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)));
@@ -283,7 +283,7 @@ BEGIN
         END;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N72849;
+        jexc := jsave_N72892;
     END;
     IF (jexc # 0) THEN
         RETURN 0;
@@ -307,13 +307,13 @@ VAR
     l_inputObjectArray : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N76155 : BOOLEAN;
+    jfirst_N76198 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N76292 : BOOLEAN;
+    jfirst_N76335 : BOOLEAN;
     l_gameActionInputIdAsString : INTEGER64;
     l_inputIdAsString : INTEGER64;
     l_e : INTEGER64;
-    jsave_N75367 : INTEGER64;
+    jsave_N75410 : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
     l_hashtable := p_hashtable;
@@ -323,11 +323,11 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -351,18 +351,18 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_inputObjectArray := jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this), l_hashtable);
+        l_inputObjectArray := jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable);
         IF (jexc # 0) THEN
             BREAK;
         END;
         l_size := jr_alen(l_inputObjectArray);
         l_index := 0;
-        jfirst_N76155 := TRUE;
+        jfirst_N76198 := TRUE;
         LOOP
-            IF (NOT jfirst_N76155) THEN
+            IF (NOT jfirst_N76198) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N76155 := FALSE;
+            jfirst_N76198 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -370,17 +370,17 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_list := jm_get_1__hO(l_hashtable, jr_aget(l_inputObjectArray, l_index));
+            l_list := jm_get_1__hO__xAny(l_hashtable, jr_aget(l_inputObjectArray, l_index));
             IF (jexc # 0) THEN
                 BREAK;
             END;
             l_index2 := 0;
-            jfirst_N76292 := TRUE;
+            jfirst_N76335 := TRUE;
             LOOP
-                IF (NOT jfirst_N76292) THEN
+                IF (NOT jfirst_N76335) THEN
                     l_index2 := ji((l_index2 + 1));
                 END;
-                jfirst_N76292 := FALSE;
+                jfirst_N76335 := FALSE;
                 IF (NOT jt(jb((l_index2 < jm_size_0(l_list))))) THEN
                     BREAK;
                 END;
@@ -434,7 +434,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N75367 := jexc;
+    jsave_N75410 := jexc;
     jexc := 0;
     IF jt(jb((l_recordStore # 0))) THEN
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
@@ -447,7 +447,7 @@ BEGIN
         END;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N75367;
+        jexc := jsave_N75410;
     END;
     IF (jexc # 0) THEN
         RETURN 0;

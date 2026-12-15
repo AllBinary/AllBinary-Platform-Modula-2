@@ -136,7 +136,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
+    jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -126,7 +126,7 @@ BEGIN
     l_heading := p_heading;
     l_columnTwoHeading := p_columnTwoHeading;
     l_recordComparatorInterface := p_recordComparatorInterface;
-    l_highScoresCanBeNull := jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
+    l_highScoresCanBeNull := jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -135,7 +135,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
+        jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -149,7 +149,7 @@ VAR
     l_abeClientInformation : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
-    RETURN jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
+    RETURN jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
     RETURN 0;
 END RecordStoreHighScores__m_getRecordId_1__pO;
 PROCEDURE RecordStoreHighScores__m_addHighScore_1__pO(this : INTEGER64; p_newHighScore : INTEGER64) : INTEGER64;
@@ -159,7 +159,7 @@ VAR
     l_highScoreBytes : INTEGER64;
     l_recordId : INTEGER64;
     l_e : INTEGER64;
-    jsave_N74206 : INTEGER64;
+    jsave_N74249 : INTEGER64;
 BEGIN
     l_newHighScore := p_newHighScore;
     l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
@@ -218,7 +218,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N74206 := jexc;
+    jsave_N74249 := jexc;
     jexc := 0;
     LOOP
         IF jt(jb((l_recordStore # 0))) THEN
@@ -245,7 +245,7 @@ BEGIN
         RETURN 0;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N74206;
+        jexc := jsave_N74249;
     END;
     IF (jexc # 0) THEN
         RETURN 0;
@@ -266,7 +266,7 @@ VAR
     l_nextScore : INTEGER64;
     l_nextCurrentHighScore : INTEGER64;
     l_e : INTEGER64;
-    jsave_N75288 : INTEGER64;
+    jsave_N75331 : INTEGER64;
 BEGIN
     l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
     LOOP
@@ -291,7 +291,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_recordAsBytes := jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+            l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -351,7 +351,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N75288 := jexc;
+    jsave_N75331 := jexc;
     jexc := 0;
     LOOP
         IF jt(jb((l_recordStore # 0))) THEN
@@ -378,7 +378,7 @@ BEGIN
         RETURN 0;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N75288;
+        jexc := jsave_N75331;
     END;
     IF (jexc # 0) THEN
         RETURN 0;
@@ -400,10 +400,10 @@ VAR
     l_size : INTEGER64;
     l_lastIndex : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77882 : BOOLEAN;
+    jfirst_N77925 : BOOLEAN;
     l_highScore : INTEGER64;
     l_e : INTEGER64;
-    jsave_N76851 : INTEGER64;
+    jsave_N76894 : INTEGER64;
 BEGIN
     l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
     LOOP
@@ -411,7 +411,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_setList_1__hO(this, BasicArrayListD__new_0());
+        jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -427,7 +427,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_recordAsBytes := jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+            l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -463,12 +463,12 @@ BEGIN
                     END;
                     l_lastIndex := l_size;
                     l_index := 0;
-                    jfirst_N77882 := TRUE;
+                    jfirst_N77925 := TRUE;
                     LOOP
-                        IF (NOT jfirst_N77882) THEN
+                        IF (NOT jfirst_N77925) THEN
                             l_index := ji((l_index + 1));
                         END;
-                        jfirst_N77882 := FALSE;
+                        jfirst_N77925 := FALSE;
                         IF (NOT jt(jb((l_index < l_size)))) THEN
                             BREAK;
                         END;
@@ -484,7 +484,7 @@ BEGIN
                     IF (jexc # 0) THEN
                         BREAK;
                     END;
-                    jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore);
+                    jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore);
                     IF (jexc # 0) THEN
                         BREAK;
                     END;
@@ -541,7 +541,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N76851 := jexc;
+    jsave_N76894 := jexc;
     jexc := 0;
     LOOP
         IF jt(jb((l_recordStore # 0))) THEN
@@ -568,7 +568,7 @@ BEGIN
         RETURN 0;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N76851;
+        jexc := jsave_N76894;
     END;
     IF (jexc # 0) THEN
         RETURN 0;
@@ -594,7 +594,7 @@ VAR
     l_list : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79105 : BOOLEAN;
+    jfirst_N79148 : BOOLEAN;
     l_highScore : INTEGER64;
     l_e : INTEGER64;
 BEGIN
@@ -616,12 +616,12 @@ BEGIN
                 BREAK;
             END;
             l_index := 0;
-            jfirst_N79105 := TRUE;
+            jfirst_N79148 := TRUE;
             LOOP
-                IF (NOT jfirst_N79105) THEN
+                IF (NOT jfirst_N79148) THEN
                     l_index := ji((l_index + 1));
                 END;
-                jfirst_N79105 := FALSE;
+                jfirst_N79148 := FALSE;
                 IF (NOT jt(jb((l_index < l_size)))) THEN
                     BREAK;
                 END;
@@ -671,7 +671,7 @@ VAR
     l_list : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79856 : BOOLEAN;
+    jfirst_N79899 : BOOLEAN;
     l_highScore : INTEGER64;
 BEGIN
     l_stringBuffer := StringMaker__new_0();
@@ -691,12 +691,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N79856 := TRUE;
+    jfirst_N79899 := TRUE;
     LOOP
-        IF (NOT jfirst_N79856) THEN
+        IF (NOT jfirst_N79899) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N79856 := FALSE;
+        jfirst_N79899 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

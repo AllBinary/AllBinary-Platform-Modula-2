@@ -56,7 +56,7 @@ VAR
     l_array : INTEGER64;
     l_stringBuffer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N67942 : BOOLEAN;
+    jfirst_N69125 : BOOLEAN;
     l_e : INTEGER64;
     l_commonStrings : INTEGER64;
 BEGIN
@@ -69,12 +69,12 @@ BEGIN
             BREAK;
         END;
         l_index := 0;
-        jfirst_N67942 := TRUE;
+        jfirst_N69125 := TRUE;
         LOOP
-            IF (NOT jfirst_N67942) THEN
+            IF (NOT jfirst_N69125) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N67942 := FALSE;
+            jfirst_N69125 := FALSE;
             IF (NOT jt(jb((l_index < jr_alen(l_array))))) THEN
                 BREAK;
             END;
@@ -122,7 +122,7 @@ VAR
     l_decode : INTEGER64;
     l_byteOfData : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N68725 : BOOLEAN;
+    jfirst_N69908 : BOOLEAN;
     l_e : INTEGER64;
     l_commonStrings : INTEGER64;
 BEGIN
@@ -133,7 +133,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_vector := jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0());
+        l_vector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0());
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -147,12 +147,12 @@ BEGIN
         END;
         l_byteOfData := 0;
         l_index := 0;
-        jfirst_N68725 := TRUE;
+        jfirst_N69908 := TRUE;
         LOOP
-            IF (NOT jfirst_N68725) THEN
+            IF (NOT jfirst_N69908) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N68725 := FALSE;
+            jfirst_N69908 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;

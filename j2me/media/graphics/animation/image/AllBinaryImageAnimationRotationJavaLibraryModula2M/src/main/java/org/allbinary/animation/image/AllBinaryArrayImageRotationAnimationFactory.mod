@@ -145,7 +145,7 @@ VAR
     l_size : INTEGER64;
     l_image : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74391 : BOOLEAN;
+    jfirst_N74418 : BOOLEAN;
 BEGIN
     l_instanceId := p_instanceId;
     l_scaledImageArray := jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this)));
@@ -158,16 +158,16 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N74391 := TRUE;
+    jfirst_N74418 := TRUE;
     LOOP
-        IF (NOT jfirst_N74391) THEN
+        IF (NOT jfirst_N74418) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N74391 := FALSE;
+        jfirst_N74418 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))));
+        jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))));
         IF (jexc # 0) THEN
             BREAK;
         END;

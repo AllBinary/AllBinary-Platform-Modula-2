@@ -63,7 +63,7 @@ VAR
 BEGIN
     TerrainEventHandler__clinit();
     l_anyType := p_anyType;
-    l_eventHandlerCanBeNull := jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType);
+    l_eventHandlerCanBeNull := jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -72,7 +72,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull);
+        jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -106,8 +106,8 @@ VAR
     l_terrainEventListener : INTEGER64;
 BEGIN
     l_terrainEventListener := p_terrainEventListener;
-    IF jt(jnot(jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener))) THEN
-        jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener);
+    IF jt(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener))) THEN
+        jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -131,11 +131,11 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -145,15 +145,15 @@ PROCEDURE TerrainEventHandler__m_fireEvent_1__pO(this : INTEGER64; p_eventObject
 VAR
     l_eventObject : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69420 : BOOLEAN;
+    jfirst_N69463 : BOOLEAN;
     l_terrainEventListener : INTEGER64;
     l_e : INTEGER64;
 BEGIN
     l_eventObject := p_eventObject;
     l_index := jm_size_0(TerrainEventHandler__uget_list(this));
-    jfirst_N69420 := TRUE;
+    jfirst_N69463 := TRUE;
     LOOP
-        jfirst_N69420 := FALSE;
+        jfirst_N69463 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -162,7 +162,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject);
+            jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -183,7 +183,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -198,7 +198,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_terrainEventListenerInterface := l_eventListenerInterface;
-    jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject);
+    jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

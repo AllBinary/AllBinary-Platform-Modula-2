@@ -78,10 +78,10 @@ VAR
     l_key : INTEGER64;
 BEGIN
     l_key := p_key;
-    IF jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key))) THEN
+    IF jt(jnot(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key))) THEN
         RETURN l_key;
     END;
-    RETURN jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key);
+    RETURN jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key);
     RETURN 0;
 END KeyValueFactory__m_get_1__pS;
 

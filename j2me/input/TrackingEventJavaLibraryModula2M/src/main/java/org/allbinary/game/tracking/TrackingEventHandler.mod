@@ -78,7 +78,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_trackingEventListenerInterface := l_eventListenerInterface;
-    jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject);
+    jm_onMovement_1__hO__xTrackingEvent(l_trackingEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -42,7 +42,7 @@ VAR
     l_objectArray : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71134 : BOOLEAN;
+    jfirst_N71192 : BOOLEAN;
 BEGIN
     l_hashtable := p_hashtable;
     l_ownerLayerInterface := p_ownerLayerInterface;
@@ -56,22 +56,22 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_size := jr_alen(l_objectArray);
     l_index := 0;
-    jfirst_N71134 := TRUE;
+    jfirst_N71192 := TRUE;
     LOOP
-        IF (NOT jfirst_N71134) THEN
+        IF (NOT jfirst_N71192) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71134 := FALSE;
+        jfirst_N71192 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)));
+        jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -97,17 +97,17 @@ PROCEDURE KeyPressesAI__m_processAI_1__pO(this : INTEGER64; p_allBinaryLayerMana
 VAR
     l_allBinaryLayerManager : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71417 : BOOLEAN;
+    jfirst_N71475 : BOOLEAN;
 BEGIN
     l_allBinaryLayerManager := p_allBinaryLayerManager;
     IF jt(KeyPressesAI__uget_on(this)) THEN
         l_index := 0;
-        jfirst_N71417 := TRUE;
+        jfirst_N71475 := TRUE;
         LOOP
-            IF (NOT jfirst_N71417) THEN
+            IF (NOT jfirst_N71475) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N71417 := FALSE;
+            jfirst_N71475 := FALSE;
             IF (NOT jt(jb((l_index < jr_alen(KeyPressesAI__uget_keys(this)))))) THEN
                 BREAK;
             END;

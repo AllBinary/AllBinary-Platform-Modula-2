@@ -62,7 +62,7 @@ VAR
     l_collidableInterfaceCompositeInterface2 : INTEGER64;
     l_collidableBase2 : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70569 : BOOLEAN;
+    jfirst_N70584 : BOOLEAN;
 BEGIN
     l_allBinaryLayerManager := p_allBinaryLayerManager;
     l_layerInterface := p_layerInterface;
@@ -72,7 +72,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    IF jt(jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface)) THEN
+    IF jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface)) THEN
         l_layerManager := jm_getLayerManager_0(this);
         IF (jexc # 0) THEN
             RETURN 0;
@@ -84,12 +84,12 @@ BEGIN
         l_collidableInterfaceCompositeInterface2 := 0;
         l_collidableBase2 := 0;
         l_index := ji((l_startIndex + 1));
-        jfirst_N70569 := TRUE;
+        jfirst_N70584 := TRUE;
         LOOP
-            IF (NOT jfirst_N70569) THEN
+            IF (NOT jfirst_N70584) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N70569 := FALSE;
+            jfirst_N70584 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -101,12 +101,12 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            IF jt(jb((jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)) AND jt(jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))))) THEN
-                jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
+            IF jt(jb((jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)) AND jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))))) THEN
+                jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface);
+                jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;

@@ -146,7 +146,7 @@ VAR
     l_command : INTEGER64;
 BEGIN
     l_command := p_command;
-    RETURN jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command);
+    RETURN jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
     RETURN 0;
 END MyCanvas__m_isCommand_1__pO;
 PROCEDURE MyCanvas__m_addCommand_1__pO(this : INTEGER64; p_command : INTEGER64) : INTEGER64;
@@ -154,12 +154,12 @@ VAR
     l_command : INTEGER64;
 BEGIN
     l_command := p_command;
-    IF jt(jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command))) THEN
-        jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command);
+    IF jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command))) THEN
+        jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        Canvas__m_addCommand_1__hO(this, l_command);
+        Canvas__m_addCommand_1__hO__xCommand(this, l_command);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -171,11 +171,11 @@ VAR
     l_command : INTEGER64;
 BEGIN
     l_command := p_command;
-    jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command);
+    jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    Canvas__m_removeCommand_1__hO(this, l_command);
+    Canvas__m_removeCommand_1__hO__xCommand(this, l_command);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -185,23 +185,23 @@ PROCEDURE MyCanvas__m_removeAllCommands_0(this : INTEGER64) : INTEGER64;
 VAR
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N80596 : BOOLEAN;
+    jfirst_N80708 : BOOLEAN;
 BEGIN
     l_size := jm_size_0(MyCanvas__uget_commandStack(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N80596 := TRUE;
+    jfirst_N80708 := TRUE;
     LOOP
-        IF (NOT jfirst_N80596) THEN
+        IF (NOT jfirst_N80708) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N80596 := FALSE;
+        jfirst_N80708 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)));
+        Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -216,7 +216,7 @@ VAR
     l_l : INTEGER64;
 BEGIN
     l_l := p_l;
-    Canvas__m_setCommandListener_1__hO(this, l_l);
+    Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

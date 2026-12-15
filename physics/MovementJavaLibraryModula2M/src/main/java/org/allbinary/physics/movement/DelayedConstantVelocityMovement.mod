@@ -77,7 +77,7 @@ VAR
 BEGIN
     l_layer := p_layer;
     IF jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) THEN
-        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

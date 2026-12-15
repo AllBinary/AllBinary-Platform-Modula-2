@@ -74,7 +74,7 @@ BEGIN
             END;
         END;
     END;
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

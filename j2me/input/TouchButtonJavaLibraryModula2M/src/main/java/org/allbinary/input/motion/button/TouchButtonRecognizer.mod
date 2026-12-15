@@ -94,7 +94,7 @@ VAR
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
     l_deviceId := p_deviceId;
-    jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
+    jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -102,15 +102,15 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_fireEvent_1__hO(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_gameKeyEvent);
+    jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+    jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_remove_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
+    jm_remove_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -127,18 +127,18 @@ VAR
     l_point : INTEGER64;
     l_touchButton : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70813 : BOOLEAN;
+    jfirst_N70825 : BOOLEAN;
 BEGIN
     l_x := p_x;
     l_y := p_y;
     l_deviceId := p_deviceId;
     l_touchButtonInput := TouchButtonRecognizer__uget_lastPressedTouchButtonInput(this);
-    IF jt(jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput)) THEN
+    IF jt(jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput)) THEN
         TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this, jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_processRelease_2__hOI(this, l_touchButtonInput, l_deviceId);
+        jm_processRelease_2__hOI__xTouchButtonInput_int(this, l_touchButtonInput, l_deviceId);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -152,12 +152,12 @@ BEGIN
         l_point := 0;
         l_touchButton := 0;
         l_index := ji((jm_size_0(l_list) - 1));
-        jfirst_N70813 := TRUE;
+        jfirst_N70825 := TRUE;
         LOOP
-            IF (NOT jfirst_N70813) THEN
+            IF (NOT jfirst_N70825) THEN
                 l_index := ji((l_index - 1));
             END;
-            jfirst_N70813 := FALSE;
+            jfirst_N70825 := FALSE;
             IF (NOT jt(jb((l_index >= 0)))) THEN
                 BREAK;
             END;
@@ -178,7 +178,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_processRelease_2__hOI(this, l_touchButtonInput, l_deviceId);
+                jm_processRelease_2__hOI__xTouchButtonInput_int(this, l_touchButtonInput, l_deviceId);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -204,7 +204,7 @@ VAR
     l_touchButtonInput : INTEGER64;
     l_gameKeyEvent : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71611 : BOOLEAN;
+    jfirst_N71623 : BOOLEAN;
 BEGIN
     l_x := p_x;
     l_y := p_y;
@@ -219,12 +219,12 @@ BEGIN
     l_touchButtonInput := 0;
     l_gameKeyEvent := 0;
     l_index := ji((jm_size_0(l_list) - 1));
-    jfirst_N71611 := TRUE;
+    jfirst_N71623 := TRUE;
     LOOP
-        IF (NOT jfirst_N71611) THEN
+        IF (NOT jfirst_N71623) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N71611 := FALSE;
+        jfirst_N71623 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -245,13 +245,13 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            IF jt(jnot(jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput))) THEN
-                jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
+            IF jt(jnot(jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput))) THEN
+                jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
                 TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this, l_touchButtonInput);
-                jm_add_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
+                jm_add_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -259,11 +259,11 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_fireEvent_1__hO(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;

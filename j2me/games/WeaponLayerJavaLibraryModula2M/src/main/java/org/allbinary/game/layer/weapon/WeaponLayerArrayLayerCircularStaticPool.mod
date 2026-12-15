@@ -92,15 +92,15 @@ END WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0;
 PROCEDURE WeaponLayerArrayLayerCircularStaticPool__m_init_0(this : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N72117 : BOOLEAN;
+    jfirst_N72132 : BOOLEAN;
 BEGIN
     l_index := 0;
-    jfirst_N72117 := TRUE;
+    jfirst_N72132 := TRUE;
     LOOP
-        IF (NOT jfirst_N72117) THEN
+        IF (NOT jfirst_N72132) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N72117 := FALSE;
+        jfirst_N72132 := FALSE;
         IF (NOT jt(jb((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))))) THEN
             BREAK;
         END;

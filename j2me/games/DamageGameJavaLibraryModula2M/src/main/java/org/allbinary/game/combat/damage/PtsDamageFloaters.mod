@@ -72,7 +72,7 @@ VAR
     l_layerInterface : INTEGER64;
     l_CHAR_ARRAY : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70656 : BOOLEAN;
+    jfirst_N70671 : BOOLEAN;
 BEGIN
     l_layerInterface := p_layerInterface;
     DamageFloaters__init_0(this);
@@ -90,12 +90,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1));
-    jfirst_N70656 := TRUE;
+    jfirst_N70671 := TRUE;
     LOOP
-        IF (NOT jfirst_N70656) THEN
+        IF (NOT jfirst_N70671) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N70656 := FALSE;
+        jfirst_N70671 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -156,7 +156,7 @@ VAR
     l_x : INTEGER64;
     l_y : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71316 : BOOLEAN;
+    jfirst_N71331 : BOOLEAN;
     l_delta : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
@@ -173,12 +173,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1));
-    jfirst_N71316 := TRUE;
+    jfirst_N71331 := TRUE;
     LOOP
-        IF (NOT jfirst_N71316) THEN
+        IF (NOT jfirst_N71331) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N71316 := FALSE;
+        jfirst_N71331 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;

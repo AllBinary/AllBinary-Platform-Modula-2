@@ -81,7 +81,7 @@ BEGIN
                     IF (jexc # 0) THEN
                         RETURN 0;
                     END;
-                    jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores);
+                    jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores);
                     IF (jexc # 0) THEN
                         RETURN 0;
                     END;

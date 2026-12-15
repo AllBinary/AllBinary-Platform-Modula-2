@@ -109,7 +109,7 @@ VAR
     l_key : INTEGER64;
     l_gameKeyEvent : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N82819 : BOOLEAN;
+    jfirst_N82909 : BOOLEAN;
     l_e : INTEGER64;
 BEGIN
     LOOP
@@ -128,12 +128,12 @@ BEGIN
         l_key := 0;
         l_gameKeyEvent := 0;
         l_index := 0;
-        jfirst_N82819 := TRUE;
+        jfirst_N82909 := TRUE;
         LOOP
-            IF (NOT jfirst_N82819) THEN
+            IF (NOT jfirst_N82909) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N82819 := FALSE;
+            jfirst_N82909 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -193,7 +193,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

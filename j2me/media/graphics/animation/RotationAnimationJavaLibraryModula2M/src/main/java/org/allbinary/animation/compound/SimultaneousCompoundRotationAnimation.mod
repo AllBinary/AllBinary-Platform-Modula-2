@@ -214,7 +214,7 @@ BEGIN
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
-        jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -244,7 +244,7 @@ BEGIN
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
-        jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -268,7 +268,7 @@ BEGIN
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
-        jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction);
+        jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -292,7 +292,7 @@ BEGIN
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
-        jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle);
+        jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -369,7 +369,7 @@ BEGIN
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
-        jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
+        jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
         IF (jexc # 0) THEN
             BREAK;
         END;

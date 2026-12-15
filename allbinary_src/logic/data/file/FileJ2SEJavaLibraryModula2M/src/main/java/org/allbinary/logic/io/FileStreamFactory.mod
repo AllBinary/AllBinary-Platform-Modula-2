@@ -88,11 +88,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RETURN AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+    RETURN AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
     RETURN 0;
 END FileStreamFactory__m_getFileInputStreamInstance_2__pSS;
 PROCEDURE FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this : INTEGER64; p_path : INTEGER64; p_fileName : INTEGER64) : INTEGER64;
@@ -108,7 +108,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -122,7 +122,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    RETURN AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+    RETURN AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
     RETURN 0;
 END FileStreamFactory__m_getFileOutputStreamInstance_2__pSS;
 PROCEDURE FileStreamFactory__m_delete_2__pSS(this : INTEGER64; p_path : INTEGER64; p_fileName : INTEGER64) : INTEGER64;
@@ -138,7 +138,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    l_file := AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

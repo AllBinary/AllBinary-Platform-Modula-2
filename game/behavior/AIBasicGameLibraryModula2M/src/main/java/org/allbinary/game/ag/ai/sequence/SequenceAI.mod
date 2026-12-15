@@ -76,7 +76,7 @@ VAR
     l_allBinaryLayerManager : INTEGER64;
 BEGIN
     l_allBinaryLayerManager := p_allBinaryLayerManager;
-    jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager);
+    jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

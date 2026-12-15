@@ -97,11 +97,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader);
+    WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

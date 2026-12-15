@@ -63,7 +63,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setPoint_1__hO(this, l_point);
+    jm_setPoint_1__hO__xGPoint(this, l_point);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

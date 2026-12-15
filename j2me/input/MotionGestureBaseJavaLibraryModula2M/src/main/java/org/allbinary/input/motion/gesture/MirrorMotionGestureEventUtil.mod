@@ -105,11 +105,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint);
+    jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint);
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

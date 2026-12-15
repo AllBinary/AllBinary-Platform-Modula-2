@@ -67,8 +67,8 @@ VAR
     l_advertisementProcessorInterface : INTEGER64;
 BEGIN
     l_advertisementProcessorInterface := p_advertisementProcessorInterface;
-    IF jt(jnot(jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) THEN
-        jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
+    IF jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) THEN
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -161,8 +161,8 @@ VAR
     l_advertisementProcessorInterface : INTEGER64;
 BEGIN
     l_advertisementProcessorInterface := p_advertisementProcessorInterface;
-    IF jt(jnot(jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) THEN
-        jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
+    IF jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) THEN
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

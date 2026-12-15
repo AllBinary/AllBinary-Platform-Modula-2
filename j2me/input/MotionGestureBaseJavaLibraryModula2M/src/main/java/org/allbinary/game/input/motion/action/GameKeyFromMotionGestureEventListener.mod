@@ -93,7 +93,7 @@ BEGIN
             END;
             GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent(this, l_gameKeyEvent);
             IF jt(jb((jt(jb((l_gameKeyEvent # 0))) AND jt(jb((l_gameKeyEvent # GameKeyEvent__sget_NONE())))))) THEN
-                jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;

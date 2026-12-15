@@ -95,7 +95,7 @@ VAR
     l_ev : INTEGER64;
 BEGIN
     l_ev := p_ev;
-    jm_onMotionGestureEvent_1__hO(this, l_ev);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -106,7 +106,7 @@ VAR
     l_ev : INTEGER64;
 BEGIN
     l_ev := p_ev;
-    jm_onMotionGestureEvent_1__hO(this, l_ev);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -117,7 +117,7 @@ VAR
     l_ev : INTEGER64;
 BEGIN
     l_ev := p_ev;
-    jm_onMotionGestureEvent_1__hO(this, l_ev);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -128,7 +128,7 @@ VAR
     l_ev : INTEGER64;
 BEGIN
     l_ev := p_ev;
-    jm_onMotionGestureEvent_1__hO(this, l_ev);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -139,7 +139,7 @@ VAR
     l_ev : INTEGER64;
 BEGIN
     l_ev := p_ev;
-    jm_onMotionGestureEvent_1__hO(this, l_ev);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -150,7 +150,7 @@ VAR
     l_ev : INTEGER64;
 BEGIN
     l_ev := p_ev;
-    jm_onMotionGestureEvent_1__hO(this, l_ev);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -161,7 +161,7 @@ VAR
     l_ev : INTEGER64;
 BEGIN
     l_ev := p_ev;
-    jm_onMotionGestureEvent_1__hO(this, l_ev);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -172,7 +172,7 @@ VAR
     l_ev : INTEGER64;
 BEGIN
     l_ev := p_ev;
-    jm_onMotionGestureEvent_1__hO(this, l_ev);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -188,7 +188,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_onMotionGestureEvent_1__hO(this, l_ev);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -249,12 +249,12 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jb((l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) THEN
-        jm_onPressedMotionGestureEvent_1__hO(this, l_ev);
+        jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     ELSIF jt(jb((l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) THEN
-        jm_released_1__hO(this, l_ev);
+        jm_released_1__hO__xMotionGestureEvent(this, l_ev);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

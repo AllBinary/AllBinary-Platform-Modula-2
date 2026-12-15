@@ -99,12 +99,12 @@ BEGIN
     l_layerHashtableCanBeNull := 0;
     l_integerCanBeNull := 0;
     l_cachedIntegerCanBeNull := 0;
-    WHILE jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) DO
-        l_layerHashtableCanBeNull := jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
+    WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) DO
+        l_layerHashtableCanBeNull := jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_integerCanBeNull := jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID());
+        l_integerCanBeNull := jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID());
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -112,8 +112,8 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull))) THEN
-            jm_add_1__hO(l_list, l_cachedIntegerCanBeNull);
+        IF jt(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull))) THEN
+            jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull);
             IF (jexc # 0) THEN
                 BREAK;
             END;

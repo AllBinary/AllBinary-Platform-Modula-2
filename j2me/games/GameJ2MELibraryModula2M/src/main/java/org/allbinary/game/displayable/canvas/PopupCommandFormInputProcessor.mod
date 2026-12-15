@@ -74,7 +74,7 @@ VAR
     l_motionGestureEvent : INTEGER64;
 BEGIN
     l_motionGestureEvent := p_motionGestureEvent;
-    CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent);
+    CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

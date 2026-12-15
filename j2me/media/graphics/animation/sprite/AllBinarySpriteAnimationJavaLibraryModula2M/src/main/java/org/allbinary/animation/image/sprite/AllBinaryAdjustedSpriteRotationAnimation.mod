@@ -77,7 +77,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(this, l_g);
+    jm_paint_1__hO__xGraphics(this, l_g);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

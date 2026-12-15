@@ -110,7 +110,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

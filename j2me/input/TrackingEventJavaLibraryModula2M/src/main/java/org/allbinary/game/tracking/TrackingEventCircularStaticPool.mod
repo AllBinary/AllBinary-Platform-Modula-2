@@ -75,7 +75,7 @@ BEGIN
 END TrackingEventCircularStaticPool__s_getInstance_0;
 PROCEDURE TrackingEventCircularStaticPool__m_init_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
+    jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -91,7 +91,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface);
+    jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

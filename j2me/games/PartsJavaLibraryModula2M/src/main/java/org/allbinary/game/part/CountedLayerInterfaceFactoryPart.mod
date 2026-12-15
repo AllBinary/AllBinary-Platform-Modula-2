@@ -79,7 +79,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory);
+    jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this, l_total, l_countedPickedUpLayerInterfaceFactory);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -124,7 +124,7 @@ VAR
 BEGIN
     l_total := p_total;
     l_countedPickedUpLayerInterfaceFactory := p_countedPickedUpLayerInterfaceFactory;
-    jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory);
+    jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -147,7 +147,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        RETURN jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
+        RETURN jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
     ELSE
         jthrow(Exception__new_1(jr_str("No more left. Could use a listener to automatically remove")));
         IF (jexc # 0) THEN
@@ -179,7 +179,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

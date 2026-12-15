@@ -84,7 +84,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -95,7 +95,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

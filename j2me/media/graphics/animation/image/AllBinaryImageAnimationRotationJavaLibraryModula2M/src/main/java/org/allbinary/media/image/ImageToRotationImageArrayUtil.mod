@@ -78,7 +78,7 @@ VAR
     l_totalFrames : INTEGER64;
     l_imageArray : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70815 : BOOLEAN;
+    jfirst_N70842 : BOOLEAN;
 BEGIN
     l_image := p_image;
     l_angleIncrement := p_angleIncrement;
@@ -97,16 +97,16 @@ BEGIN
         RETURN 0;
     END;
     l_index := 1;
-    jfirst_N70815 := TRUE;
+    jfirst_N70842 := TRUE;
     LOOP
-        IF (NOT jfirst_N70815) THEN
+        IF (NOT jfirst_N70842) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70815 := FALSE;
+        jfirst_N70842 := FALSE;
         IF (NOT jt(jb((l_index < l_totalFrames)))) THEN
             BREAK;
         END;
-        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))));
+        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))));
         IF (jexc # 0) THEN
             BREAK;
         END;

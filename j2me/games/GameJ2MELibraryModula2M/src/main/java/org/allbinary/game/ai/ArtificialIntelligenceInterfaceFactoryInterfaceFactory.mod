@@ -89,7 +89,7 @@ VAR
     l_artificialIntelligenceInterfaceFactoryInterface : INTEGER64;
 BEGIN
     l_hashtable := p_hashtable;
-    l_typeInteger := jm_get_1__hO(l_hashtable, BasicAI__sget_ID());
+    l_typeInteger := jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -109,7 +109,7 @@ VAR
     l_artificialIntelligenceInterfaceFactoryInterface : INTEGER64;
 BEGIN
     l_artificialIntelligenceInterfaceFactoryInterface := p_artificialIntelligenceInterfaceFactoryInterface;
-    jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface);
+    jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

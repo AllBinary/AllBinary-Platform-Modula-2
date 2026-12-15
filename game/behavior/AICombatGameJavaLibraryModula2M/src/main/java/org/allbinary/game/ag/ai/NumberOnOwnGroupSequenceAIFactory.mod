@@ -63,12 +63,12 @@ VAR
     l_integerArray : INTEGER64;
     l_list : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71220 : BOOLEAN;
+    jfirst_N71278 : BOOLEAN;
     l_integerCanBeNull : INTEGER64;
     l_stringBuffer : INTEGER64;
     l_commonStrings : INTEGER64;
     l_numberOnSameTeam : INTEGER64;
-    jfirst_N71984 : BOOLEAN;
+    jfirst_N72042 : BOOLEAN;
 BEGIN
     l_hashtable := p_hashtable;
     l_artificialIntelligenceInterface := p_artificialIntelligenceInterface;
@@ -83,23 +83,23 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N71220 := TRUE;
+    jfirst_N71278 := TRUE;
     LOOP
-        IF (NOT jfirst_N71220) THEN
+        IF (NOT jfirst_N71278) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71220 := FALSE;
+        jfirst_N71278 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_integerArray))))) THEN
             BREAK;
         END;
-        l_integerCanBeNull := jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
+        l_integerCanBeNull := jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index));
         IF (jexc # 0) THEN
             BREAK;
         END;
         IF jt(jb((l_integerCanBeNull = 0))) THEN
             BREAK;
         END;
-        jm_add_1__hO(l_list, l_integerCanBeNull);
+        jm_add_1__hO__xAny(l_list, l_integerCanBeNull);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -156,12 +156,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N71984 := TRUE;
+    jfirst_N72042 := TRUE;
     LOOP
-        IF (NOT jfirst_N71984) THEN
+        IF (NOT jfirst_N72042) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71984 := FALSE;
+        jfirst_N72042 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_numberOnSameTeam))))) THEN
             BREAK;
         END;

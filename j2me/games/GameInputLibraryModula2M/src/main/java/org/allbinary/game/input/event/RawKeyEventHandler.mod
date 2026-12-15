@@ -140,7 +140,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_addListener_1__hO(this, l_eventListenerInterface);
+        jm_addListener_1__hO__xRawKeyEventListener(this, l_eventListenerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -155,8 +155,8 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    IF jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) THEN
-        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    IF jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) THEN
+        jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -168,8 +168,8 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    IF jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) THEN
-        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    IF jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) THEN
+        jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -181,7 +181,7 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -192,7 +192,7 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -219,7 +219,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_process_4__hIIZO(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
+            jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;

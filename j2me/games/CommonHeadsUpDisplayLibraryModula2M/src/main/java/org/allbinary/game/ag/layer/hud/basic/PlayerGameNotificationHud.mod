@@ -139,7 +139,7 @@ VAR
 BEGIN
     l_graphics := p_graphics;
     LOOP
-        GameNotificationHud__m_updateMeasurement_1__hO(this, l_graphics);
+        GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -223,7 +223,7 @@ BEGIN
                 RETURN 0;
             END;
         END;
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor);
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -232,7 +232,7 @@ BEGIN
             RETURN 0;
         END;
     ELSE
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor);
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -307,7 +307,7 @@ BEGIN
         l_iTime := 500;
     END;
     jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), l_iTime);
-    jm_setBasicColorP_1__hO(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
+    jm_setBasicColorP_1__hO__xBasicColor(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -357,7 +357,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setBasicColorP_1__hO(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index));
+    jm_setBasicColorP_1__hO__xBasicColor(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -384,11 +384,11 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    GameNotificationHud__m_paintString_2__hOS(this, l_graphics, PlayerGameNotificationHud__uget_string(this));
+    GameNotificationHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PlayerGameNotificationHud__uget_string(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

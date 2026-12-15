@@ -78,7 +78,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_inputMappingEventListenerInterface := l_eventListenerInterface;
-    jm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface, l_eventObject);
+    jm_onInputMappingEvent_1__hO__xInputMappingEvent(l_inputMappingEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

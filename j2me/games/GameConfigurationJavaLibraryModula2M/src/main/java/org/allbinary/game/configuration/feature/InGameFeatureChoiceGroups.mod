@@ -105,7 +105,7 @@ VAR
 BEGIN
     l_name := p_name;
     l_list := p_list;
-    jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
+    jm_put_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

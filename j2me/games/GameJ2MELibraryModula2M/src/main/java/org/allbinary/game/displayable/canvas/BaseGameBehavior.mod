@@ -120,7 +120,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_setDisplayable_1__hO(l_currentDisplayableFactory, l_allBinaryGameCanvas);
+        jm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory, l_allBinaryGameCanvas);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -219,7 +219,7 @@ BEGIN
     l_score := p_score;
     l_autoSubmit := p_autoSubmit;
     l_isLast := p_isLast;
-    jm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast);
+    jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -62,7 +62,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_initCommands_1__hO(this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -140,7 +140,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -172,7 +172,7 @@ BEGIN
     l_list := p_list;
     l_name := p_name;
     l_option := p_option;
-    l_choiceGroup := jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
+    l_choiceGroup := jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -199,7 +199,7 @@ VAR
     l_size : INTEGER64;
     l_anyType : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N80069 : BOOLEAN;
+    jfirst_N80178 : BOOLEAN;
 BEGIN
     l_list := p_list;
     l_name := p_name;
@@ -216,12 +216,12 @@ BEGIN
     END;
     l_anyType := 0;
     l_index := 0;
-    jfirst_N80069 := TRUE;
+    jfirst_N80178 := TRUE;
     LOOP
-        IF (NOT jfirst_N80069) THEN
+        IF (NOT jfirst_N80178) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N80069 := FALSE;
+        jfirst_N80178 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

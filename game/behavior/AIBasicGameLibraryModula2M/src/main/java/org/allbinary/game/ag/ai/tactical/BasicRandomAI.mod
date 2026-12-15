@@ -83,7 +83,7 @@ VAR
     l_size : INTEGER64;
     l_likelyhoodIntegerKeyArray : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N78216 : BOOLEAN;
+    jfirst_N78309 : BOOLEAN;
     l_key : INTEGER64;
 BEGIN
     l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -112,12 +112,12 @@ BEGIN
             l_size := jr_alen(BasicRandomAI__uget_keyArray(this));
             l_likelyhoodIntegerKeyArray := 0;
             l_index := 0;
-            jfirst_N78216 := TRUE;
+            jfirst_N78309 := TRUE;
             LOOP
-                IF (NOT jfirst_N78216) THEN
+                IF (NOT jfirst_N78309) THEN
                     l_index := ji((l_index + 1));
                 END;
-                jfirst_N78216 := FALSE;
+                jfirst_N78309 := FALSE;
                 IF (NOT jt(jb((l_index < l_size)))) THEN
                     BREAK;
                 END;

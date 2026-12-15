@@ -72,7 +72,7 @@ VAR
     l_basicColor : INTEGER64;
 BEGIN
     l_basicColor := p_basicColor;
-    jm_setForegroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor);
+    jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -83,7 +83,7 @@ VAR
     l_basicColor : INTEGER64;
 BEGIN
     l_basicColor := p_basicColor;
-    jm_setBackgroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor);
+    jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -172,7 +172,7 @@ BEGIN
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jm_paintXY_3__hOII(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

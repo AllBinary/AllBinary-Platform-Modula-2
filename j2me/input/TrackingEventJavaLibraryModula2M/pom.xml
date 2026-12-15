@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- Modula2: AndroidUtil of J2MEForJ2MEJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: AndroidUtil of J2MEForJ2MEJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryModula2</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: Features of GameConfigurationJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: Features of GameConfigurationJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryModula2</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: HardwareFactory of NoHardwareJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: HardwareFactory of NoHardwareJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryModula2</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: LogFormatUtil of LogJ2MEJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: LogFormatUtil of LogJ2MEJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryModula2</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: Memory of ApplicationStatisticsJ2MELibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: Memory of ApplicationStatisticsJ2MELibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryModula2</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibraryModula2</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: OperatingSystemFactory of NoSystemJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: OperatingSystemFactory of NoSystemJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryModula2</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: ThreadObjectUtil of ThreadJ2MELibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: ThreadObjectUtil of ThreadJ2MELibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryModula2</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: ABCustomGaugeItem of NullCustomUIPreJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: ABCustomGaugeItem of NullCustomUIPreJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryModula2</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: ImageCache of ImageCacheJ2MEJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: ImageCache of ImageCacheJ2MEJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibraryModula2</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryModula2</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: MIDPUtil of J2MEOnlyJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: MIDPUtil of J2MEOnlyJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryModula2</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: MultiPlayerGameFeatureFactory of TempJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: MultiPlayerGameFeatureFactory of TempJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryModula2</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: TouchJ2ME of TouchJ2MENoneJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: TouchJ2ME of TouchJ2MENoneJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryModula2</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: GDResources of GameResourceNoneJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: GDResources of GameResourceNoneJavaLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibraryModula2</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Modula2: ResourceUtil of PCResourceLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula2 check of a module requires every file of its dependencies) -->
+        <!-- Modula-2: ResourceUtil of PCResourceLibraryModula2 is used by a dependency (an optional dependency of a dependency is not transitive, and the Modula-2 check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryModula2</artifactId>

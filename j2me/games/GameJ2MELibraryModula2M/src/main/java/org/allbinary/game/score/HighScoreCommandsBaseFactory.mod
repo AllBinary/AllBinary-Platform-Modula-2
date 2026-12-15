@@ -63,16 +63,16 @@ PROCEDURE HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this : INTEGE
 VAR
     l_command : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69092 : BOOLEAN;
+    jfirst_N69178 : BOOLEAN;
 BEGIN
     l_command := p_command;
     l_index := ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1));
-    jfirst_N69092 := TRUE;
+    jfirst_N69178 := TRUE;
     LOOP
-        IF (NOT jfirst_N69092) THEN
+        IF (NOT jfirst_N69178) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N69092 := FALSE;
+        jfirst_N69178 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -90,16 +90,16 @@ PROCEDURE HighScoreCommandsBaseFactory__m_getIndex_1__pO(this : INTEGER64; p_com
 VAR
     l_command : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69295 : BOOLEAN;
+    jfirst_N69381 : BOOLEAN;
 BEGIN
     l_command := p_command;
     l_index := ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1));
-    jfirst_N69295 := TRUE;
+    jfirst_N69381 := TRUE;
     LOOP
-        IF (NOT jfirst_N69295) THEN
+        IF (NOT jfirst_N69381) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N69295 := FALSE;
+        jfirst_N69381 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;

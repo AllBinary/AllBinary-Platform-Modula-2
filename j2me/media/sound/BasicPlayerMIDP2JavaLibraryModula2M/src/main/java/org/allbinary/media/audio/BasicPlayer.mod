@@ -103,8 +103,8 @@ VAR
     l_playerListener : INTEGER64;
 BEGIN
     l_playerListener := p_playerListener;
-    IF jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener))) THEN
-        jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+    IF jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))) THEN
+        jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -116,7 +116,7 @@ VAR
     l_playerListener : INTEGER64;
 BEGIN
     l_playerListener := p_playerListener;
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+    jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

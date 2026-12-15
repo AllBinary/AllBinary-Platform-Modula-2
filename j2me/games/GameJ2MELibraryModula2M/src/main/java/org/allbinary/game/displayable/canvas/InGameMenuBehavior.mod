@@ -75,7 +75,7 @@ VAR
 BEGIN
     l_allBinaryGameCanvas := p_allBinaryGameCanvas;
     l_displayChangeEvent := p_displayChangeEvent;
-    jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent);
+    jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -86,7 +86,7 @@ VAR
     l_allBinaryGameCanvas : INTEGER64;
 BEGIN
     l_allBinaryGameCanvas := p_allBinaryGameCanvas;
-    jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
+    jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

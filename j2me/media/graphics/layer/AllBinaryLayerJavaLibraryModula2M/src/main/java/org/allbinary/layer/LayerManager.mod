@@ -74,7 +74,7 @@ VAR
     l_layerInterface : INTEGER64;
 BEGIN
     l_layerInterface := p_layerInterface;
-    RETURN jm_contains_1__hO(LayerManager__uget_list(this), l_layerInterface);
+    RETURN jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
     RETURN 0;
 END LayerManager__m_contains_1__pO;
 PROCEDURE LayerManager__m_update_1__pO(this : INTEGER64; p_layerInterface : INTEGER64) : INTEGER64;
@@ -84,10 +84,10 @@ VAR
     l_nextLayerInterface : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71513 : BOOLEAN;
+    jfirst_N71528 : BOOLEAN;
 BEGIN
     l_layerInterface := p_layerInterface;
-    l_had := jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface);
+    l_had := jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -98,12 +98,12 @@ BEGIN
             RETURN 0;
         END;
         l_index := 0;
-        jfirst_N71513 := TRUE;
+        jfirst_N71528 := TRUE;
         LOOP
-            IF (NOT jfirst_N71513) THEN
+            IF (NOT jfirst_N71528) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N71513 := FALSE;
+            jfirst_N71528 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -112,7 +112,7 @@ BEGIN
                 BREAK;
             END;
             IF jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)))) THEN
-                jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface);
+                jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -122,7 +122,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface);
+        jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -135,7 +135,7 @@ VAR
     l_nextLayerInterface : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71915 : BOOLEAN;
+    jfirst_N71930 : BOOLEAN;
 BEGIN
     l_layerInterface := p_layerInterface;
     l_nextLayerInterface := 0;
@@ -144,12 +144,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N71915 := TRUE;
+    jfirst_N71930 := TRUE;
     LOOP
-        IF (NOT jfirst_N71915) THEN
+        IF (NOT jfirst_N71930) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71915 := FALSE;
+        jfirst_N71930 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -158,7 +158,7 @@ BEGIN
             BREAK;
         END;
         IF jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)))) THEN
-            jm_appendAt_2__hOI(this, l_layerInterface, l_index);
+            jm_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -168,7 +168,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1__hO(this, l_layerInterface);
+    jm_append_1__hO__xAllBinaryLayer(this, l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -179,11 +179,11 @@ VAR
     l_layerInterface : INTEGER64;
 BEGIN
     l_layerInterface := p_layerInterface;
-    jm_append_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
+    jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface);
+    jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -196,11 +196,11 @@ VAR
 BEGIN
     l_layerInterface := p_layerInterface;
     l_index := p_index;
-    jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index);
+    jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface);
+    jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this), l_index, l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -212,11 +212,11 @@ VAR
     l_result : INTEGER64;
 BEGIN
     l_layerInterface := p_layerInterface;
-    jm_remove_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
+    jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_result := jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface);
+    l_result := jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -266,16 +266,16 @@ VAR
     l_y : INTEGER64;
     l_comp : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73086 : BOOLEAN;
+    jfirst_N73101 : BOOLEAN;
 BEGIN
     l_g := p_g;
     l_x := p_x;
     l_y := p_y;
     l_comp := 0;
     l_index := jm_size_0(LayerManager__uget_list(this));
-    jfirst_N73086 := TRUE;
+    jfirst_N73101 := TRUE;
     LOOP
-        jfirst_N73086 := FALSE;
+        jfirst_N73101 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -284,7 +284,7 @@ BEGIN
             BREAK;
         END;
         IF jt(jb((jt(jb((l_comp # 0))) AND jt(jm_isVisible_0(l_comp))))) THEN
-            jm_paint_1__hO(l_comp, l_g);
+            jm_paint_1__hO__xGraphics(l_comp, l_g);
             IF (jexc # 0) THEN
                 BREAK;
             END;

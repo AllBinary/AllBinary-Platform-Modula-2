@@ -87,7 +87,7 @@ VAR
     l_cacheableInterface : INTEGER64;
 BEGIN
     l_cacheableInterface := p_cacheableInterface;
-    jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
+    jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

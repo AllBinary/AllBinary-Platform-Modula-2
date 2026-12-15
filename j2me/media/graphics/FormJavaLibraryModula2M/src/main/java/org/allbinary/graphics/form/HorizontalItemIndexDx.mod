@@ -66,7 +66,7 @@ BEGIN
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    RETURN jm_getXHorizontalForm_4__hIOII(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy);
+    RETURN jm_getXHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy);
     RETURN 0;
 END HorizontalItemIndexDx__m_getDx_4__pIOII;
 

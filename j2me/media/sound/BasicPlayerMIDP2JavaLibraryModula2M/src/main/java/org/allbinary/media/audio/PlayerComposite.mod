@@ -79,7 +79,7 @@ VAR
     l_playerListener : INTEGER64;
 BEGIN
     l_playerListener := p_playerListener;
-    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -90,7 +90,7 @@ VAR
     l_playerListener : INTEGER64;
 BEGIN
     l_playerListener := p_playerListener;
-    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -137,7 +137,7 @@ VAR
     l_timeBase : INTEGER64;
 BEGIN
     l_timeBase := p_timeBase;
-    jm_setTimeBase_1__hO((PlayerComposite__uget_player(this)), l_timeBase);
+    jm_setTimeBase_1__hO__xTimeBase((PlayerComposite__uget_player(this)), l_timeBase);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

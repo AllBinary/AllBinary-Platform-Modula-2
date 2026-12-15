@@ -77,7 +77,7 @@ BEGIN
     l_midletCommandListener := p_midletCommandListener;
     l_command := p_command;
     l_canvas := p_canvas;
-    jm_commandAction_2__hOO(l_midletCommandListener, l_command, l_canvas);
+    jm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener, l_command, l_canvas);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

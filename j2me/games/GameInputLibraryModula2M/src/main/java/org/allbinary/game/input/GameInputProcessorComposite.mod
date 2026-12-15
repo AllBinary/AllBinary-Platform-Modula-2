@@ -72,7 +72,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list);
+        jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list);
         IF (jexc # 0) THEN
             BREAK;
         END;

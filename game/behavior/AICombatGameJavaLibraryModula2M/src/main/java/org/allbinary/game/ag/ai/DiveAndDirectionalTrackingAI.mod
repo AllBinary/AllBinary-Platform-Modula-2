@@ -144,7 +144,7 @@ BEGIN
         END;
     END;
     IF jt(jnot(DiveAndDirectionalTrackingAI__uget_diveP(this))) THEN
-        jm_target_1__hO(this, l_allBinaryLayerManager);
+        jm_target_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -270,7 +270,7 @@ BEGIN
                 RETURN 0;
             END;
         ELSE
-            jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager);
+            jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -493,7 +493,7 @@ VAR
     l_trackingEvent : INTEGER64;
 BEGIN
     l_trackingEvent := p_trackingEvent;
-    jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent);
+    jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

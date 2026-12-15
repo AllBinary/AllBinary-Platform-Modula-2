@@ -49,7 +49,7 @@ BEGIN
     END;
     VectorAnimationInterfaceFactory__initFields(this);
     VectorAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

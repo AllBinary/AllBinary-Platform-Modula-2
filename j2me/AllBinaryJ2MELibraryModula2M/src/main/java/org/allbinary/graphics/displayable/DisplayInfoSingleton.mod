@@ -466,7 +466,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
+    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -727,7 +727,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RETURN jm_toStringAppend_1__hO(this, l_stringBuffer);
+    RETURN jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     RETURN 0;
 END DisplayInfoSingleton__m_toString_0;
 PROCEDURE DisplayInfoSingleton__m_toStringAppend_1__pO(this : INTEGER64; p_stringBuffer : INTEGER64) : INTEGER64;

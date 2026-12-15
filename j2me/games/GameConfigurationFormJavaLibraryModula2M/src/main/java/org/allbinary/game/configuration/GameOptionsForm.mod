@@ -71,11 +71,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_initCommands_1__hO(this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setItemStateListener_1__hO(this, GameFeatureItemStateListener__new_1(this));
+    jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(this, GameFeatureItemStateListener__new_1(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -106,7 +106,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_save_1__hO(this, l_abeClientInformation);
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -152,7 +152,7 @@ VAR
     l_gameConfigurationTextInput : INTEGER64;
     l_textField : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N82421 : BOOLEAN;
+    jfirst_N83527 : BOOLEAN;
 BEGIN
     l_hashtable := GameConfigurationTextInput__s_getHashtable_0();
     IF (jexc # 0) THEN
@@ -162,23 +162,23 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_gameConfigurationTextInput := 0;
     l_textField := 0;
     l_index := 0;
-    jfirst_N82421 := TRUE;
+    jfirst_N83527 := TRUE;
     LOOP
-        IF (NOT jfirst_N82421) THEN
+        IF (NOT jfirst_N83527) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N82421 := FALSE;
+        jfirst_N83527 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        l_gameConfigurationTextInput := jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index));
+        l_gameConfigurationTextInput := jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -207,7 +207,7 @@ VAR
     l_gameConfiguration : INTEGER64;
     l_gauge : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N83059 : BOOLEAN;
+    jfirst_N84165 : BOOLEAN;
 BEGIN
     l_METHOD_NAME := jr_str("addConfiguration");
     l_NAME := jr_str("Name: ");
@@ -230,12 +230,12 @@ BEGIN
     l_gameConfiguration := 0;
     l_gauge := 0;
     l_index := 0;
-    jfirst_N83059 := TRUE;
+    jfirst_N84165 := TRUE;
     LOOP
-        IF (NOT jfirst_N83059) THEN
+        IF (NOT jfirst_N84165) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N83059 := FALSE;
+        jfirst_N84165 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -255,11 +255,11 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_setDefaultCommand_1__hO(l_gauge, l_GAUGE_CHANGE);
+        jm_setDefaultCommand_1__hO__xCommand(l_gauge, l_GAUGE_CHANGE);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_setItemCommandListener_1__hO(l_gauge, GameFeatureItemCommandListener__new_1(this));
+        jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge, GameFeatureItemCommandListener__new_1(this));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -295,7 +295,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -307,14 +307,14 @@ VAR
     l_size : INTEGER64;
     l_item : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N83800 : BOOLEAN;
+    jfirst_N84906 : BOOLEAN;
     l_hashtable : INTEGER64;
     l_SCALE : INTEGER64;
     l_keyValuePersistance : INTEGER64;
     l_list : INTEGER64;
     l_size2 : INTEGER64;
     l_integer : INTEGER64;
-    jfirst_N84577 : BOOLEAN;
+    jfirst_N85683 : BOOLEAN;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
     l_size := jm_size_0(this);
@@ -323,12 +323,12 @@ BEGIN
     END;
     l_item := 0;
     l_index := 0;
-    jfirst_N83800 := TRUE;
+    jfirst_N84906 := TRUE;
     LOOP
-        IF (NOT jfirst_N83800) THEN
+        IF (NOT jfirst_N84906) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N83800 := FALSE;
+        jfirst_N84906 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -337,12 +337,12 @@ BEGIN
             BREAK;
         END;
         IF jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) THEN
-            jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item);
+            jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item);
             IF (jexc # 0) THEN
                 BREAK;
             END;
         ELSIF jt(jb(jisa(jclass(l_item), jcid_TextField))) THEN
-            GameConfigurationTextInput__s_update_1__hO(l_item);
+            GameConfigurationTextInput__s_update_1__hO__xTextField(l_item);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -375,7 +375,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation);
+    jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -383,7 +383,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_save_2__hOO(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
+    jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -393,12 +393,12 @@ BEGIN
     END;
     l_integer := 0;
     l_index := 0;
-    jfirst_N84577 := TRUE;
+    jfirst_N85683 := TRUE;
     LOOP
-        IF (NOT jfirst_N84577) THEN
+        IF (NOT jfirst_N85683) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N84577 := FALSE;
+        jfirst_N85683 := FALSE;
         IF (NOT jt(jb((l_index < l_size2)))) THEN
             BREAK;
         END;
@@ -406,7 +406,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
+        jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
         IF (jexc # 0) THEN
             BREAK;
         END;

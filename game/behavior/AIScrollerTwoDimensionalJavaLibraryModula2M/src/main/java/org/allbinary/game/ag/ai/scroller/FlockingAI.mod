@@ -78,7 +78,7 @@ VAR
     l_allBinaryLayer : INTEGER64;
     l_ownerLayerInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N80771 : BOOLEAN;
+    jfirst_N80907 : BOOLEAN;
     l_distance : INTEGER64;
 BEGIN
     l_allBinaryLayerManager := p_allBinaryLayerManager;
@@ -99,12 +99,12 @@ BEGIN
     l_allBinaryLayer := 0;
     l_ownerLayerInterface := 0;
     l_index := 0;
-    jfirst_N80771 := TRUE;
+    jfirst_N80907 := TRUE;
     LOOP
-        IF (NOT jfirst_N80771) THEN
+        IF (NOT jfirst_N80907) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N80771 := FALSE;
+        jfirst_N80907 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -113,7 +113,7 @@ BEGIN
             BREAK;
         END;
         IF jt(jb((jm_getType_0(l_allBinaryLayer) # WeaponLayer__s_getStaticType_0()))) THEN
-            l_distance := jm_getXYDistance_1__hO(this, l_allBinaryLayer);
+            l_distance := jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer);
             IF (jexc # 0) THEN
                 BREAK;
             END;

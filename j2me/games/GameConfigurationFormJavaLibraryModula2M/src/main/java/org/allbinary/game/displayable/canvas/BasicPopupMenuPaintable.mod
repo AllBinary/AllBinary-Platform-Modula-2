@@ -83,7 +83,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jm_init_1__hO(this, l_rectangle);
+    jm_init_1__hO__xRectangle(this, l_rectangle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -126,23 +126,23 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_updateMeasurement_2__hOS(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this));
+    jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_BORDER := 0;
     IF jt(jb((jt(J2MEUtil__s_isHTML_0()) OR jt(l_isOpenGL)))) THEN
-        l_BORDER := jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), 2);
+        l_BORDER := jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     ELSIF jt(jb((jt(jb((jt(AndroidUtil__s_isAndroid_0()) OR jt(J2MEUtil__s_isJ2SE_0())))) OR jt(SWTUtil__sget_isSWT())))) THEN
-        l_BORDER := MyFontProcessor__s_defaultCharWidth_1__hO(l_font);
+        l_BORDER := MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     ELSE
-        l_BORDER := ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * 2));
+        l_BORDER := ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * 2));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -220,7 +220,7 @@ VAR
     l_height : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -244,7 +244,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintXY_3__hOII(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -252,7 +252,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintVerticle_5__hOSIII(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji((l_x + BasicPopupMenuPaintable__uget_BORDER(this))), ji((l_y + BasicPopupMenuPaintable__uget_offset(this))), 0);
+    jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji((l_x + BasicPopupMenuPaintable__uget_BORDER(this))), ji((l_y + BasicPopupMenuPaintable__uget_offset(this))), 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

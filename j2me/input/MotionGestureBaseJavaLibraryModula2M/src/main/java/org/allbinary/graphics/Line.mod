@@ -47,11 +47,11 @@ BEGIN
         RETURN 0;
     END;
     Line__uset_p2(this, Line__uget_p1(this));
-    jm_setP1_1__hO(this, l_p1);
+    jm_setP1_1__hO__xGPoint(this, l_p1);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setP2_1__hO(this, l_p2);
+    jm_setP2_1__hO__xGPoint(this, l_p2);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

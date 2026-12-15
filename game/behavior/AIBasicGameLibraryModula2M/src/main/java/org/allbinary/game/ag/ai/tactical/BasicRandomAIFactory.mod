@@ -60,7 +60,7 @@ BEGIN
     l_hashtable := p_hashtable;
     l_ownerLayerInterface := p_ownerLayerInterface;
     l_gameInput := p_gameInput;
-    l_visitor := jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR());
+    l_visitor := jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -70,7 +70,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    l_inputProbability := jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
+    l_inputProbability := jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
     IF (jexc # 0) THEN
         RETURN 0;
     END;

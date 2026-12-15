@@ -68,7 +68,7 @@ BEGIN
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    RETURN jm_paintItemHorizontal_5__hOIOII(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
+    RETURN jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
     RETURN 0;
 END ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII;
 

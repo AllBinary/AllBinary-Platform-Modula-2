@@ -89,11 +89,11 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds);
+        jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor);
+        jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

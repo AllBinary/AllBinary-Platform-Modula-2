@@ -194,7 +194,7 @@ BEGIN
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -229,7 +229,7 @@ BEGIN
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
         IF (jexc # 0) THEN
             BREAK;
         END;

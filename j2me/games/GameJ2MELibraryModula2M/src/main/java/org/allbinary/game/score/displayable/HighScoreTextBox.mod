@@ -123,7 +123,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -208,11 +208,11 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    CustomTextBox__m_paint_1__hO(this, l_graphics);
+    CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

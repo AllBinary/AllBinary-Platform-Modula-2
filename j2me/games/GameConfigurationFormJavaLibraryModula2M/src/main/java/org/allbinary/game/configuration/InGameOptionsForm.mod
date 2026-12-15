@@ -101,7 +101,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_initCommands_1__hO(this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -136,7 +136,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

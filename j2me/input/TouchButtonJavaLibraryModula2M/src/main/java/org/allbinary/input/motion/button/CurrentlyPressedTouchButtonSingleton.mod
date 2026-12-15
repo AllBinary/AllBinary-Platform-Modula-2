@@ -92,7 +92,7 @@ VAR
     l_touchButtonInput : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    RETURN jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+    RETURN jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
     RETURN 0;
 END CurrentlyPressedTouchButtonSingleton__m_remove_1__pO;
 PROCEDURE CurrentlyPressedTouchButtonSingleton__m_get_1__pI(this : INTEGER64; p_index : INTEGER64) : INTEGER64;
@@ -108,7 +108,7 @@ VAR
     l_touchButtonInput : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    RETURN jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+    RETURN jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
     RETURN 0;
 END CurrentlyPressedTouchButtonSingleton__m_contains_1__pO;
 PROCEDURE CurrentlyPressedTouchButtonSingleton__m_add_1__pO(this : INTEGER64; p_touchButtonInput : INTEGER64) : INTEGER64;
@@ -116,7 +116,7 @@ VAR
     l_touchButtonInput : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+    jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

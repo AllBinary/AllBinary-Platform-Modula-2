@@ -97,7 +97,7 @@ VAR
     l_newHighScore : INTEGER64;
 BEGIN
     l_newHighScore := p_newHighScore;
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
+    jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

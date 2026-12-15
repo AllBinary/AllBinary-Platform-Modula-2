@@ -111,7 +111,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
+    jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -122,7 +122,7 @@ VAR
     l_groupInterface : INTEGER64;
 BEGIN
     l_groupInterface := p_groupInterface;
-    IF jt(jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface)) THEN
+    IF jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)) THEN
         RETURN 1;
     ELSE
         RETURN 0;

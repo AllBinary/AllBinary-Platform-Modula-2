@@ -87,7 +87,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_scaledImage := jm_addImage_1__hO(l_openGLUtil, l_scaledImage);
+    l_scaledImage := jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

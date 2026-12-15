@@ -117,15 +117,15 @@ BEGIN
     l_magnitudeBasicDecimal := p_magnitudeBasicDecimal;
     l_direction := p_direction;
     l_otherDirection := p_otherDirection;
-    l_angle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+    l_angle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_otherAngle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+    l_otherAngle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
+    jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -142,15 +142,15 @@ BEGIN
     l_magnitude := p_magnitude;
     l_direction := p_direction;
     l_otherDirection := p_otherDirection;
-    l_angle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+    l_angle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_otherAngle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+    l_otherAngle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+    jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -167,15 +167,15 @@ BEGIN
     l_magnitudeBasicDecimal := p_magnitudeBasicDecimal;
     l_direction := p_direction;
     l_otherDirection := p_otherDirection;
-    l_angle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+    l_angle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_otherAngle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+    l_otherAngle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
+    jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -192,15 +192,15 @@ BEGIN
     l_magnitude := p_magnitude;
     l_direction := p_direction;
     l_otherDirection := p_otherDirection;
-    l_angle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+    l_angle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_otherAngle := jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+    l_otherAngle := jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+    jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -220,7 +220,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+    jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -240,7 +240,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+    jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

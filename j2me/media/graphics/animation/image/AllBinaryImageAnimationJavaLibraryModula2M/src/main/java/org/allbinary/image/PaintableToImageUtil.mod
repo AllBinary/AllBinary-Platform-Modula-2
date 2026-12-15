@@ -82,7 +82,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(l_paintableInterface, l_graphics);
+    jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

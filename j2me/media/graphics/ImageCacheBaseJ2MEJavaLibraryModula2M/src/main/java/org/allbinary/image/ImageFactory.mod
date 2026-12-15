@@ -96,7 +96,7 @@ VAR
 BEGIN
     l_key := p_key;
     l_inputStream := p_inputStream;
-    l_image := jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+    l_image := jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -108,7 +108,7 @@ VAR
     l_inputStream : INTEGER64;
 BEGIN
     l_inputStream := p_inputStream;
-    RETURN jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+    RETURN jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
     RETURN 0;
 END ImageFactory__m_createImageFromInputStream_1__pO;
 

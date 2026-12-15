@@ -82,10 +82,10 @@ VAR
     l_commonPhoneStrings : INTEGER64;
     l_total : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N68543 : BOOLEAN;
-    jfirst_N68778 : BOOLEAN;
-    jfirst_N69013 : BOOLEAN;
-    jfirst_N69248 : BOOLEAN;
+    jfirst_N68529 : BOOLEAN;
+    jfirst_N68764 : BOOLEAN;
+    jfirst_N68999 : BOOLEAN;
+    jfirst_N69234 : BOOLEAN;
 BEGIN
     Object__init_0(this);
     IF (jexc # 0) THEN
@@ -106,12 +106,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 1;
-    jfirst_N68543 := TRUE;
+    jfirst_N68529 := TRUE;
     LOOP
-        IF (NOT jfirst_N68543) THEN
+        IF (NOT jfirst_N68529) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N68543 := FALSE;
+        jfirst_N68529 := FALSE;
         IF (NOT jt(jb((l_index < 90)))) THEN
             BREAK;
         END;
@@ -132,12 +132,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 91;
-    jfirst_N68778 := TRUE;
+    jfirst_N68764 := TRUE;
     LOOP
-        IF (NOT jfirst_N68778) THEN
+        IF (NOT jfirst_N68764) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N68778 := FALSE;
+        jfirst_N68764 := FALSE;
         IF (NOT jt(jb((l_index < 180)))) THEN
             BREAK;
         END;
@@ -158,12 +158,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 181;
-    jfirst_N69013 := TRUE;
+    jfirst_N68999 := TRUE;
     LOOP
-        IF (NOT jfirst_N69013) THEN
+        IF (NOT jfirst_N68999) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N69013 := FALSE;
+        jfirst_N68999 := FALSE;
         IF (NOT jt(jb((l_index < 270)))) THEN
             BREAK;
         END;
@@ -184,12 +184,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 271;
-    jfirst_N69248 := TRUE;
+    jfirst_N69234 := TRUE;
     LOOP
-        IF (NOT jfirst_N69248) THEN
+        IF (NOT jfirst_N69234) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N69248 := FALSE;
+        jfirst_N69234 := FALSE;
         IF (NOT jt(jb((l_index < l_total)))) THEN
             BREAK;
         END;
@@ -259,7 +259,7 @@ VAR
     l_stringMaker : INTEGER64;
     l_angleFactory : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70164 : BOOLEAN;
+    jfirst_N70150 : BOOLEAN;
 BEGIN
     AngleFactory__clinit();
     l_args := p_args;
@@ -272,12 +272,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N70164 := TRUE;
+    jfirst_N70150 := TRUE;
     LOOP
-        IF (NOT jfirst_N70164) THEN
+        IF (NOT jfirst_N70150) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70164 := FALSE;
+        jfirst_N70150 := FALSE;
         IF (NOT jt(jb((l_index < 360)))) THEN
             BREAK;
         END;

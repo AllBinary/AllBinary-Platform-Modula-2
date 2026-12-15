@@ -59,7 +59,7 @@ VAR
 BEGIN
     AbFileInputStream__clinit();
     l_file := p_file;
-    RETURN AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+    RETURN AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
     RETURN 0;
 END AbFileInputStream__s_createFromAbFile_1__pO;
 PROCEDURE AbFileInputStream__s_createFromFile_1__pO(p_file : INTEGER64) : INTEGER64;

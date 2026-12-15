@@ -62,7 +62,7 @@ BEGIN
     l_allbinaryLayerManager := p_allbinaryLayerManager;
     l_gameKeyEvent := p_gameKeyEvent;
     l_yAnalogValue := p_yAnalogValue;
-    jm_leftTrigger_3__hOOI(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue);
+    jm_leftTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

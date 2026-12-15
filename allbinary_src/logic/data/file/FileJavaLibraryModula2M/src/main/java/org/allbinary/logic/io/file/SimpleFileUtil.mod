@@ -160,7 +160,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -169,7 +169,7 @@ BEGIN
     IF ((jexc # 0) AND (jr_catch(jcid_Exception))) THEN
         l_e := jexc;
         jexc := 0;
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -225,7 +225,7 @@ VAR
     l_stringMaker : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71858 : BOOLEAN;
+    jfirst_N73413 : BOOLEAN;
 BEGIN
     l_stringArray := p_stringArray;
     l_stringMaker := StringMaker__new_0();
@@ -234,12 +234,12 @@ BEGIN
     END;
     l_size := jr_alen(l_stringArray);
     l_index := 0;
-    jfirst_N71858 := TRUE;
+    jfirst_N73413 := TRUE;
     LOOP
-        IF (NOT jfirst_N71858) THEN
+        IF (NOT jfirst_N73413) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71858 := FALSE;
+        jfirst_N73413 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

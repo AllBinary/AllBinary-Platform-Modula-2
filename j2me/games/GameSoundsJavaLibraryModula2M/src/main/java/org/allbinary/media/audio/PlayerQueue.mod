@@ -83,8 +83,8 @@ VAR
 BEGIN
     l_sound := p_sound;
     LOOP
-        IF jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound))) THEN
-            jm_add_1__hO(PlayerQueue__uget_list(this), l_sound);
+        IF jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))) THEN
+            jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound);
             IF (jexc # 0) THEN
                 BREAK;
             END;

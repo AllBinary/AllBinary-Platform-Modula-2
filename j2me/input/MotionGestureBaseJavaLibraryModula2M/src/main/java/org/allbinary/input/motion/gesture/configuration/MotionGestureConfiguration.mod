@@ -90,7 +90,7 @@ VAR
 BEGIN
     l_list := p_list;
     l_commandAction := p_commandAction;
-    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
+    jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

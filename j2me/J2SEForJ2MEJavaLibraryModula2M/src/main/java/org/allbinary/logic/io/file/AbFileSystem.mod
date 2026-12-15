@@ -136,7 +136,7 @@ VAR
     l_idFile : INTEGER64;
     l_size : INTEGER64;
     l_e : INTEGER64;
-    jsave_N70595 : INTEGER64;
+    jsave_N70581 : INTEGER64;
 BEGIN
     l_fileName := p_fileName;
     l_bytes := p_bytes;
@@ -167,14 +167,14 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N70595 := jexc;
+    jsave_N70581 := jexc;
     jexc := 0;
-    jm_close_1__hO(this, l_closeable);
+    jm_close_1__hO__xAny(this, l_closeable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N70595;
+        jexc := jsave_N70581;
     END;
     IF (jexc # 0) THEN
         RETURN 0;

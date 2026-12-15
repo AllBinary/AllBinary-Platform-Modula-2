@@ -143,7 +143,7 @@ BEGIN
             END;
         END;
     END;
-    jm_write_2__hOS(this, l_abFile, l_data);
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -202,7 +202,7 @@ BEGIN
             END;
         END;
     END;
-    jm_write_2__hOS(this, l_abFile, l_data);
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -216,7 +216,7 @@ VAR
 BEGIN
     l_abFile := p_abFile;
     l_data := p_data;
-    l_fileOut := BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)));
+    l_fileOut := BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -79,8 +79,8 @@ VAR
     l_collidableDestroyableDamageableLayer : INTEGER64;
 BEGIN
     l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer;
-    IF jt(jnot(jm_contains_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))) THEN
-        jm_add_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer);
+    IF jt(jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))) THEN
+        jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -104,11 +104,11 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(DestroyedEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -118,15 +118,15 @@ PROCEDURE DestroyedEventHandler__m_fireEvent_1__pO(this : INTEGER64; p_eventObje
 VAR
     l_eventObject : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74330 : BOOLEAN;
+    jfirst_N74345 : BOOLEAN;
     l_collidableDestroyableDamageableLayer : INTEGER64;
     l_e : INTEGER64;
 BEGIN
     l_eventObject := p_eventObject;
     l_index := jm_size_0(DestroyedEventHandler__uget_list(this));
-    jfirst_N74330 := TRUE;
+    jfirst_N74345 := TRUE;
     LOOP
-        jfirst_N74330 := FALSE;
+        jfirst_N74345 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -135,7 +135,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer, l_eventObject);
+            jm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer, l_eventObject);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -156,7 +156,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -171,7 +171,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_destroyedEventListenerInterface := l_eventListenerInterface;
-    jm_onDestroyed_1__hO(l_destroyedEventListenerInterface, l_eventObject);
+    jm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

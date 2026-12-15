@@ -75,7 +75,7 @@ VAR
     l_idOutData : INTEGER64;
 BEGIN
     l_file := p_file;
-    l_idFileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+    l_idFileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

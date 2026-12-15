@@ -103,11 +103,11 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jm_add_1__hO(l_list, l_hardPoint);
+    jm_add_1__hO__xRelativeRelationship(l_list, l_hardPoint);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list);
+    jm_put_2__hSO__xString_BasicArrayList(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -41,7 +41,7 @@ VAR
     l_dx : INTEGER64;
     l_dy : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71420 : BOOLEAN;
+    jfirst_N71435 : BOOLEAN;
 BEGIN
     l_layerInterface := p_layerInterface;
     l_animationInterfaceArray := p_animationInterfaceArray;
@@ -54,12 +54,12 @@ BEGIN
     AnimationDamageFloaters__initFields(this);
     AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
     l_index := ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1));
-    jfirst_N71420 := TRUE;
+    jfirst_N71435 := TRUE;
     LOOP
-        IF (NOT jfirst_N71420) THEN
+        IF (NOT jfirst_N71435) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N71420 := FALSE;
+        jfirst_N71435 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -119,7 +119,7 @@ VAR
     l_x : INTEGER64;
     l_y : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N72148 : BOOLEAN;
+    jfirst_N72163 : BOOLEAN;
     l_animationInterface : INTEGER64;
     l_delta : INTEGER64;
     l_e : INTEGER64;
@@ -141,12 +141,12 @@ BEGIN
             BREAK;
         END;
         l_index := 0;
-        jfirst_N72148 := TRUE;
+        jfirst_N72163 := TRUE;
         LOOP
-            IF (NOT jfirst_N72148) THEN
+            IF (NOT jfirst_N72163) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N72148 := FALSE;
+            jfirst_N72163 := FALSE;
             IF (NOT jt(jb((l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))))) THEN
                 BREAK;
             END;
@@ -159,7 +159,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))));
+                jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this))));
                 IF (jexc # 0) THEN
                     BREAK;
                 END;

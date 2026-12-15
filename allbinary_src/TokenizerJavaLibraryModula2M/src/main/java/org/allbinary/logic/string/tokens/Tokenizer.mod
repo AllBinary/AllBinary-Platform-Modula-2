@@ -177,7 +177,7 @@ VAR
     l_end : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69647 : BOOLEAN;
+    jfirst_N70873 : BOOLEAN;
 BEGIN
     l_stringVector := p_stringVector;
     l_tokenHashtable := jm_createHashtable_0(StdUtil__s_getInstance_0());
@@ -194,12 +194,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N69647 := TRUE;
+    jfirst_N70873 := TRUE;
     LOOP
-        IF (NOT jfirst_N69647) THEN
+        IF (NOT jfirst_N70873) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N69647 := FALSE;
+        jfirst_N70873 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

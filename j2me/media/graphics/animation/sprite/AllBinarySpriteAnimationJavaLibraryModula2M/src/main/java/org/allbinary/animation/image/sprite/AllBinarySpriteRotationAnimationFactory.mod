@@ -66,7 +66,7 @@ BEGIN
     AllBinarySpriteRotationAnimationFactory__clinit();
     l_image := p_image;
     l_animationBehaviorFactory := p_animationBehaviorFactory;
-    RETURN AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory);
+    RETURN AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory);
     RETURN 0;
 END AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO;
 PROCEDURE AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(p_image : INTEGER64; p_dx : INTEGER64; p_dy : INTEGER64; p_animationBehaviorFactory : INTEGER64) : INTEGER64;

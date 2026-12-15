@@ -68,7 +68,7 @@ VAR
     l_size : INTEGER64;
     l_layerPlacementInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70008 : BOOLEAN;
+    jfirst_N70066 : BOOLEAN;
 BEGIN
     l_list := p_list;
     l_size := jm_size_0(l_list);
@@ -77,12 +77,12 @@ BEGIN
     END;
     l_layerPlacementInterface := 0;
     l_index := 0;
-    jfirst_N70008 := TRUE;
+    jfirst_N70066 := TRUE;
     LOOP
-        IF (NOT jfirst_N70008) THEN
+        IF (NOT jfirst_N70066) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70008 := FALSE;
+        jfirst_N70066 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -90,7 +90,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_process_1__hO(this, l_layerPlacementInterface);
+        jm_process_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -115,7 +115,7 @@ VAR
     l_layerInterface : INTEGER64;
 BEGIN
     l_layerPlacementInterface := p_layerPlacementInterface;
-    l_relativePoint := jm_getPoint_1__hO(this, l_layerPlacementInterface);
+    l_relativePoint := jm_getPoint_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -137,12 +137,12 @@ BEGIN
     l_y := 0;
     l_z := 0;
     l_layerInterface := 0;
-    WHILE jt(jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration)) DO
-        l_point := jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration);
+    WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration)) DO
+        l_point := jm_nextElement_1__hO__xEnumeration(LayerPlacer__uget_enumerationUtil(this), l_enumeration);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_layerHashtable := jm_get_1__hO(l_hashtable, l_point);
+        l_layerHashtable := jm_get_1__hO__xGPoint(l_hashtable, l_point);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -158,11 +158,11 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_layerInterface := jm_getNexInstance_4__hOIII(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
+        l_layerInterface := jm_getNexInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface);
+        jm_visit_1__hO__xAllBinaryLayer(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;

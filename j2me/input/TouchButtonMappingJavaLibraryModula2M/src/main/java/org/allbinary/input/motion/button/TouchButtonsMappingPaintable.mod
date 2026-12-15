@@ -111,9 +111,9 @@ VAR
     l_cellPositionFactory : INTEGER64;
     l_commonButtons : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70377 : BOOLEAN;
+    jfirst_N70404 : BOOLEAN;
     l_rowIndex : INTEGER64;
-    jfirst_N70385 : BOOLEAN;
+    jfirst_N70412 : BOOLEAN;
 BEGIN
     l_totalColumns := jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
     IF (jexc # 0) THEN
@@ -136,22 +136,22 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((l_totalColumns - 1));
-    jfirst_N70377 := TRUE;
+    jfirst_N70404 := TRUE;
     LOOP
-        IF (NOT jfirst_N70377) THEN
+        IF (NOT jfirst_N70404) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N70377 := FALSE;
+        jfirst_N70404 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
         l_rowIndex := ji((l_totalRows - 1));
-        jfirst_N70385 := TRUE;
+        jfirst_N70412 := TRUE;
         LOOP
-            IF (NOT jfirst_N70385) THEN
+            IF (NOT jfirst_N70412) THEN
                 l_rowIndex := ji((l_rowIndex - 1));
             END;
-            jfirst_N70385 := FALSE;
+            jfirst_N70412 := FALSE;
             IF (NOT jt(jb((l_rowIndex >= 0)))) THEN
                 BREAK;
             END;
@@ -176,9 +176,9 @@ VAR
     l_totalColumns : INTEGER64;
     l_totalRows : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70882 : BOOLEAN;
+    jfirst_N70909 : BOOLEAN;
     l_rowIndex : INTEGER64;
-    jfirst_N70890 : BOOLEAN;
+    jfirst_N70917 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
     l_totalColumns := jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
@@ -190,26 +190,26 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((l_totalColumns - 1));
-    jfirst_N70882 := TRUE;
+    jfirst_N70909 := TRUE;
     LOOP
-        IF (NOT jfirst_N70882) THEN
+        IF (NOT jfirst_N70909) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N70882 := FALSE;
+        jfirst_N70909 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
         l_rowIndex := ji((l_totalRows - 1));
-        jfirst_N70890 := TRUE;
+        jfirst_N70917 := TRUE;
         LOOP
-            IF (NOT jfirst_N70890) THEN
+            IF (NOT jfirst_N70917) THEN
                 l_rowIndex := ji((l_rowIndex - 1));
             END;
-            jfirst_N70890 := FALSE;
+            jfirst_N70917 := FALSE;
             IF (NOT jt(jb((l_rowIndex >= 0)))) THEN
                 BREAK;
             END;
-            jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics);
+            jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics);
             IF (jexc # 0) THEN
                 BREAK;
             END;

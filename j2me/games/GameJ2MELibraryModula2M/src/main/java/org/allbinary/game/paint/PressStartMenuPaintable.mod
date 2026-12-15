@@ -104,7 +104,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    PressStartMenuPaintable__uset_line(this, ji(((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))));
+    PressStartMenuPaintable__uset_line(this, ji(((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -133,7 +133,7 @@ BEGIN
         END;
     END;
     IF jt(jm_isFlash_0(this)) THEN
-        jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

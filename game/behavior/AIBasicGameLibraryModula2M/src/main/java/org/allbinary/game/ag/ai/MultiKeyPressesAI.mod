@@ -83,9 +83,9 @@ VAR
     l_keys : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71785 : BOOLEAN;
+    jfirst_N71843 : BOOLEAN;
     l_key : INTEGER64;
-    jfirst_N71564 : BOOLEAN;
+    jfirst_N71622 : BOOLEAN;
 BEGIN
     l_gameInput := jm_getGameInput_0(this);
     IF (jexc # 0) THEN
@@ -95,12 +95,12 @@ BEGIN
     l_size := jr_alen(l_keys);
     IF jt(jm_isOn_0(this)) THEN
         l_index := 0;
-        jfirst_N71785 := TRUE;
+        jfirst_N71843 := TRUE;
         LOOP
-            IF (NOT jfirst_N71785) THEN
+            IF (NOT jfirst_N71843) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N71785 := FALSE;
+            jfirst_N71843 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -120,12 +120,12 @@ BEGIN
         END;
     ELSE
         l_index := 0;
-        jfirst_N71564 := TRUE;
+        jfirst_N71622 := TRUE;
         LOOP
-            IF (NOT jfirst_N71564) THEN
+            IF (NOT jfirst_N71622) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N71564 := FALSE;
+            jfirst_N71622 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;

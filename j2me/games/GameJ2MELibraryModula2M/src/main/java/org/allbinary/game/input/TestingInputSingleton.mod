@@ -132,7 +132,7 @@ VAR
     l_gameKeyEvent : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79115 : BOOLEAN;
+    jfirst_N79235 : BOOLEAN;
 BEGIN
     l_allbinaryLayerManager := p_allbinaryLayerManager;
     l_list := p_list;
@@ -143,12 +143,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N79115 := TRUE;
+    jfirst_N79235 := TRUE;
     LOOP
-        IF (NOT jfirst_N79115) THEN
+        IF (NOT jfirst_N79235) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N79115 := FALSE;
+        jfirst_N79235 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -190,7 +190,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

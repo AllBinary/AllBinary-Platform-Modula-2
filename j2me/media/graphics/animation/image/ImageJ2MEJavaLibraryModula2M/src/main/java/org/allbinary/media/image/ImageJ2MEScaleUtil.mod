@@ -76,7 +76,7 @@ VAR
     l_height : INTEGER64;
     l_scaledImages : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70315 : BOOLEAN;
+    jfirst_N70342 : BOOLEAN;
 BEGIN
     l_images := p_images;
     l_width := p_width;
@@ -86,9 +86,9 @@ BEGIN
         RETURN 0;
     END;
     l_index := jr_alen(l_images);
-    jfirst_N70315 := TRUE;
+    jfirst_N70342 := TRUE;
     LOOP
-        jfirst_N70315 := FALSE;
+        jfirst_N70342 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -118,9 +118,9 @@ VAR
     l_dx : INTEGER64;
     l_dy : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71158 : BOOLEAN;
+    jfirst_N71185 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N71217 : BOOLEAN;
+    jfirst_N71244 : BOOLEAN;
     l_scaledImage : INTEGER64;
 BEGIN
     l_image := p_image;
@@ -152,17 +152,17 @@ BEGIN
     l_dx := 0;
     l_dy := 0;
     l_index := l_height;
-    jfirst_N71158 := TRUE;
+    jfirst_N71185 := TRUE;
     LOOP
-        jfirst_N71158 := FALSE;
+        jfirst_N71185 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
         l_dy := jishr((ji((l_index * l_heightRatioFactor))), 3);
         l_index2 := l_width;
-        jfirst_N71217 := TRUE;
+        jfirst_N71244 := TRUE;
         LOOP
-            jfirst_N71217 := FALSE;
+            jfirst_N71244 := FALSE;
             IF (NOT jt(jb((jr_predec(l_index2) >= 0)))) THEN
                 BREAK;
             END;

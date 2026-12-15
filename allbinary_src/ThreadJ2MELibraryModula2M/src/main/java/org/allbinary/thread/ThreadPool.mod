@@ -211,16 +211,16 @@ BEGIN
             RETURN 0;
         END;
         IF jt(jb((l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))))) THEN
-            jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task);
+            jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
         ELSE
-            l_index := jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable);
+            l_index := jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index, l_task);
+            jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index, l_task);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -244,7 +244,7 @@ BEGIN
         END;
     END;
     IF jt(jb((l_task # 0))) THEN
-        jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task);
+        jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

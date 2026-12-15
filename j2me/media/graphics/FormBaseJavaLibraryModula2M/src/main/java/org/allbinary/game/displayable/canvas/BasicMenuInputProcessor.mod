@@ -72,7 +72,7 @@ VAR
     l_motionGestureEvent : INTEGER64;
 BEGIN
     l_motionGestureEvent := p_motionGestureEvent;
-    jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
+    jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

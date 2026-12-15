@@ -89,7 +89,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics);
+    NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

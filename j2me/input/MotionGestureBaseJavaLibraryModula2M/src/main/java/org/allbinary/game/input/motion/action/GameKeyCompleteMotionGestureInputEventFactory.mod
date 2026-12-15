@@ -82,7 +82,7 @@ VAR
     l_gameKeyCompleteMotionGestureInputEvent : INTEGER64;
 BEGIN
     l_gameKeyCompleteMotionGestureInputEvent := p_gameKeyCompleteMotionGestureInputEvent;
-    jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent);
+    jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

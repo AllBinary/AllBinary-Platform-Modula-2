@@ -79,7 +79,7 @@ VAR
     l_combatGameCanvas : INTEGER64;
 BEGIN
     l_combatGameCanvas := p_combatGameCanvas;
-    jm_initAllBinaryEventCircularPool_1__hO(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas));
+    jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -95,7 +95,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_destroyedEvent, l_layerInterface);
+    jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_destroyedEvent, l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

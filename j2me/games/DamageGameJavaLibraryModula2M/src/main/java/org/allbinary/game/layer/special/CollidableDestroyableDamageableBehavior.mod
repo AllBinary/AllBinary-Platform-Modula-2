@@ -66,7 +66,7 @@ BEGIN
     l_ownerLayer := p_ownerLayer;
     l_collisionLayer := p_collisionLayer;
     IF jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) # jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) THEN
-        RETURN CollidableBaseBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer);
+        RETURN CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer);
     END;
     RETURN 0;
     RETURN 0;

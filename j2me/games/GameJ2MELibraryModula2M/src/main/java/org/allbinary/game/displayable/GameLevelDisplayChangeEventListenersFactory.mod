@@ -78,11 +78,11 @@ VAR
     l_displayChangeEventListener : INTEGER64;
 BEGIN
     l_displayChangeEventListener := p_displayChangeEventListener;
-    jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener);
+    jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener);
+    jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -111,7 +111,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener);
+        jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener);
         IF (jexc # 0) THEN
             BREAK;
         END;

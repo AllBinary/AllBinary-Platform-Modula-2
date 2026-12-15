@@ -61,7 +61,7 @@ BEGIN
         RETURN 0;
     END;
     GameNotificationEvent__uset_seconds(this, l_seconds);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

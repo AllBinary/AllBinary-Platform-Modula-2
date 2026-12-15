@@ -54,9 +54,9 @@ VAR
     l_anyType : INTEGER64;
 BEGIN
     l_anyType := p_anyType;
-    IF jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))) THEN
+    IF jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))) THEN
         RETURN ((-1));
-    ELSIF jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))) THEN
+    ELSIF jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))) THEN
         RETURN 1;
     END;
     RETURN 0;

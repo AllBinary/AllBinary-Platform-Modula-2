@@ -87,7 +87,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RETURN jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date);
+    RETURN jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(this), l_date);
     RETURN 0;
 END TimeStampUtil__m_getAsString_0;
 

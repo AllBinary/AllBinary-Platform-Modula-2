@@ -72,11 +72,11 @@ VAR
     l_isLargeEnoughDisplayForBigMenu : INTEGER64;
     l_command : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73682 : BOOLEAN;
+    jfirst_N73899 : BOOLEAN;
     l_aBoolean : INTEGER64;
     l_textItemArray : INTEGER64;
     l_size2 : INTEGER64;
-    jfirst_N74217 : BOOLEAN;
+    jfirst_N74434 : BOOLEAN;
 BEGIN
     l_vector := p_vector;
     l_backgroundBasicColor := p_backgroundBasicColor;
@@ -85,7 +85,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_size := jm_getSize_1__hO(l_vectorUtil, l_vector);
+    l_size := jm_getSize_1__hO__xAny(l_vectorUtil, l_vector);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -108,21 +108,21 @@ BEGIN
     END;
     l_command := 0;
     l_index := 0;
-    jfirst_N73682 := TRUE;
+    jfirst_N73899 := TRUE;
     LOOP
-        IF (NOT jfirst_N73682) THEN
+        IF (NOT jfirst_N73899) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N73682 := FALSE;
+        jfirst_N73899 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        l_command := jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
+        l_command := jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index);
         IF (jexc # 0) THEN
             BREAK;
         END;
         IF jt(jb((jm_getPriority_0(l_command) < l_priorityLimit))) THEN
-            l_aBoolean := jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
+            l_aBoolean := jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -131,7 +131,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem);
+                jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -147,12 +147,12 @@ BEGIN
     END;
     l_size2 := jr_alen(l_textItemArray);
     l_index := 0;
-    jfirst_N74217 := TRUE;
+    jfirst_N74434 := TRUE;
     LOOP
-        IF (NOT jfirst_N74217) THEN
+        IF (NOT jfirst_N74434) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N74217 := FALSE;
+        jfirst_N74434 := FALSE;
         IF (NOT jt(jb((l_index < l_size2)))) THEN
             BREAK;
         END;

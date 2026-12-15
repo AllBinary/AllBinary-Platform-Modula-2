@@ -101,7 +101,7 @@ VAR
     l_gameFeature : INTEGER64;
 BEGIN
     l_gameFeature := p_gameFeature;
-    jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+    jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -112,7 +112,7 @@ VAR
     l_gameFeature : INTEGER64;
 BEGIN
     l_gameFeature := p_gameFeature;
-    jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+    jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -139,7 +139,7 @@ VAR
     l_stringBuffer : INTEGER64;
 BEGIN
     l_gameFeature := p_gameFeature;
-    l_isChanged := jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+    l_isChanged := jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -151,7 +151,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameFeature));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), l_gameFeature));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -159,7 +159,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), l_gameFeature));
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), l_gameFeature));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

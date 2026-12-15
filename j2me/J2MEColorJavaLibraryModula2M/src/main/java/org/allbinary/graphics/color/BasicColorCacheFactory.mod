@@ -79,7 +79,7 @@ VAR
     l_basicDefaultColor : INTEGER64;
 BEGIN
     l_basicDefaultColor := p_basicDefaultColor;
-    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
+    jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -91,7 +91,7 @@ VAR
     l_basicColor : INTEGER64;
 BEGIN
     l_integer := p_integer;
-    l_basicColor := jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer);
+    l_basicColor := jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -100,7 +100,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor);
+        jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

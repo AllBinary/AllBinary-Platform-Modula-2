@@ -213,7 +213,7 @@ BEGIN
     END;
     StartCanvas__uset_overlayPaintable(this, l_overlayPaintable);
     StartCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface);
-    jm_setDefaultPaintableInterface_1__hO(this, l_paintable);
+    jm_setDefaultPaintableInterface_1__hO__xPaintable(this, l_paintable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -285,7 +285,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType);
+            jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -347,7 +347,7 @@ BEGIN
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            IF jt(jb((jt(jb((jm_size_0(l_list) > 0))) AND jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))))))) THEN
+            IF jt(jb((jt(jb((jm_size_0(l_list) > 0))) AND jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))))))) THEN
                 jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory));
                 IF (jexc # 0) THEN
                     RETURN 0;
@@ -409,7 +409,7 @@ VAR
     l_commandArray : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N100178 : BOOLEAN;
+    jfirst_N100746 : BOOLEAN;
 BEGIN
     l_cmdListener := p_cmdListener;
     jm_removeAllCommands_0(this);
@@ -422,16 +422,16 @@ BEGIN
     END;
     l_size := jr_alen(l_commandArray);
     l_index := 0;
-    jfirst_N100178 := TRUE;
+    jfirst_N100746 := TRUE;
     LOOP
-        IF (NOT jfirst_N100178) THEN
+        IF (NOT jfirst_N100746) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N100178 := FALSE;
+        jfirst_N100746 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index));
+        jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -443,7 +443,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -607,7 +607,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -652,7 +652,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -760,27 +760,27 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paint_1__hO(StartCanvas__uget_paintableInterface(this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintXY_3__hOII(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(StartCanvas__uget_highScoresPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_highScoresPaintable(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this), l_graphics);
+    jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(StartCanvas__uget_overlayPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_overlayPaintable(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(StartCanvas__uget_progressPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_progressPaintable(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -791,11 +791,11 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paintThreed_1__hO(StartCanvas__uget_paintableInterface(this), l_graphics);
+    jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintThreedXYZ_4__hOIII(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -828,7 +828,7 @@ BEGIN
             IF jt(jb((l_highScores = NullHighScoresSingletonFactory__s_getInstance_0()))) THEN
                 l_newState := 0;
             ELSE
-                jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this), l_highScores);
+                jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this), l_highScores);
                 IF (jexc # 0) THEN
                     RETURN 0;
                 END;

@@ -68,7 +68,7 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -83,7 +83,7 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -98,7 +98,7 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -87,7 +87,7 @@ VAR
     l_layerInterfaceFactoryInterface : INTEGER64;
 BEGIN
     l_layerInterfaceFactoryInterface := p_layerInterfaceFactoryInterface;
-    jm_add_1__hO(PlacedLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    jm_add_1__hO__xAllBinaryLayerFactoryInterface(PlacedLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

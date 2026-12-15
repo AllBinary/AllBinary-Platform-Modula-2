@@ -60,7 +60,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    IF jt(AppletUtil__s_isAppletLoader_1__hO(l_canvas)) THEN
+    IF jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas)) THEN
     ELSIF jt(J2MEUtil__s_isHTML_0()) THEN
     ELSE
         jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory));

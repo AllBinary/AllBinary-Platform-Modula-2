@@ -104,7 +104,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_printStackTrace_1__hO(l_e, l_printStream);
+        jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

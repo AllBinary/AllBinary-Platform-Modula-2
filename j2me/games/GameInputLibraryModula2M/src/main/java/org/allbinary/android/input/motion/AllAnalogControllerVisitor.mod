@@ -79,7 +79,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
+        jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
         IF (jexc # 0) THEN
             BREAK;
         END;

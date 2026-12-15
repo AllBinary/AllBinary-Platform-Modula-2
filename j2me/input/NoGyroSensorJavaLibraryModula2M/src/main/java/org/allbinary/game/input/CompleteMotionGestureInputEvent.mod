@@ -61,7 +61,7 @@ BEGIN
         RETURN 0;
     END;
     LOOP
-        jm_setMotionGestureInput_1__hO(this, l_motionGestureInput);
+        jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput);
         IF (jexc # 0) THEN
             BREAK;
         END;

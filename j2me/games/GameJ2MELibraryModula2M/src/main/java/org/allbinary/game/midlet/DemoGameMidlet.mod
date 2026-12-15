@@ -122,7 +122,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this));
+    jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -155,7 +155,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable));
+    jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

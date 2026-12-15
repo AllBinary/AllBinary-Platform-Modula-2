@@ -94,7 +94,7 @@ VAR
     l_thread : INTEGER64;
 BEGIN
     l_thread := p_thread;
-    IF jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread)) THEN
+    IF jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread)) THEN
         jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str("Waiting for Thread To Join/End"), this, ThreadUtil__uget_JOIN(this));
         IF (jexc # 0) THEN
             RETURN 0;

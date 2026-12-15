@@ -60,7 +60,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this), l_graphics);
+    jm_paint2_1__hO__xGraphics(ProgressPaintable__uget_progressCanvas(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -161,11 +161,11 @@ VAR
     l_command : INTEGER64;
 BEGIN
     l_command := p_command;
-    jm_push_1__hO(CommandForm__uget_commandStack(this), l_command);
+    jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    Form__m_addCommand_1__hO(this, l_command);
+    Form__m_addCommand_1__hO__xCommand(this, l_command);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -175,23 +175,23 @@ PROCEDURE CommandForm__m_removeAllCommands_0(this : INTEGER64) : INTEGER64;
 VAR
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77903 : BOOLEAN;
+    jfirst_N78666 : BOOLEAN;
 BEGIN
     l_size := jm_size_0(CommandForm__uget_commandStack(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N77903 := TRUE;
+    jfirst_N78666 := TRUE;
     LOOP
-        IF (NOT jfirst_N77903) THEN
+        IF (NOT jfirst_N78666) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N77903 := FALSE;
+        jfirst_N78666 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)));
+        Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)));
         IF (jexc # 0) THEN
             BREAK;
         END;

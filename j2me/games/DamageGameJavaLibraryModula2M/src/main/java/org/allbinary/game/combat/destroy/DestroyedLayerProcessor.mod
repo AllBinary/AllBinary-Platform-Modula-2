@@ -88,7 +88,7 @@ VAR
     l_destroyedEvent : INTEGER64;
     l_layerInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74046 : BOOLEAN;
+    jfirst_N74061 : BOOLEAN;
     l_layerInterfaceCanBeNull : INTEGER64;
     l_commonStrings : INTEGER64;
 BEGIN
@@ -112,12 +112,12 @@ BEGIN
     l_destroyedEvent := 0;
     l_layerInterface := 0;
     l_index := 0;
-    jfirst_N74046 := TRUE;
+    jfirst_N74061 := TRUE;
     LOOP
-        IF (NOT jfirst_N74046) THEN
+        IF (NOT jfirst_N74061) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N74046 := FALSE;
+        jfirst_N74061 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -127,15 +127,15 @@ BEGIN
         END;
         IF jt(jb((l_layerInterfaceCanBeNull # 0))) THEN
             l_layerInterface := l_layerInterfaceCanBeNull;
-            jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface);
+            jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_destroyedEvent := jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface);
+            l_destroyedEvent := jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent);
+            jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent);
             IF (jexc # 0) THEN
                 BREAK;
             END;

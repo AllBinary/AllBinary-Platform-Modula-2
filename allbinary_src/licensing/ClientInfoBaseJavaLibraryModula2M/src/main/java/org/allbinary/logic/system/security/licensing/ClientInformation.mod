@@ -190,7 +190,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_hardwareInterface := jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
+    l_hardwareInterface := jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -223,10 +223,10 @@ VAR
     l_size : INTEGER64;
     l_currentSize : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N89900 : BOOLEAN;
+    jfirst_N89949 : BOOLEAN;
     l_newServerName : INTEGER64;
     l_index2 : INTEGER64;
-    jfirst_N89982 : BOOLEAN;
+    jfirst_N90031 : BOOLEAN;
     l_nextOldServerName : INTEGER64;
 BEGIN
     l_list := p_list;
@@ -242,12 +242,12 @@ BEGIN
         RETURN 1;
     END;
     l_index := l_size;
-    jfirst_N89900 := TRUE;
+    jfirst_N89949 := TRUE;
     LOOP
-        IF (NOT jfirst_N89900) THEN
+        IF (NOT jfirst_N89949) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N89900 := FALSE;
+        jfirst_N89949 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -256,12 +256,12 @@ BEGIN
             BREAK;
         END;
         l_index2 := l_currentSize;
-        jfirst_N89982 := TRUE;
+        jfirst_N90031 := TRUE;
         LOOP
-            IF (NOT jfirst_N89982) THEN
+            IF (NOT jfirst_N90031) THEN
                 l_index2 := ji((l_index2 - 1));
             END;
-            jfirst_N89982 := FALSE;
+            jfirst_N90031 := FALSE;
             IF (NOT jt(jb((l_index2 >= 0)))) THEN
                 BREAK;
             END;

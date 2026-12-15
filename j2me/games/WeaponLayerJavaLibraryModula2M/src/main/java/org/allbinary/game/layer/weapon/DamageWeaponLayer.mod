@@ -59,7 +59,7 @@ BEGIN
         RETURN 0;
     END;
     DamageWeaponLayer__initFields(this);
-    jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1));
+    jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(this, CollidableDamageWeaponBehavior__new_1(1));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -133,7 +133,7 @@ BEGIN
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties);
+        jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties);
         IF (jexc # 0) THEN
             BREAK;
         END;

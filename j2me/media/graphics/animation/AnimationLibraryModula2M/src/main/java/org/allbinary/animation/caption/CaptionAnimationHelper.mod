@@ -104,7 +104,7 @@ VAR
 BEGIN
     l_message := p_message;
     l_basicColor := p_basicColor;
-    jm_setBasicColorP_1__hO(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -128,7 +128,7 @@ BEGIN
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jm_paintXY_3__hOII(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

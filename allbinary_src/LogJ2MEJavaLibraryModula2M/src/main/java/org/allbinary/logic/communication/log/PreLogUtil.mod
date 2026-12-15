@@ -103,7 +103,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    l_message := jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+    l_message := jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -146,7 +146,7 @@ BEGIN
     l_className := p_className;
     l_functionName := p_functionName;
     l_exception := p_exception;
-    l_message := jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+    l_message := jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

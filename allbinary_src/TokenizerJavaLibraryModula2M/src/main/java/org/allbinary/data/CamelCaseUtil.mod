@@ -83,7 +83,7 @@ VAR
     l_size : INTEGER64;
     l_word : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N68086 : BOOLEAN;
+    jfirst_N69269 : BOOLEAN;
     PROCEDURE jif1() : INTEGER64;
     BEGIN
         IF jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) THEN RETURN l_word ELSE RETURN jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))) END;
@@ -107,7 +107,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list);
+    jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -117,12 +117,12 @@ BEGIN
     END;
     l_word := 0;
     l_i := 0;
-    jfirst_N68086 := TRUE;
+    jfirst_N69269 := TRUE;
     LOOP
-        IF (NOT jfirst_N68086) THEN
+        IF (NOT jfirst_N69269) THEN
             l_i := ji((l_i + 1));
         END;
-        jfirst_N68086 := FALSE;
+        jfirst_N69269 := FALSE;
         IF (NOT jt(jb((l_i < l_size)))) THEN
             BREAK;
         END;

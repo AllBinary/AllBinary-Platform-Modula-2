@@ -95,7 +95,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation);
+    AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -152,16 +152,16 @@ END CombatGameCanvas__m_initConfigurablePortion_1__pI;
 PROCEDURE CombatGameCanvas__m_processPlayingGame_0(this : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N84425 : BOOLEAN;
+    jfirst_N84503 : BOOLEAN;
 BEGIN
     AllBinaryGameCanvas__m_processPlayingGame_0(this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_index := jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-    jfirst_N84425 := TRUE;
+    jfirst_N84503 := TRUE;
     LOOP
-        jfirst_N84425 := FALSE;
+        jfirst_N84503 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -178,16 +178,16 @@ END CombatGameCanvas__m_processPlayingGame_0;
 PROCEDURE CombatGameCanvas__m_cleanupGame_0(this : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N84620 : BOOLEAN;
+    jfirst_N84698 : BOOLEAN;
 BEGIN
     AllBinaryGameCanvas__m_cleanupGame_0(this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_index := jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-    jfirst_N84620 := TRUE;
+    jfirst_N84698 := TRUE;
     LOOP
-        jfirst_N84620 := FALSE;
+        jfirst_N84698 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;

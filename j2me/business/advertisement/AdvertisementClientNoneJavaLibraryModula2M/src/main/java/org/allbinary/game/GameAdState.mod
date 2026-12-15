@@ -69,7 +69,7 @@ VAR
     l_eventObject : INTEGER64;
 BEGIN
     l_eventObject := p_eventObject;
-    GameAdStateBase__m_onEvent_1__hO(this, l_eventObject);
+    GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

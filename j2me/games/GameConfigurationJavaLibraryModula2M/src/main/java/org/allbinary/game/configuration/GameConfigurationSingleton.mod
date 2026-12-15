@@ -96,7 +96,7 @@ VAR
     l_gameConfiguration : INTEGER64;
 BEGIN
     l_gameConfiguration := p_gameConfiguration;
-    jm_add_1__hO(GameConfigurationSingleton__uget_list(this), l_gameConfiguration);
+    jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

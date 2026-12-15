@@ -252,7 +252,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping);
+        jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping);
         IF (jexc # 0) THEN
             BREAK;
         END;

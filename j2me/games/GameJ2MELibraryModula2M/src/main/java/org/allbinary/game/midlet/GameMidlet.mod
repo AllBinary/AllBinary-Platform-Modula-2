@@ -538,7 +538,7 @@ BEGIN
         l_gameCanvasRunnableInterface := l_allbinaryGameCanvasRunnableInterface;
         IF jt(jb((l_command = jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory)))) THEN
             IF jt(jb((jt(jb((jm_getCurrent_0(jm_getDisplay_0(this)) # l_gameCanvasRunnableInterface))) AND jt(jb((jm_getType_0(l_allbinaryGameCanvasRunnableInterface) # jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))))))) THEN
-                jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface);
+                jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -553,7 +553,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface);
+            jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -568,7 +568,7 @@ BEGIN
                     BREAK;
                 END;
             END;
-            jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())));
+            jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())));
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -621,8 +621,8 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            IF jt(jb((jt(jb((jm_size_0(l_list) > 0))) AND jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)))))) THEN
-                jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature);
+            IF jt(jb((jt(jb((jm_size_0(l_list) > 0))) AND jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)))))) THEN
+                jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -669,7 +669,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_setDisplay_1__hO(this, l_displayable);
+            jm_setDisplay_1__hO__xDisplayable(this, l_displayable);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -683,7 +683,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_setDisplay_1__hO(this, l_displayable);
+            jm_setDisplay_1__hO__xDisplayable(this, l_displayable);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -726,7 +726,7 @@ BEGIN
         ELSIF jt(jb((l_command = jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory)))) THEN
             l_tempDisplayable := l_displayable;
             IF jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm))) THEN
-                jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable);
+                jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -744,11 +744,11 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-        ELSIF jt(jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command)) THEN
+        ELSIF jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), l_command)) THEN
             l_tempDisplayable := l_displayable;
             IF jt(jb(jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas))) THEN
                 l_highScoresCanvas := l_tempDisplayable;
-                jm_updateCommand_1__hO(l_highScoresCanvas, l_command);
+                jm_updateCommand_1__hO__xCommand(l_highScoresCanvas, l_command);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -817,7 +817,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_setItemStateListener_1__hO(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface);
+            jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -830,7 +830,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm);
+            jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -932,7 +932,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)));
+                jm_setLoadGameForm_1__hO__xLoadGameForm(this, LoadGameForm__new_4(this, jr_str("Load Game"), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)));
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -1351,12 +1351,12 @@ BEGIN
             RETURN 0;
         END;
         l_key := 0;
-        WHILE jt(jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration)) DO
-            l_key := jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration);
+        WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)) DO
+            l_key := jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration);
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key));
+            jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key));
             IF (jexc # 0) THEN
                 BREAK;
             END;

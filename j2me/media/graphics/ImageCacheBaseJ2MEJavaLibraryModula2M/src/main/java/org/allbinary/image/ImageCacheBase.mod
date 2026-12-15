@@ -73,8 +73,8 @@ END ImageCacheBase__initFields;
 PROCEDURE ImageCacheBase__init_0(this : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N74824 : BOOLEAN;
-    jfirst_N74966 : BOOLEAN;
+    jfirst_N74894 : BOOLEAN;
+    jfirst_N75036 : BOOLEAN;
 BEGIN
     Object__init_0(this);
     IF (jexc # 0) THEN
@@ -82,12 +82,12 @@ BEGIN
     END;
     ImageCacheBase__initFields(this);
     l_index := ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1));
-    jfirst_N74824 := TRUE;
+    jfirst_N74894 := TRUE;
     LOOP
-        IF (NOT jfirst_N74824) THEN
+        IF (NOT jfirst_N74894) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N74824 := FALSE;
+        jfirst_N74894 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -100,12 +100,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1));
-    jfirst_N74966 := TRUE;
+    jfirst_N75036 := TRUE;
     LOOP
-        IF (NOT jfirst_N74966) THEN
+        IF (NOT jfirst_N75036) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N74966 := FALSE;
+        jfirst_N75036 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -137,7 +137,7 @@ VAR
     l_imageCanBeNull : INTEGER64;
 BEGIN
     l_resourceId := p_resourceId;
-    l_imageCanBeNull := jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId);
+    l_imageCanBeNull := jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -150,15 +150,15 @@ END ImageCacheBase__m_getImage_1__pO;
 PROCEDURE ImageCacheBase__m_releaseAll_0(this : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N75322 : BOOLEAN;
+    jfirst_N75392 : BOOLEAN;
 BEGIN
     l_index := ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1));
-    jfirst_N75322 := TRUE;
+    jfirst_N75392 := TRUE;
     LOOP
-        IF (NOT jfirst_N75322) THEN
+        IF (NOT jfirst_N75392) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N75322 := FALSE;
+        jfirst_N75392 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -187,19 +187,19 @@ VAR
     l_foundIndex : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75701 : BOOLEAN;
+    jfirst_N75771 : BOOLEAN;
 BEGIN
     l_width := p_width;
     l_height := p_height;
     l_foundIndex := ((-1));
     l_size := jr_alen(ImageCacheBase__uget_widths(this));
     l_index := 0;
-    jfirst_N75701 := TRUE;
+    jfirst_N75771 := TRUE;
     LOOP
-        IF (NOT jfirst_N75701) THEN
+        IF (NOT jfirst_N75771) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75701 := FALSE;
+        jfirst_N75771 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -281,14 +281,14 @@ VAR
 BEGIN
     l_key := p_key;
     l_inputStream := p_inputStream;
-    RETURN jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream);
+    RETURN jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream);
     RETURN 0;
 END ImageCacheBase__m_createImageFromInputStream_2__pOO;
 PROCEDURE ImageCacheBase__m_toString_0(this : INTEGER64) : INTEGER64;
 VAR
     l_stringBuffer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N76842 : BOOLEAN;
+    jfirst_N76912 : BOOLEAN;
     l_width : INTEGER64;
     l_height : INTEGER64;
     l_total : INTEGER64;
@@ -299,12 +299,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((ImageCacheBase__uget_nextIndex(this) - 1));
-    jfirst_N76842 := TRUE;
+    jfirst_N76912 := TRUE;
     LOOP
-        IF (NOT jfirst_N76842) THEN
+        IF (NOT jfirst_N76912) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N76842 := FALSE;
+        jfirst_N76912 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;

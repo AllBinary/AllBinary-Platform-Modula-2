@@ -109,7 +109,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+    jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -160,7 +160,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    l_message := jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
+    l_message := jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

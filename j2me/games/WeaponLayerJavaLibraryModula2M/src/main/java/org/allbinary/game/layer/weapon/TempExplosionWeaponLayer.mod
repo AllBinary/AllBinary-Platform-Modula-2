@@ -74,7 +74,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager);
+    SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

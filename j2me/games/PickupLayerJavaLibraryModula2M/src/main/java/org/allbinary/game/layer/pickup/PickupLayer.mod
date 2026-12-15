@@ -72,7 +72,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_init_2__hOO(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface);
+    jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -140,7 +140,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -166,7 +166,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -228,7 +228,7 @@ VAR
 BEGIN
     l_gl := p_gl;
     l_openGLSurfaceChangedInterface := PickupLayer__uget_animationInterface(this);
-    jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl);
+    jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

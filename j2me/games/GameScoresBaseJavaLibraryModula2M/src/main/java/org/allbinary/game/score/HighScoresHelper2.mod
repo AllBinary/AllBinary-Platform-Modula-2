@@ -121,7 +121,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setSelectedHighScores_1__hO(this, l_highScores);
+    jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

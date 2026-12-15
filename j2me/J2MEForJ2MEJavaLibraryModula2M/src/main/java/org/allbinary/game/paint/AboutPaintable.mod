@@ -180,7 +180,7 @@ VAR
     jfirst_N71377 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(AboutPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -68,11 +68,11 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    jm_add_1__hO(this, l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -83,7 +83,7 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    jm_add_1__hO(this, l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -94,11 +94,11 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    jm_add_1__hO(this, l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -120,7 +120,7 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

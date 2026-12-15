@@ -115,7 +115,7 @@ VAR
     l_list : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79925 : BOOLEAN;
+    jfirst_N80030 : BOOLEAN;
     l_anyType : INTEGER64;
     l_key : INTEGER64;
 BEGIN
@@ -128,12 +128,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N79925 := TRUE;
+    jfirst_N80030 := TRUE;
     LOOP
-        IF (NOT jfirst_N79925) THEN
+        IF (NOT jfirst_N80030) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N79925 := FALSE;
+        jfirst_N80030 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -141,7 +141,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+        l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -177,7 +177,7 @@ VAR
     l_topScoresWidth : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

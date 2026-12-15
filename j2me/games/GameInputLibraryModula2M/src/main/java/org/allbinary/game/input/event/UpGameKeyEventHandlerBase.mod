@@ -86,8 +86,8 @@ VAR
     l_playerGameInput : INTEGER64;
 BEGIN
     l_playerGameInput := p_playerGameInput;
-    IF jt(jnot(jm_contains_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) THEN
-        jm_add_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
+    IF jt(jnot(jm_contains_1__hO__xPlayerGameInput(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) THEN
+        jm_add_1__hO__xPlayerGameInput(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -111,11 +111,11 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -126,11 +126,11 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -157,7 +157,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_onUpGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+            jm_onUpGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -178,7 +178,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -193,7 +193,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_upGameKeyEventListenerInterface := l_eventListenerInterface;
-    jm_onUpGameKeyEvent_1__hO(l_upGameKeyEventListenerInterface, l_eventObject);
+    jm_onUpGameKeyEvent_1__hO__xGameKeyEvent(l_upGameKeyEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -54,7 +54,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -232,7 +232,7 @@ VAR
     l_basicColor : INTEGER64;
 BEGIN
     l_basicColor := p_basicColor;
-    RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+    RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

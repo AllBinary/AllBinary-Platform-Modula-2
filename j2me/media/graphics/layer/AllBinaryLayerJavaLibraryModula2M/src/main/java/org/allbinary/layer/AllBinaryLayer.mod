@@ -197,7 +197,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    Layer__m_paint_1__hO(this, l_graphics);
+    Layer__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -427,7 +427,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_toStringAppend_1__hO(this, l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

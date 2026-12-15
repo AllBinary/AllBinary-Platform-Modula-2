@@ -122,7 +122,7 @@ BEGIN
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    ImageArrayRotationAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedImageArrayRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayRotationAnimation__uget_dy(this))));
+    ImageArrayRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedImageArrayRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageArrayRotationAnimation__uget_dy(this))));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -59,7 +59,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this);
+    jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

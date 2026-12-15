@@ -63,7 +63,7 @@ VAR
     l_artificialIntelligenceInterfaceArray : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70244 : BOOLEAN;
+    jfirst_N70259 : BOOLEAN;
 BEGIN
     l_allBinaryLayerManager := p_allBinaryLayerManager;
     l_artificialIntelligenceInterfaceArray := jm_getArtificialIntelligenceInterface_0(this);
@@ -72,12 +72,12 @@ BEGIN
     END;
     l_size := jr_alen(l_artificialIntelligenceInterfaceArray);
     l_index := 0;
-    jfirst_N70244 := TRUE;
+    jfirst_N70259 := TRUE;
     LOOP
-        IF (NOT jfirst_N70244) THEN
+        IF (NOT jfirst_N70259) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70244 := FALSE;
+        jfirst_N70259 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -85,7 +85,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+        SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         IF (jexc # 0) THEN
             BREAK;
         END;

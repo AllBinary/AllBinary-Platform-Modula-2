@@ -78,7 +78,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_gameMidletEventListener := l_eventListenerInterface;
-    jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject);
+    jm_onGameEnd_1__hO__xAllBinaryEventObject(l_gameMidletEventListener, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

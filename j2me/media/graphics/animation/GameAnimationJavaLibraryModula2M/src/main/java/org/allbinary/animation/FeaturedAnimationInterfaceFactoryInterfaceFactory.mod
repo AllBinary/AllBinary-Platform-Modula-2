@@ -87,7 +87,7 @@ VAR
     l_scale : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69182 : BOOLEAN;
+    jfirst_N69194 : BOOLEAN;
     l_featureInterface : INTEGER64;
     l_rectangle : INTEGER64;
 BEGIN
@@ -111,12 +111,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N69182 := TRUE;
+    jfirst_N69194 := TRUE;
     LOOP
-        IF (NOT jfirst_N69182) THEN
+        IF (NOT jfirst_N69194) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N69182 := FALSE;
+        jfirst_N69194 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -168,7 +168,7 @@ VAR
     l_featureInterface : INTEGER64;
     l_animationInterfaceFactoryInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70174 : BOOLEAN;
+    jfirst_N70186 : BOOLEAN;
     l_NO_ANIMATION_AVAILABLE_FROM : INTEGER64;
     l_FOR_FACTORIES : INTEGER64;
     l_FOR_RESOURCE : INTEGER64;
@@ -176,9 +176,9 @@ VAR
     l_RESOURCES_LABEL : INTEGER64;
     l_stringBuffer : INTEGER64;
     l_size2 : INTEGER64;
-    jfirst_N71419 : BOOLEAN;
-    jfirst_N71660 : BOOLEAN;
-    jfirst_N70538 : BOOLEAN;
+    jfirst_N71431 : BOOLEAN;
+    jfirst_N71672 : BOOLEAN;
+    jfirst_N70550 : BOOLEAN;
     l_result : INTEGER64;
 BEGIN
     l_resource := p_resource;
@@ -197,12 +197,12 @@ BEGIN
     l_featureInterface := 0;
     l_animationInterfaceFactoryInterface := 0;
     l_index := 0;
-    jfirst_N70174 := TRUE;
+    jfirst_N70186 := TRUE;
     LOOP
-        IF (NOT jfirst_N70174) THEN
+        IF (NOT jfirst_N70186) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70174 := FALSE;
+        jfirst_N70186 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -211,7 +211,7 @@ BEGIN
             BREAK;
         END;
         IF jt(jm_isFeature_0(l_featureInterface)) THEN
-            jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface);
+            jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -262,12 +262,12 @@ BEGIN
             RETURN 0;
         END;
         l_index := 0;
-        jfirst_N71419 := TRUE;
+        jfirst_N71431 := TRUE;
         LOOP
-            IF (NOT jfirst_N71419) THEN
+            IF (NOT jfirst_N71431) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N71419 := FALSE;
+            jfirst_N71431 := FALSE;
             IF (NOT jt(jb((l_index < l_size2)))) THEN
                 BREAK;
             END;
@@ -292,12 +292,12 @@ BEGIN
             RETURN 0;
         END;
         l_index := 0;
-        jfirst_N71660 := TRUE;
+        jfirst_N71672 := TRUE;
         LOOP
-            IF (NOT jfirst_N71660) THEN
+            IF (NOT jfirst_N71672) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N71660 := FALSE;
+            jfirst_N71672 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -310,7 +310,7 @@ BEGIN
                 BREAK;
             END;
             IF jt(jm_isFeature_0(l_featureInterface)) THEN
-                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface));
+                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface));
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -341,12 +341,12 @@ BEGIN
             RETURN 0;
         END;
         l_index := 0;
-        jfirst_N70538 := TRUE;
+        jfirst_N70550 := TRUE;
         LOOP
-            IF (NOT jfirst_N70538) THEN
+            IF (NOT jfirst_N70550) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N70538 := FALSE;
+            jfirst_N70550 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;

@@ -63,7 +63,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation);
+    PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -72,7 +72,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_save_1__hO(this, l_abeClientInformation);
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

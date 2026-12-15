@@ -61,7 +61,7 @@ BEGIN
     l_layerInterface := p_layerInterface;
     l_index := p_index;
     l_artificialIntelligenceCompositeInterface := l_layerInterface;
-    jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
+    jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

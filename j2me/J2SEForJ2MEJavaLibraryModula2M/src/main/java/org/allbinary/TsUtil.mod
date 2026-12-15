@@ -160,7 +160,7 @@ VAR
 BEGIN
     l_anyType := p_anyType;
     l_object2 := p_object2;
-    RETURN jm_equals_1__hO(l_anyType, l_object2);
+    RETURN jm_equals_1__hO__xAny(l_anyType, l_object2);
     RETURN 0;
 END TsUtil__m_equalsNotstring_2__pOO;
 PROCEDURE TsUtil__m_getClassClassLoader_1__pO(this : INTEGER64; p_anyType : INTEGER64) : INTEGER64;

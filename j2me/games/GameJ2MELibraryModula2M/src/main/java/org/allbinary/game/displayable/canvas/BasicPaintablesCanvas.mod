@@ -69,10 +69,10 @@ PROCEDURE BasicPaintablesCanvas__m_paint_1__pO(this : INTEGER64; p_graphics : IN
 VAR
     l_graphics : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N78999 : BOOLEAN;
+    jfirst_N79104 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
-    jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -81,16 +81,16 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1));
-    jfirst_N78999 := TRUE;
+    jfirst_N79104 := TRUE;
     LOOP
-        IF (NOT jfirst_N78999) THEN
+        IF (NOT jfirst_N79104) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N78999 := FALSE;
+        jfirst_N79104 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
+        jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -98,7 +98,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

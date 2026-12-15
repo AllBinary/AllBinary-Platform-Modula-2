@@ -84,7 +84,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this);
+    jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this), this);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

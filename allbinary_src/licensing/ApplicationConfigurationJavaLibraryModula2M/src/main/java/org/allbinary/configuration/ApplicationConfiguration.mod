@@ -208,7 +208,7 @@ VAR
     l_fileOutputStream : INTEGER64;
     l_dataOutputStream : INTEGER64;
     l_e : INTEGER64;
-    jsave_N73076 : INTEGER64;
+    jsave_N73196 : INTEGER64;
 BEGIN
     l_closeable := NullCloseable__sget_NULL_CLOSEABLE();
     LOOP
@@ -276,14 +276,14 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N73076 := jexc;
+    jsave_N73196 := jexc;
     jexc := 0;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable);
+    jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N73076;
+        jexc := jsave_N73196;
     END;
     IF (jexc # 0) THEN
         RETURN 0;
@@ -301,7 +301,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        IF jt(jm_isFeature_1__hO(l_features, l_gameFeature)) THEN
+        IF jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) THEN
             IF jt(jnot(jm_isFullscreen_0(this))) THEN
                 jm_setFullscreen_1__hZ(this, 1);
                 IF (jexc # 0) THEN

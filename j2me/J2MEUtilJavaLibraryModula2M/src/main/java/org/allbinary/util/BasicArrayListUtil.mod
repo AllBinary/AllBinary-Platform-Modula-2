@@ -87,7 +87,7 @@ VAR
     l_i_random : INTEGER64;
 BEGIN
     l_list := p_list;
-    l_i_random := jm_getRandomIndex_1__hO(this, l_list);
+    l_i_random := jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -110,7 +110,7 @@ VAR
     l_size : INTEGER64;
     l_secondSwapIndex : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N68128 : BOOLEAN;
+    jfirst_N68114 : BOOLEAN;
 BEGIN
     l_list := p_list;
     l_lastMinusOneIndex := ji((jm_size_0(l_list) - 2));
@@ -121,12 +121,12 @@ BEGIN
     l_size := jidiv(l_lastMinusOneIndex, 2);
     l_secondSwapIndex := 0;
     l_index := 0;
-    jfirst_N68128 := TRUE;
+    jfirst_N68114 := TRUE;
     LOOP
-        IF (NOT jfirst_N68128) THEN
+        IF (NOT jfirst_N68114) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N68128 := FALSE;
+        jfirst_N68114 := FALSE;
         IF (NOT jt(jb((l_index <= l_size)))) THEN
             BREAK;
         END;
@@ -139,7 +139,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_addAt_2__hIO(l_list, ji((l_secondSwapIndex + 1)), l_temp);
+        jm_addAt_2__hIO__xint_Any(l_list, ji((l_secondSwapIndex + 1)), l_temp);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -156,7 +156,7 @@ VAR
     l_size : INTEGER64;
     l_stringBuffer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N68654 : BOOLEAN;
+    jfirst_N68640 : BOOLEAN;
     l_usedList : INTEGER64;
 BEGIN
     l_list := p_list;
@@ -178,12 +178,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((l_size - 1));
-    jfirst_N68654 := TRUE;
+    jfirst_N68640 := TRUE;
     LOOP
-        IF (NOT jfirst_N68654) THEN
+        IF (NOT jfirst_N68640) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N68654 := FALSE;
+        jfirst_N68640 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -263,7 +263,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list);
+    jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

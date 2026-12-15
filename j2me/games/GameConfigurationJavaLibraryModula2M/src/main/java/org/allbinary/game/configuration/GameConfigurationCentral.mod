@@ -180,7 +180,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation);
+        jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -197,7 +197,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_value := jm_get_1__hO(l_hashtable, l_anyType);
+            l_value := jm_get_1__hO__xAny(l_hashtable, l_anyType);
             IF (jexc # 0) THEN
                 BREAK;
             END;

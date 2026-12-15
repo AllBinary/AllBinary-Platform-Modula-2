@@ -77,7 +77,7 @@ VAR
     l_indexString : INTEGER64;
     l_stringBuffer : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N82500 : BOOLEAN;
+    jfirst_N82586 : BOOLEAN;
     l_soundInterface : INTEGER64;
 BEGIN
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_INIT(Sounds__uget_commonStrings(this)));
@@ -111,12 +111,12 @@ BEGIN
         RETURN 0;
     END;
     l_i := 0;
-    jfirst_N82500 := TRUE;
+    jfirst_N82586 := TRUE;
     LOOP
-        IF (NOT jfirst_N82500) THEN
+        IF (NOT jfirst_N82586) THEN
             l_i := ji((l_i + 1));
         END;
-        jfirst_N82500 := FALSE;
+        jfirst_N82586 := FALSE;
         IF (NOT jt(jb((l_i < jr_alen(l_soundInterfaceArray))))) THEN
             BREAK;
         END;
@@ -186,7 +186,7 @@ VAR
     l_progressCanvas : INTEGER64;
     l_player : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N83457 : BOOLEAN;
+    jfirst_N83543 : BOOLEAN;
 BEGIN
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this)));
     IF (jexc # 0) THEN
@@ -202,12 +202,12 @@ BEGIN
     END;
     l_player := 0;
     l_index := 0;
-    jfirst_N83457 := TRUE;
+    jfirst_N83543 := TRUE;
     LOOP
-        IF (NOT jfirst_N83457) THEN
+        IF (NOT jfirst_N83543) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N83457 := FALSE;
+        jfirst_N83543 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_soundInterfaceArray))))) THEN
             BREAK;
         END;
@@ -239,7 +239,7 @@ VAR
     l_progressCanvas : INTEGER64;
     l_player : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N83962 : BOOLEAN;
+    jfirst_N84048 : BOOLEAN;
 BEGIN
     jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this)));
     IF (jexc # 0) THEN
@@ -255,12 +255,12 @@ BEGIN
     END;
     l_player := 0;
     l_index := 0;
-    jfirst_N83962 := TRUE;
+    jfirst_N84048 := TRUE;
     LOOP
-        IF (NOT jfirst_N83962) THEN
+        IF (NOT jfirst_N84048) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N83962 := FALSE;
+        jfirst_N84048 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_soundInterfaceArray))))) THEN
             BREAK;
         END;

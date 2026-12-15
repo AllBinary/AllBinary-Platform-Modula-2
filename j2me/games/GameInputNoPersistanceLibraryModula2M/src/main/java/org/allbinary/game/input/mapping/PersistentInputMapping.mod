@@ -135,7 +135,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_save_1__hO(this, l_abeClientInformation);
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -146,11 +146,11 @@ VAR
     l_abeClientInformation : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
-    jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+    jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_save_1__hO(this, l_abeClientInformation);
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -189,7 +189,7 @@ VAR
     l_mappedToInput : INTEGER64;
     l_gameActionInput : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N72047 : BOOLEAN;
+    jfirst_N72090 : BOOLEAN;
     l_stringBuffer : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
@@ -198,7 +198,7 @@ BEGIN
         RETURN 0;
     END;
     LOOP
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -211,15 +211,15 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+        jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_setDefault_1__hO(this, l_abeClientInformation);
+        jm_setDefault_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -241,12 +241,12 @@ BEGIN
     l_mappedToInput := 0;
     l_gameActionInput := 0;
     l_index := 0;
-    jfirst_N72047 := TRUE;
+    jfirst_N72090 := TRUE;
     LOOP
-        IF (NOT jfirst_N72047) THEN
+        IF (NOT jfirst_N72090) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N72047 := FALSE;
+        jfirst_N72090 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -258,17 +258,17 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        WHILE jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)) DO
-            l_mappedToInput := jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration);
+        WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)) DO
+            l_mappedToInput := jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration);
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_gameActionInput := jm_get_1__hO(l_hashtable, l_mappedToInput);
+            l_gameActionInput := jm_get_1__hO__xInput(l_hashtable, l_mappedToInput);
             IF (jexc # 0) THEN
                 BREAK;
             END;
             l_totalMappedTo := ji((l_totalMappedTo + 1));
-            jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
+            jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
             IF (jexc # 0) THEN
                 BREAK;
             END;

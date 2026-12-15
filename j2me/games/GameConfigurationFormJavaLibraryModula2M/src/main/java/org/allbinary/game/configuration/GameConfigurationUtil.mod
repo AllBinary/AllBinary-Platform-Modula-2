@@ -102,7 +102,7 @@ VAR
 BEGIN
     l_gameOptionsForm := p_gameOptionsForm;
     l_gauge := p_gauge;
-    jm_update_1__hO(this, l_gauge);
+    jm_update_1__hO__xGameConfigurationGauge(this, l_gauge);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -114,7 +114,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration);
+    jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -178,7 +178,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setValue_1__hO(l_gameConfiguration, l_value);
+    jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -242,7 +242,7 @@ VAR
     l_gameConfigurationCentral : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79827 : BOOLEAN;
+    jfirst_N81035 : BOOLEAN;
     l_item : INTEGER64;
     l_gauge : INTEGER64;
     l_name : INTEGER64;
@@ -284,12 +284,12 @@ BEGIN
             RETURN 0;
         END;
         l_index := 0;
-        jfirst_N79827 := TRUE;
+        jfirst_N81035 := TRUE;
         LOOP
-            IF (NOT jfirst_N79827) THEN
+            IF (NOT jfirst_N81035) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N79827 := FALSE;
+            jfirst_N81035 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;

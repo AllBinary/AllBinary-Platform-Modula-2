@@ -110,7 +110,7 @@ VAR
     l_numberOfLicenseServers : INTEGER64;
     l_licenseServerCrypted : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71528 : BOOLEAN;
+    jfirst_N71648 : BOOLEAN;
     l_e : INTEGER64;
 BEGIN
     l_initData := p_initData;
@@ -147,12 +147,12 @@ BEGIN
         END;
         l_licenseServerCrypted := 0;
         l_index := 0;
-        jfirst_N71528 := TRUE;
+        jfirst_N71648 := TRUE;
         LOOP
-            IF (NOT jfirst_N71528) THEN
+            IF (NOT jfirst_N71648) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N71528 := FALSE;
+            jfirst_N71648 := FALSE;
             IF (NOT jt(jb((l_index < l_numberOfLicenseServers)))) THEN
                 BREAK;
             END;
@@ -210,7 +210,7 @@ VAR
     l_NEXT_FILE : INTEGER64;
     l_licenseServerDecoded : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N72911 : BOOLEAN;
+    jfirst_N73031 : BOOLEAN;
     l_e : INTEGER64;
     l_e2 : INTEGER64;
 BEGIN
@@ -266,12 +266,12 @@ BEGIN
             END;
             l_licenseServerDecoded := 0;
             l_index := 0;
-            jfirst_N72911 := TRUE;
+            jfirst_N73031 := TRUE;
             LOOP
-                IF (NOT jfirst_N72911) THEN
+                IF (NOT jfirst_N73031) THEN
                     l_index := ji((l_index + 1));
                 END;
-                jfirst_N72911 := FALSE;
+                jfirst_N73031 := FALSE;
                 IF (NOT jt(jb((l_index < l_numberOfLicenseServers)))) THEN
                     BREAK;
                 END;

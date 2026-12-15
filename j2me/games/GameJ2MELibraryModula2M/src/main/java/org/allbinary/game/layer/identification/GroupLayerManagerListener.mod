@@ -87,7 +87,7 @@ VAR
     l_groupList : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71357 : BOOLEAN;
+    jfirst_N72567 : BOOLEAN;
 BEGIN
     l_groupList := 0;
     l_size := jm_size_0(GroupLayerManagerListener__uget_list(this));
@@ -95,12 +95,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((l_size - 1));
-    jfirst_N71357 := TRUE;
+    jfirst_N72567 := TRUE;
     LOOP
-        IF (NOT jfirst_N71357) THEN
+        IF (NOT jfirst_N72567) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N71357 := FALSE;
+        jfirst_N72567 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -194,7 +194,7 @@ VAR
     l_id : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N72390 : BOOLEAN;
+    jfirst_N73600 : BOOLEAN;
     l_groupSize : INTEGER64;
 BEGIN
     l_groupInterface := p_groupInterface;
@@ -207,12 +207,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((l_size - 1));
-    jfirst_N72390 := TRUE;
+    jfirst_N73600 := TRUE;
     LOOP
-        IF (NOT jfirst_N72390) THEN
+        IF (NOT jfirst_N73600) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N72390 := FALSE;
+        jfirst_N73600 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -245,10 +245,10 @@ VAR
     l_groupInterface : INTEGER64;
     l_groupId : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N72862 : BOOLEAN;
+    jfirst_N74072 : BOOLEAN;
     l_size2 : INTEGER64;
     l_index2 : INTEGER64;
-    jfirst_N72978 : BOOLEAN;
+    jfirst_N74188 : BOOLEAN;
 BEGIN
     l_id := p_id;
     l_excludeGroupList := p_excludeGroupList;
@@ -260,12 +260,12 @@ BEGIN
     l_groupInterface := 0;
     l_groupId := 0;
     l_index := ji((l_size - 1));
-    jfirst_N72862 := TRUE;
+    jfirst_N74072 := TRUE;
     LOOP
-        IF (NOT jfirst_N72862) THEN
+        IF (NOT jfirst_N74072) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N72862 := FALSE;
+        jfirst_N74072 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -275,12 +275,12 @@ BEGIN
         END;
         l_size2 := jr_alen(l_groupInterfaceArray);
         l_index2 := 0;
-        jfirst_N72978 := TRUE;
+        jfirst_N74188 := TRUE;
         LOOP
-            IF (NOT jfirst_N72978) THEN
+            IF (NOT jfirst_N74188) THEN
                 l_index2 := ji((l_index2 + 1));
             END;
-            jfirst_N72978 := FALSE;
+            jfirst_N74188 := FALSE;
             IF (NOT jt(jb((l_index2 < l_size2)))) THEN
                 BREAK;
             END;
@@ -312,7 +312,7 @@ VAR
     l_maxSize : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73379 : BOOLEAN;
+    jfirst_N74589 : BOOLEAN;
     l_groupSize : INTEGER64;
 BEGIN
     l_excludeGroupList := p_excludeGroupList;
@@ -322,16 +322,16 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((l_size - 1));
-    jfirst_N73379 := TRUE;
+    jfirst_N74589 := TRUE;
     LOOP
-        IF (NOT jfirst_N73379) THEN
+        IF (NOT jfirst_N74589) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N73379 := FALSE;
+        jfirst_N74589 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        IF jt(jnot(jm_isIdInList_2__hIO(this, l_index, l_excludeGroupList))) THEN
+        IF jt(jnot(jm_isIdInList_2__hIO__xint_BasicArrayList(this, l_index, l_excludeGroupList))) THEN
             l_groupSize := jm_getGroupSizeById_1__hI(this, l_index);
             IF (jexc # 0) THEN
                 BREAK;
@@ -353,7 +353,7 @@ VAR
 BEGIN
     l_total := p_total;
     WHILE jt(jb((jm_size_0(GroupLayerManagerListener__uget_list(this)) <= ji((l_total + 1))))) DO
-        jm_add_1__hO(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0());
+        jm_add_1__hO__xBasicArrayListD(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0());
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -383,7 +383,7 @@ VAR
     l_id : INTEGER64;
     l_groupList : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74131 : BOOLEAN;
+    jfirst_N75341 : BOOLEAN;
 BEGIN
     l_layerManagerEvent := p_layerManagerEvent;
     l_layerInterface := jm_getLayerInterface_0(l_layerManagerEvent);
@@ -398,12 +398,12 @@ BEGIN
     l_id := 0;
     l_groupList := 0;
     l_index := 0;
-    jfirst_N74131 := TRUE;
+    jfirst_N75341 := TRUE;
     LOOP
-        IF (NOT jfirst_N74131) THEN
+        IF (NOT jfirst_N75341) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N74131 := FALSE;
+        jfirst_N75341 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -421,8 +421,8 @@ BEGIN
                 BREAK;
             END;
         END;
-        IF jt(jnot(jm_contains_1__hO(l_groupList, l_layerInterface))) THEN
-            jm_add_1__hO(l_groupList, l_layerInterface);
+        IF jt(jnot(jm_contains_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface))) THEN
+            jm_add_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -443,7 +443,7 @@ VAR
     l_id : INTEGER64;
     l_groupList : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74796 : BOOLEAN;
+    jfirst_N76006 : BOOLEAN;
 BEGIN
     l_layerManagerEvent := p_layerManagerEvent;
     l_layerInterface := jm_getLayerInterface_0(l_layerManagerEvent);
@@ -458,12 +458,12 @@ BEGIN
     l_id := 0;
     l_groupList := 0;
     l_index := 0;
-    jfirst_N74796 := TRUE;
+    jfirst_N76006 := TRUE;
     LOOP
-        IF (NOT jfirst_N74796) THEN
+        IF (NOT jfirst_N76006) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N74796 := FALSE;
+        jfirst_N76006 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -475,7 +475,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_remove_1__hO(l_groupList, l_layerInterface);
+        jm_remove_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -493,7 +493,7 @@ VAR
     l_TOTAL_LABEL : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75334 : BOOLEAN;
+    jfirst_N76544 : BOOLEAN;
     l_groupList : INTEGER64;
 BEGIN
     l_stringBuffer := StringMaker__new_0();
@@ -514,12 +514,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := ji((l_size - 1));
-    jfirst_N75334 := TRUE;
+    jfirst_N76544 := TRUE;
     LOOP
-        IF (NOT jfirst_N75334) THEN
+        IF (NOT jfirst_N76544) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N75334 := FALSE;
+        jfirst_N76544 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;

@@ -90,7 +90,7 @@ BEGIN
     l_operatingSystemInterface := p_operatingSystemInterface;
     LOOP
         IF jt(jb((SystemHardwareFactory__uget_hardwareInterface(this) = NoHardware__s_getInstance_0()))) THEN
-            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
+            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
             IF (jexc # 0) THEN
                 BREAK;
             END;

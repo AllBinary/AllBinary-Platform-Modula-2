@@ -115,8 +115,8 @@ VAR
 BEGIN
     GameFeatureItemStateListener__clinit();
     l_gameFeature := p_gameFeature;
-    IF jt(jnot(jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) THEN
-        jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature);
+    IF jt(jnot(jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) THEN
+        jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -152,12 +152,12 @@ BEGIN
                 BREAK;
             END;
             IF jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) THEN
-                jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item);
+                jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
             ELSE
-                jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item);
+                jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;

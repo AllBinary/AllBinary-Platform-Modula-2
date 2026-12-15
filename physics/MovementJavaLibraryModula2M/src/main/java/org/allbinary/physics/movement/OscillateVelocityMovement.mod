@@ -65,7 +65,7 @@ VAR
     l_layer : INTEGER64;
 BEGIN
     l_layer := p_layer;
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

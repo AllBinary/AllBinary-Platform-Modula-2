@@ -80,7 +80,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+        jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
         IF (jexc # 0) THEN
             BREAK;
         END;

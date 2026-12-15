@@ -89,18 +89,18 @@ BEGIN
     END;
     l_keyCanBeNull := 0;
     l_valueCanBeNull := 0;
-    WHILE jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) DO
-        l_keyCanBeNull := jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
+    WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) DO
+        l_keyCanBeNull := jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_valueCanBeNull := jm_get_1__hO(l_hashtable, l_keyCanBeNull);
+        l_valueCanBeNull := jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull);
         IF (jexc # 0) THEN
             BREAK;
         END;
         IF jt(jb((l_valueCanBeNull = 0))) THEN
         ELSE
-            jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
+            jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -128,8 +128,8 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    WHILE jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) DO
-        jr_aset(l_objectArray, jr_postinc(l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+    WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) DO
+        jr_aset(l_objectArray, jr_postinc(l_index), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -155,8 +155,8 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    WHILE jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) DO
-        jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+    WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) DO
+        jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
         IF (jexc # 0) THEN
             BREAK;
         END;

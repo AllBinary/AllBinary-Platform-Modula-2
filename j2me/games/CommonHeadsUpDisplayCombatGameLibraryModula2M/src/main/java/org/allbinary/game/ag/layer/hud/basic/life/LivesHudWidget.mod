@@ -84,7 +84,7 @@ VAR
     jfirst_N69809 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -117,7 +117,7 @@ VAR
     l_displayChangeEvent : INTEGER64;
 BEGIN
     l_displayChangeEvent := p_displayChangeEvent;
-    BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent);
+    BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -143,7 +143,7 @@ VAR
     jfirst_N70275 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -154,7 +154,7 @@ BEGIN
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
-        jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
+        jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
         IF (jexc # 0) THEN
             BREAK;
         END;

@@ -85,7 +85,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics);
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -104,7 +104,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -119,7 +119,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

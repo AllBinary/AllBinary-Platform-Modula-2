@@ -136,7 +136,7 @@ BEGIN
     END;
     jsave_N69233 := jexc;
     jexc := 0;
-    jm_close_1__hO(this, l_outputStream);
+    jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -134,7 +134,7 @@ VAR
     l_highScores : INTEGER64;
     l_highScoresAsString : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N80081 : BOOLEAN;
+    jfirst_N80167 : BOOLEAN;
 BEGIN
     jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str("saveHighScore"));
     IF (jexc # 0) THEN
@@ -155,12 +155,12 @@ BEGIN
     l_highScores := 0;
     l_highScoresAsString := 0;
     l_index := 0;
-    jfirst_N80081 := TRUE;
+    jfirst_N80167 := TRUE;
     LOOP
-        IF (NOT jfirst_N80081) THEN
+        IF (NOT jfirst_N80167) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N80081 := FALSE;
+        jfirst_N80167 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

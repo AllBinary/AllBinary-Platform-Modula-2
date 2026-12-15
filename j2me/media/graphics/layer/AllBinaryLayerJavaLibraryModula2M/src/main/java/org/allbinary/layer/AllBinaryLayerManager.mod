@@ -84,17 +84,17 @@ PROCEDURE AllBinaryLayerManager__m_log_0(this : INTEGER64) : INTEGER64;
 VAR
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70008 : BOOLEAN;
+    jfirst_N70023 : BOOLEAN;
     l_layerProcessorInterface : INTEGER64;
 BEGIN
     l_size := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
     l_index := 0;
-    jfirst_N70008 := TRUE;
+    jfirst_N70023 := TRUE;
     LOOP
-        IF (NOT jfirst_N70008) THEN
+        IF (NOT jfirst_N70023) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70008 := FALSE;
+        jfirst_N70023 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -113,12 +113,12 @@ VAR
     l_layerInterface : INTEGER64;
 BEGIN
     l_layerInterface := p_layerInterface;
-    IF jt(jnot(jm_contains_1__hO(this, l_layerInterface))) THEN
-        jm_appendProcessors_1__hO(this, l_layerInterface);
+    IF jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface))) THEN
+        jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        LayerManager__m_append_1__hO(this, l_layerInterface);
+        LayerManager__m_append_1__hO__xAllBinaryLayer(this, l_layerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -132,12 +132,12 @@ VAR
 BEGIN
     l_layerInterface := p_layerInterface;
     l_index := p_index;
-    IF jt(jnot(jm_contains_1__hO(this, l_layerInterface))) THEN
-        jm_appendProcessors_1__hO(this, l_layerInterface);
+    IF jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface))) THEN
+        jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        LayerManager__m_appendAt_2__hOI(this, l_layerInterface, l_index);
+        LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -149,10 +149,10 @@ VAR
     l_layerInterface : INTEGER64;
     l_layerProcessorInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70619 : BOOLEAN;
+    jfirst_N70634 : BOOLEAN;
 BEGIN
     l_layerInterface := p_layerInterface;
-    jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface);
+    jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -162,9 +162,9 @@ BEGIN
     END;
     l_layerProcessorInterface := 0;
     l_index := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
-    jfirst_N70619 := TRUE;
+    jfirst_N70634 := TRUE;
     LOOP
-        jfirst_N70619 := FALSE;
+        jfirst_N70634 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -172,8 +172,8 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jm_isProcessorLayer_1__hO(l_layerProcessorInterface, l_layerInterface)) THEN
-            jm_append_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
+        IF jt(jm_isProcessorLayer_1__hO__xAllBinaryLayer(l_layerProcessorInterface, l_layerInterface)) THEN
+            jm_append_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -189,10 +189,10 @@ VAR
     l_layerInterface : INTEGER64;
     l_layerProcessorInterface : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70987 : BOOLEAN;
+    jfirst_N71002 : BOOLEAN;
 BEGIN
     l_layerInterface := p_layerInterface;
-    jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface);
+    jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -202,9 +202,9 @@ BEGIN
     END;
     l_layerProcessorInterface := 0;
     l_index := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
-    jfirst_N70987 := TRUE;
+    jfirst_N71002 := TRUE;
     LOOP
-        jfirst_N70987 := FALSE;
+        jfirst_N71002 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -212,7 +212,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_remove_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
+        jm_remove_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -220,7 +220,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    LayerManager__m_remove_1__hO(this, l_layerInterface);
+    LayerManager__m_remove_1__hO__xAllBinaryLayer(this, l_layerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -231,17 +231,17 @@ VAR
     l_layerProcessorInterface : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71317 : BOOLEAN;
+    jfirst_N71332 : BOOLEAN;
 BEGIN
     l_layerProcessorInterface := 0;
     l_size := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
     l_index := 0;
-    jfirst_N71317 := TRUE;
+    jfirst_N71332 := TRUE;
     LOOP
-        IF (NOT jfirst_N71317) THEN
+        IF (NOT jfirst_N71332) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71317 := FALSE;
+        jfirst_N71332 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -264,17 +264,17 @@ VAR
     l_layerProcessorInterface : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71574 : BOOLEAN;
+    jfirst_N71589 : BOOLEAN;
 BEGIN
     l_layerProcessorInterface := 0;
     l_size := jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this));
     l_index := 0;
-    jfirst_N71574 := TRUE;
+    jfirst_N71589 := TRUE;
     LOOP
-        IF (NOT jfirst_N71574) THEN
+        IF (NOT jfirst_N71589) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71574 := FALSE;
+        jfirst_N71589 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

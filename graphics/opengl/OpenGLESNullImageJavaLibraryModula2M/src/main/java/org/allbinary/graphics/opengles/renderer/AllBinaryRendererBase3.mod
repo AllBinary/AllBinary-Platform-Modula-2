@@ -66,7 +66,7 @@ BEGIN
             BREAK;
         END;
         IF jt(jb((l_openGLESImage # 0))) THEN
-            jm_set_1__hO(l_openGLESImage, l_gl);
+            jm_set_1__hO__xGL10(l_openGLESImage, l_gl);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -82,7 +82,7 @@ VAR
     l_image : INTEGER64;
 BEGIN
     l_image := p_image;
-    jm_add_1__hO(AllBinaryRendererBase3__uget_list(this), l_image);
+    jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

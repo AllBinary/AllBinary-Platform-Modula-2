@@ -34,7 +34,7 @@ VAR
     l_file : INTEGER64;
 BEGIN
     l_file := p_file;
-    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

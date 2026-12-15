@@ -92,7 +92,7 @@ BEGIN
         RETURN 0;
     END;
     LogConfigTypeFactory__initFields(this);
-    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this));
+    jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

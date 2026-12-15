@@ -86,7 +86,7 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jb((l_eventListenerInterface # NullEventListener__sget_NULL_EVENT_LISTENER()))) THEN
-        jm_addListenerInterface_1__hO(this, l_eventListenerInterface);
+        jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -111,7 +111,7 @@ BEGIN
         RETURN 0;
     END;
     l_gameNotificationListenerInterface := l_eventListenerInterface;
-    jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject);
+    jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

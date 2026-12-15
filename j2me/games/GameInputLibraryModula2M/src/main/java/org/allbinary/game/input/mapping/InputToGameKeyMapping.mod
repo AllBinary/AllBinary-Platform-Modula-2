@@ -103,15 +103,15 @@ END InputToGameKeyMapping__new_0;
 PROCEDURE InputToGameKeyMapping__m_clear_0(this : INTEGER64) : INTEGER64;
 VAR
     l_index : INTEGER64;
-    jfirst_N75509 : BOOLEAN;
+    jfirst_N75587 : BOOLEAN;
 BEGIN
     l_index := ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1));
-    jfirst_N75509 := TRUE;
+    jfirst_N75587 := TRUE;
     LOOP
-        IF (NOT jfirst_N75509) THEN
+        IF (NOT jfirst_N75587) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N75509 := FALSE;
+        jfirst_N75587 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -141,17 +141,17 @@ PROCEDURE InputToGameKeyMapping__m_addMapping_1__pO(this : INTEGER64; p_inputToG
 VAR
     l_inputToGameKeyMapping : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75745 : BOOLEAN;
+    jfirst_N75823 : BOOLEAN;
     l_input : INTEGER64;
 BEGIN
     l_inputToGameKeyMapping := p_inputToGameKeyMapping;
     l_index := ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1));
-    jfirst_N75745 := TRUE;
+    jfirst_N75823 := TRUE;
     LOOP
-        IF (NOT jfirst_N75745) THEN
+        IF (NOT jfirst_N75823) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N75745 := FALSE;
+        jfirst_N75823 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -160,7 +160,7 @@ BEGIN
             BREAK;
         END;
         IF jt(jb((l_input # jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this))))) THEN
-            jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input));
+            jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input));
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -176,18 +176,18 @@ VAR
     l_input : INTEGER64;
     l_list : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N76064 : BOOLEAN;
+    jfirst_N76142 : BOOLEAN;
     l_mappedToInput : INTEGER64;
 BEGIN
     l_input := p_input;
     l_list := p_list;
     l_index := ji((jm_size_0(l_list) - 1));
-    jfirst_N76064 := TRUE;
+    jfirst_N76142 := TRUE;
     LOOP
-        IF (NOT jfirst_N76064) THEN
+        IF (NOT jfirst_N76142) THEN
             l_index := ji((l_index - 1));
         END;
-        jfirst_N76064 := FALSE;
+        jfirst_N76142 := FALSE;
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
@@ -195,7 +195,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_add_2__hOO(this, l_input, l_mappedToInput);
+        jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -212,11 +212,11 @@ VAR
 BEGIN
     l_input := p_input;
     l_mappedToInput := p_mappedToInput;
-    InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput);
+    InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_set_2__hOO(this, l_input, l_mappedToInput);
+    jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -229,11 +229,11 @@ VAR
 BEGIN
     l_input := p_input;
     l_mappedToInput := p_mappedToInput;
-    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(" == ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str("InputToGameKeyMapping::remove"));
+    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(" == ")), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str("InputToGameKeyMapping::remove"));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput);
+    InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -274,7 +274,7 @@ VAR
     l_list : INTEGER64;
     l_inputFactory : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77178 : BOOLEAN;
+    jfirst_N77256 : BOOLEAN;
     l_input : INTEGER64;
 BEGIN
     l_id := p_id;
@@ -287,12 +287,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N77178 := TRUE;
+    jfirst_N77256 := TRUE;
     LOOP
-        IF (NOT jfirst_N77178) THEN
+        IF (NOT jfirst_N77256) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N77178 := FALSE;
+        jfirst_N77256 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)))))) THEN
             BREAK;
         END;
@@ -302,7 +302,7 @@ BEGIN
                 BREAK;
             END;
             IF jt(jb((l_input # 0))) THEN
-                jm_add_1__hO(l_list, l_input);
+                jm_add_1__hO__xInput(l_list, l_input);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -353,15 +353,15 @@ VAR
     l_nextKey : INTEGER64;
     l_smallestKey : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N78087 : BOOLEAN;
+    jfirst_N78165 : BOOLEAN;
 BEGIN
     l_canvas := p_canvas;
     l_nextKey := 0;
     l_smallestKey := 0;
     l_index := jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-    jfirst_N78087 := TRUE;
+    jfirst_N78165 := TRUE;
     LOOP
-        jfirst_N78087 := FALSE;
+        jfirst_N78165 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -385,8 +385,8 @@ VAR
     l_negativePlatformToGameKeyMapping : INTEGER64;
     l_smallestKey : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N78612 : BOOLEAN;
-    jfirst_N78762 : BOOLEAN;
+    jfirst_N78690 : BOOLEAN;
+    jfirst_N78840 : BOOLEAN;
     l_t : INTEGER64;
 BEGIN
     l_canvas := p_canvas;
@@ -395,7 +395,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_smallestKey := jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas);
+        l_smallestKey := jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -409,9 +409,9 @@ BEGIN
                 BREAK;
             END;
             l_index := jr_alen(l_negativePlatformToGameKeyMapping);
-            jfirst_N78612 := TRUE;
+            jfirst_N78690 := TRUE;
             LOOP
-                jfirst_N78612 := FALSE;
+                jfirst_N78690 := FALSE;
                 IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
                     BREAK;
                 END;
@@ -426,9 +426,9 @@ BEGIN
             InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this, l_negativePlatformToGameKeyMapping);
         END;
         l_index := jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-        jfirst_N78762 := TRUE;
+        jfirst_N78840 := TRUE;
         LOOP
-            jfirst_N78762 := FALSE;
+            jfirst_N78840 := FALSE;
             IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
                 BREAK;
             END;

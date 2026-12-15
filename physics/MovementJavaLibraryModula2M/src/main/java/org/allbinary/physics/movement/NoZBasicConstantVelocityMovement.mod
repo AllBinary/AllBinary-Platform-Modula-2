@@ -50,7 +50,7 @@ BEGIN
         RETURN 0;
     END;
     NoZBasicConstantVelocityMovement__initFields(this);
-    jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal);
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

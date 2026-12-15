@@ -82,7 +82,7 @@ VAR
     l_list : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N83136 : BOOLEAN;
+    jfirst_N83214 : BOOLEAN;
     l_anyType : INTEGER64;
     l_key : INTEGER64;
     l_e : INTEGER64;
@@ -101,12 +101,12 @@ BEGIN
             BREAK;
         END;
         l_index := 0;
-        jfirst_N83136 := TRUE;
+        jfirst_N83214 := TRUE;
         LOOP
-            IF (NOT jfirst_N83136) THEN
+            IF (NOT jfirst_N83214) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N83136 := FALSE;
+            jfirst_N83214 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -114,7 +114,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+            l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
             IF (jexc # 0) THEN
                 BREAK;
             END;

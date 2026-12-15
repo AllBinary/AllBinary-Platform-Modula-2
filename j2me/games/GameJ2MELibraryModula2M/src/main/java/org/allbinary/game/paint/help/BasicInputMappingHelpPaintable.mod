@@ -117,7 +117,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_list := jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
+        l_list := jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -125,7 +125,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO(this, l_list)))));
+        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))));
         IF (jexc # 0) THEN
             BREAK;
         END;

@@ -55,7 +55,7 @@ VAR
 BEGIN
     DemoCanvasProgressUtil__clinit();
     l_demoCanvas := p_demoCanvas;
-    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0);
+    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(l_demoCanvas, 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -91,7 +91,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
+    jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

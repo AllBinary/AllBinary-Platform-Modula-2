@@ -83,7 +83,7 @@ VAR
 BEGIN
     l_file := p_file;
     l_childFilePath := p_childFilePath;
-    RETURN AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+    RETURN AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
     RETURN 0;
 END FileFactory__m_getInstance_2__pOS;
 PROCEDURE FileFactory__m_isFile_1__pS(this : INTEGER64; p_path : INTEGER64) : INTEGER64;

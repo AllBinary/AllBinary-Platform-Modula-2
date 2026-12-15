@@ -602,7 +602,7 @@ VAR
     l_anyType : INTEGER64;
 BEGIN
     l_anyType := p_anyType;
-    RETURN jb((jm_indexOf_1__hO(this, l_anyType) >= 0));
+    RETURN jb((jm_indexOf_1__hO__xAny(this, l_anyType) >= 0));
     RETURN 0;
 END BasicArrayList__m_contains_1__pO;
 PROCEDURE BasicArrayList__m_toArray_0(this : INTEGER64) : INTEGER64;
@@ -662,7 +662,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_add_1__hO(l_list, l_anyType);
+        jm_add_1__hO__xAny(l_list, l_anyType);
         IF (jexc # 0) THEN
             BREAK;
         END;

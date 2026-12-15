@@ -78,7 +78,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_add_1__hO(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput);
+        jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

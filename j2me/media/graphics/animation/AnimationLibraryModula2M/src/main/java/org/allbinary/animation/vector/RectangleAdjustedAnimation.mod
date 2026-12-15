@@ -52,7 +52,7 @@ BEGIN
     RectangleAdjustedAnimation__uset_height(this, l_height);
     RectangleAdjustedAnimation__uset_offsetX(this, l_offsetX);
     RectangleAdjustedAnimation__uset_offsetY(this, l_offsetY);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -135,7 +135,7 @@ VAR
     l_basicColor : INTEGER64;
 BEGIN
     l_basicColor := p_basicColor;
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

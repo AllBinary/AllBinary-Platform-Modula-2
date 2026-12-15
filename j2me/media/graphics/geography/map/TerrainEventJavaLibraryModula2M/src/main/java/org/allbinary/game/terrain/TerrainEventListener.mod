@@ -60,7 +60,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent);
+    jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(this), l_terrainEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

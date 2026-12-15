@@ -79,8 +79,8 @@ VAR
     l_layerInterface : INTEGER64;
 BEGIN
     l_layerInterface := p_layerInterface;
-    IF jt(jnot(jm_contains_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface))) THEN
-        jm_add_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface);
+    IF jt(jnot(jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface))) THEN
+        jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -104,11 +104,11 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -118,15 +118,15 @@ PROCEDURE ViewPositionEventHandler__m_fireEvent_1__pO(this : INTEGER64; p_eventO
 VAR
     l_eventObject : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69686 : BOOLEAN;
+    jfirst_N69701 : BOOLEAN;
     l_layerInterface : INTEGER64;
     l_e : INTEGER64;
 BEGIN
     l_eventObject := p_eventObject;
     l_index := jm_size_0(ViewPositionEventHandler__uget_list(this));
-    jfirst_N69686 := TRUE;
+    jfirst_N69701 := TRUE;
     LOOP
-        jfirst_N69686 := FALSE;
+        jfirst_N69701 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -135,7 +135,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_onChangeEvent_1__hO(l_layerInterface, l_eventObject);
+            jm_onChangeEvent_1__hO__xViewPositionEvent(l_layerInterface, l_eventObject);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -156,7 +156,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -171,7 +171,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_viewPositionEventListenerInterface := (l_eventListenerInterface);
-    jm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface, l_eventObject);
+    jm_onChangeEvent_1__hO__xViewPositionEvent(l_viewPositionEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

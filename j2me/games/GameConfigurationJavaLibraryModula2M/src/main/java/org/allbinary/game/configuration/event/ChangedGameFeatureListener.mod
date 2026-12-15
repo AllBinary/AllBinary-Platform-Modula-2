@@ -73,7 +73,7 @@ VAR
     l_gameConfiguration : INTEGER64;
 BEGIN
     l_gameConfiguration := p_gameConfiguration;
-    RETURN jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
+    RETURN jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
     RETURN 0;
 END ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO;
 

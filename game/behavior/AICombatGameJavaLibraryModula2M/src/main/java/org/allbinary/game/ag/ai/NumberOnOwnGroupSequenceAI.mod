@@ -78,7 +78,7 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index))) THEN
-        l_size := jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
+        l_size := jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -89,7 +89,7 @@ BEGIN
             END;
         END;
     END;
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

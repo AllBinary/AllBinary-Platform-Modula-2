@@ -40,7 +40,7 @@ BEGIN
         RETURN 0;
     END;
     BufferedLineReader__initFields(this);
-    BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))));
+    BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

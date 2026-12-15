@@ -86,7 +86,7 @@ VAR
     l_resourceStringArray : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75331 : BOOLEAN;
+    jfirst_N75556 : BOOLEAN;
 BEGIN
     l_key := p_key;
     l_gdResources := GDResources__s_getInstance_0();
@@ -96,12 +96,12 @@ BEGIN
     l_resourceStringArray := jgetf_resourceStringArray(l_gdResources);
     l_size := jr_alen(l_resourceStringArray);
     l_index := 0;
-    jfirst_N75331 := TRUE;
+    jfirst_N75556 := TRUE;
     LOOP
-        IF (NOT jfirst_N75331) THEN
+        IF (NOT jfirst_N75556) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75331 := FALSE;
+        jfirst_N75556 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -112,7 +112,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("unable to find key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)));
+    jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("unable to find key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -169,7 +169,7 @@ BEGIN
                 END;
                 ImageCache__uset_nextIndex(this, ji((ImageCache__uget_nextIndex(this) + 1)));
             END;
-            jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image);
+            jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -187,7 +187,7 @@ VAR
     l_e : INTEGER64;
 BEGIN
     l_key := p_key;
-    l_image := jm_getImage_1__hO(this, l_key);
+    l_image := jm_getImage_1__hO__xAny(this, l_key);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -196,18 +196,18 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        l_resourceInputStream := jm_getResourceAsStream_1__hO(l_resourceUtil, l_key);
+        l_resourceInputStream := jm_getResourceAsStream_1__hO__xString(l_resourceUtil, l_key);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
         IF jt(jb((l_resourceInputStream = 0))) THEN
-            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Image resource is not available for key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key)))));
+            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Image resource is not available for key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key)))));
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
         END;
         LOOP
-            l_image := jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream);
+            l_image := jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -220,7 +220,7 @@ BEGIN
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("InputStream: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)));
+            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("InputStream: ")), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_resourceInputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)));
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -240,7 +240,7 @@ BEGIN
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
-            l_image := jm_createImageFromInputStream_2__hOO(this, l_key, l_resourceInputStream);
+            l_image := jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;
@@ -255,7 +255,7 @@ BEGIN
                 RETURN 0;
             END;
         END;
-        jm_put_2__hOO(ImageCache__uget_hashtable(this), l_key, l_image);
+        jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this), l_key, l_image);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

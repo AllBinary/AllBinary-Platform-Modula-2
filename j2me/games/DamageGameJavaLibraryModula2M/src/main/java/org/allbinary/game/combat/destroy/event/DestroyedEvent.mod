@@ -48,7 +48,7 @@ BEGIN
         RETURN 0;
     END;
     DestroyedEvent__initFields(this);
-    jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas);
+    jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this, l_combatGameCanvas);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

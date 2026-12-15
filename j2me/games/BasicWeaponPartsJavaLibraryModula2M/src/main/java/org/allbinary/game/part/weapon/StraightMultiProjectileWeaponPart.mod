@@ -103,7 +103,7 @@ VAR
     l_increment : INTEGER64;
     l_next : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N74354 : BOOLEAN;
+    jfirst_N74369 : BOOLEAN;
 BEGIN
     l_allbinaryLayerManager := p_allbinaryLayerManager;
     l_angle := p_angle;
@@ -135,12 +135,12 @@ BEGIN
     l_increment := jidiv(l_reducedWidth, (ji((StraightMultiProjectileWeaponPart__uget_total(this) - 1))));
     l_next := ji((0 - l_halfWidth));
     l_index := 0;
-    jfirst_N74354 := TRUE;
+    jfirst_N74369 := TRUE;
     LOOP
-        IF (NOT jfirst_N74354) THEN
+        IF (NOT jfirst_N74369) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N74354 := FALSE;
+        jfirst_N74369 := FALSE;
         IF (NOT jt(jb((l_index < StraightMultiProjectileWeaponPart__uget_total(this))))) THEN
             BREAK;
         END;
@@ -154,7 +154,7 @@ BEGIN
             BREAK;
         END;
         l_beamY := ji((0 - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this)))))));
-        l_weaponLayer := jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
+        l_weaponLayer := jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;

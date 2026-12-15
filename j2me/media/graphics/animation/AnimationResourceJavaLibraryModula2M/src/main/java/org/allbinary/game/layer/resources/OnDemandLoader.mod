@@ -80,7 +80,7 @@ BEGIN
         IF jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this))) THEN
             RETURN 0;
         END;
-        jm_initAll_2__hOS(this, l_imageCache, l_loadingString);
+        jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -89,7 +89,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
+        jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -104,7 +104,7 @@ VAR
     l_portion : INTEGER64;
     l_onDemandResources : INTEGER64;
     l_onDemandIndex : INTEGER64;
-    jfirst_N70714 : BOOLEAN;
+    jfirst_N70819 : BOOLEAN;
 BEGIN
     l_imageCache := p_imageCache;
     l_loadingString := p_loadingString;
@@ -112,9 +112,9 @@ BEGIN
     l_portion := 120;
     l_onDemandResources := 0;
     l_onDemandIndex := jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-    jfirst_N70714 := TRUE;
+    jfirst_N70819 := TRUE;
     LOOP
-        jfirst_N70714 := FALSE;
+        jfirst_N70819 := FALSE;
         IF (NOT jt(jb((jr_predec(l_onDemandIndex) >= 0)))) THEN
             BREAK;
         END;
@@ -146,7 +146,7 @@ VAR
     l_onDemandArray : INTEGER64;
     l_onDemandResources : INTEGER64;
     l_onDemandIndex : INTEGER64;
-    jfirst_N71338 : BOOLEAN;
+    jfirst_N71443 : BOOLEAN;
 BEGIN
     l_layerPlacementInterfaceBasicArrayListFactoryInterface := p_layerPlacementInterfaceBasicArrayListFactoryInterface;
     l_imageCache := p_imageCache;
@@ -168,9 +168,9 @@ BEGIN
     END;
     l_onDemandResources := 0;
     l_onDemandIndex := jr_alen(l_onDemandArray);
-    jfirst_N71338 := TRUE;
+    jfirst_N71443 := TRUE;
     LOOP
-        jfirst_N71338 := FALSE;
+        jfirst_N71443 := FALSE;
         IF (NOT jt(jb((jr_predec(l_onDemandIndex) >= 0)))) THEN
             BREAK;
         END;

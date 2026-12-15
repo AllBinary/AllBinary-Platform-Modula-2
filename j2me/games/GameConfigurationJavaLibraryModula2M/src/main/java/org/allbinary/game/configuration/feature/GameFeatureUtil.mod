@@ -100,7 +100,7 @@ VAR
     l_total : INTEGER64;
     l_features : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75207 : BOOLEAN;
+    jfirst_N75258 : BOOLEAN;
     l_isSelected : INTEGER64;
     l_selectedChoiceLabel : INTEGER64;
     l_gameFeature : INTEGER64;
@@ -138,12 +138,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N75207 := TRUE;
+    jfirst_N75258 := TRUE;
     LOOP
-        IF (NOT jfirst_N75207) THEN
+        IF (NOT jfirst_N75258) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75207 := FALSE;
+        jfirst_N75258 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_selectedArray_return))))) THEN
             BREAK;
         END;
@@ -183,8 +183,8 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jm_isDefault_1__hO(l_features, l_gameFeature)) THEN
-            jm_add_1__hO(l_features, l_gameFeature);
+        IF jt(jm_isDefault_1__hO__xFeature(l_features, l_gameFeature)) THEN
+            jm_add_1__hO__xFeature(l_features, l_gameFeature);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -193,7 +193,7 @@ BEGIN
                 BREAK;
             END;
         ELSE
-            jm_remove_1__hO(l_features, l_gameFeature);
+            jm_remove_1__hO__xFeature(l_features, l_gameFeature);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -219,7 +219,7 @@ VAR
     l_total : INTEGER64;
     l_features : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N76309 : BOOLEAN;
+    jfirst_N76360 : BOOLEAN;
     l_isSelected : INTEGER64;
     l_selectedChoiceLabel : INTEGER64;
     l_gameFeature : INTEGER64;
@@ -257,12 +257,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N76309 := TRUE;
+    jfirst_N76360 := TRUE;
     LOOP
-        IF (NOT jfirst_N76309) THEN
+        IF (NOT jfirst_N76360) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N76309 := FALSE;
+        jfirst_N76360 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_selectedArray_return))))) THEN
             BREAK;
         END;
@@ -302,13 +302,13 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jb((jt(jnot(l_isSelected)) AND jt(jm_isFeature_1__hO(l_features, l_gameFeature))))) THEN
-            jm_remove_1__hO(l_features, l_gameFeature);
+        IF jt(jb((jt(jnot(l_isSelected)) AND jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))))) THEN
+            jm_remove_1__hO__xFeature(l_features, l_gameFeature);
             IF (jexc # 0) THEN
                 BREAK;
             END;
-        ELSIF jt(jb((jt(l_isSelected) AND jt(jnot(jm_isFeature_1__hO(l_features, l_gameFeature)))))) THEN
-            jm_add_1__hO(l_features, l_gameFeature);
+        ELSIF jt(jb((jt(l_isSelected) AND jt(jnot(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)))))) THEN
+            jm_add_1__hO__xFeature(l_features, l_gameFeature);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -329,7 +329,7 @@ VAR
     l_selectedArray_return : INTEGER64;
     l_total : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77365 : BOOLEAN;
+    jfirst_N77416 : BOOLEAN;
     l_isSelected : INTEGER64;
     l_selectedChoiceLabel : INTEGER64;
 BEGIN
@@ -362,12 +362,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N77365 := TRUE;
+    jfirst_N77416 := TRUE;
     LOOP
-        IF (NOT jfirst_N77365) THEN
+        IF (NOT jfirst_N77416) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N77365 := FALSE;
+        jfirst_N77416 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(l_selectedArray_return))))) THEN
             BREAK;
         END;
@@ -427,8 +427,8 @@ BEGIN
         RETURN 0;
     END;
     l_name := 0;
-    WHILE jt(jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)) DO
-        l_name := jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration);
+    WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration)) DO
+        l_name := jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this), l_enumeration);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -452,7 +452,7 @@ VAR
     l_anyType : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N78590 : BOOLEAN;
+    jfirst_N78641 : BOOLEAN;
 BEGIN
     l_selectedChoiceLabel := p_selectedChoiceLabel;
     jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_selectedChoiceLabel)), this, jr_str("updateExclusive"));
@@ -467,7 +467,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -475,12 +475,12 @@ BEGIN
     l_anyType := 0;
     l_size := jr_alen(l_objectArray);
     l_index := 0;
-    jfirst_N78590 := TRUE;
+    jfirst_N78641 := TRUE;
     LOOP
-        IF (NOT jfirst_N78590) THEN
+        IF (NOT jfirst_N78641) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N78590 := FALSE;
+        jfirst_N78641 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -488,11 +488,11 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_basicArrayList := jm_get_1__hO(l_hashtable, l_anyType);
+        l_basicArrayList := jm_get_1__hO__xAny(l_hashtable, l_anyType);
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_updateExclusiveList_2__hOO(this, l_gameFeature, l_basicArrayList);
+        jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(this, l_gameFeature, l_basicArrayList);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -510,16 +510,16 @@ VAR
     l_addIndex : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N79033 : BOOLEAN;
+    jfirst_N79084 : BOOLEAN;
 BEGIN
     l_gameFeature := p_gameFeature;
     l_list := p_list;
-    IF jt(jm_contains_1__hO(l_list, l_gameFeature)) THEN
+    IF jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature)) THEN
         l_features := Features__s_getInstance_0();
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        l_addIndex := jm_indexOf_1__hO(l_list, l_gameFeature);
+        l_addIndex := jm_indexOf_1__hO__xFeature(l_list, l_gameFeature);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -528,22 +528,22 @@ BEGIN
             RETURN 0;
         END;
         l_index := 0;
-        jfirst_N79033 := TRUE;
+        jfirst_N79084 := TRUE;
         LOOP
-            IF (NOT jfirst_N79033) THEN
+            IF (NOT jfirst_N79084) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N79033 := FALSE;
+            jfirst_N79084 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
             IF jt(jb((l_addIndex # l_index))) THEN
-                jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
+                jm_remove_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
             ELSE
-                jm_add_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
+                jm_add_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index));
                 IF (jexc # 0) THEN
                     BREAK;
                 END;

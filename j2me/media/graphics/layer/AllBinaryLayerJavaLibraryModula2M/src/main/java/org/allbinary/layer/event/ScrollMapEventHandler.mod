@@ -78,7 +78,7 @@ BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
     l_scrollMapEventListenerInterface := (l_eventListenerInterface);
-    jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject);
+    jm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

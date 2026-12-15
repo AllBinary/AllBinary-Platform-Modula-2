@@ -89,7 +89,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics);
+    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -99,17 +99,17 @@ PROCEDURE CommandCurrentSelectionForm__m_initAnimations_0(this : INTEGER64) : IN
 VAR
     l_nullAnimation : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75324 : BOOLEAN;
-    jfirst_N75438 : BOOLEAN;
+    jfirst_N75437 : BOOLEAN;
+    jfirst_N75551 : BOOLEAN;
 BEGIN
     l_nullAnimation := jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_index := jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
-    jfirst_N75324 := TRUE;
+    jfirst_N75437 := TRUE;
     LOOP
-        jfirst_N75324 := FALSE;
+        jfirst_N75437 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -122,9 +122,9 @@ BEGIN
         RETURN 0;
     END;
     l_index := jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
-    jfirst_N75438 := TRUE;
+    jfirst_N75551 := TRUE;
     LOOP
-        jfirst_N75438 := FALSE;
+        jfirst_N75551 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -142,13 +142,13 @@ PROCEDURE CommandCurrentSelectionForm__m_addAll_1__pA(this : INTEGER64; p_items 
 VAR
     l_items : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75577 : BOOLEAN;
+    jfirst_N75690 : BOOLEAN;
 BEGIN
     l_items := p_items;
     l_index := jr_alen(l_items);
-    jfirst_N75577 := TRUE;
+    jfirst_N75690 := TRUE;
     LOOP
-        jfirst_N75577 := FALSE;
+        jfirst_N75690 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -226,18 +226,18 @@ VAR
     l_graphics : INTEGER64;
     l_items : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N76762 : BOOLEAN;
+    jfirst_N76875 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
     l_items := p_items;
     l_index := jr_alen(l_items);
-    jfirst_N76762 := TRUE;
+    jfirst_N76875 := TRUE;
     LOOP
-        jfirst_N76762 := FALSE;
+        jfirst_N76875 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
-        jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics);
+        jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -307,7 +307,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -332,7 +332,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -359,7 +359,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -384,7 +384,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -413,11 +413,11 @@ VAR
     l_result : INTEGER64;
 BEGIN
     l_item := p_item;
-    l_result := ScrollCurrentSelectionForm__m_append_1__hO(this, l_item);
+    l_result := ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addAt_2__hIO(this, l_result, l_item);
+    jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -454,7 +454,7 @@ VAR
 BEGIN
     l_itemNum := p_itemNum;
     l_item := p_item;
-    ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item);
+    ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -467,7 +467,7 @@ VAR
 BEGIN
     l_itemNum := p_itemNum;
     l_item := p_item;
-    ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item);
+    ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -478,11 +478,11 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics);
+    ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -501,11 +501,11 @@ BEGIN
     l_item := p_item;
     l_x := p_x;
     l_y := p_y;
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RETURN ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+    RETURN ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y);
     RETURN 0;
 END CommandCurrentSelectionForm__m_paintItem_5__pOIOII;
 PROCEDURE CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this : INTEGER64; p_graphics : INTEGER64; p_index : INTEGER64; p_item : INTEGER64; p_x : INTEGER64; p_y : INTEGER64) : INTEGER64;
@@ -521,11 +521,11 @@ BEGIN
     l_item := p_item;
     l_x := p_x;
     l_y := p_y;
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    RETURN ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+    RETURN ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y);
     RETURN 0;
 END CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII;
 

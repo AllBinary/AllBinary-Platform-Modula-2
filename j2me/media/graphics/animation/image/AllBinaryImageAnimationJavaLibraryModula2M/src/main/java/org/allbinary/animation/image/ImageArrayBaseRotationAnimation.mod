@@ -223,9 +223,9 @@ VAR
     l_disposalUtil : INTEGER64;
     l_size2 : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75155 : BOOLEAN;
+    jfirst_N75182 : BOOLEAN;
     l_size : INTEGER64;
-    jfirst_N75324 : BOOLEAN;
+    jfirst_N75351 : BOOLEAN;
 BEGIN
     l_disposalUtil := DisposalUtil__s_getInstance_0();
     IF (jexc # 0) THEN
@@ -233,12 +233,12 @@ BEGIN
     END;
     l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
     l_index := 0;
-    jfirst_N75155 := TRUE;
+    jfirst_N75182 := TRUE;
     LOOP
-        IF (NOT jfirst_N75155) THEN
+        IF (NOT jfirst_N75182) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75155 := FALSE;
+        jfirst_N75182 := FALSE;
         IF (NOT jt(jb((l_index < l_size2)))) THEN
             BREAK;
         END;
@@ -252,12 +252,12 @@ BEGIN
     END;
     l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
     l_index := 0;
-    jfirst_N75324 := TRUE;
+    jfirst_N75351 := TRUE;
     LOOP
-        IF (NOT jfirst_N75324) THEN
+        IF (NOT jfirst_N75351) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75324 := FALSE;
+        jfirst_N75351 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -280,9 +280,9 @@ VAR
     l_disposalUtil : INTEGER64;
     l_size2 : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75613 : BOOLEAN;
+    jfirst_N75640 : BOOLEAN;
     l_size : INTEGER64;
-    jfirst_N75782 : BOOLEAN;
+    jfirst_N75809 : BOOLEAN;
 BEGIN
     l_disposalUtil := DisposalUtil__s_getInstance_0();
     IF (jexc # 0) THEN
@@ -290,12 +290,12 @@ BEGIN
     END;
     l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
     l_index := 0;
-    jfirst_N75613 := TRUE;
+    jfirst_N75640 := TRUE;
     LOOP
-        IF (NOT jfirst_N75613) THEN
+        IF (NOT jfirst_N75640) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75613 := FALSE;
+        jfirst_N75640 := FALSE;
         IF (NOT jt(jb((l_index < l_size2)))) THEN
             BREAK;
         END;
@@ -309,12 +309,12 @@ BEGIN
     END;
     l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
     l_index := 0;
-    jfirst_N75782 := TRUE;
+    jfirst_N75809 := TRUE;
     LOOP
-        IF (NOT jfirst_N75782) THEN
+        IF (NOT jfirst_N75809) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75782 := FALSE;
+        jfirst_N75809 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

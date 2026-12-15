@@ -144,7 +144,7 @@ VAR
     jfirst_N67640 : BOOLEAN;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -158,7 +158,7 @@ BEGIN
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        jm_removeListenerSingleThreaded_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+        jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -175,7 +175,7 @@ VAR
     jfirst_N67872 : BOOLEAN;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    DownGameKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface);
+    DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -189,7 +189,7 @@ BEGIN
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        jm_removeListener_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+        jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;

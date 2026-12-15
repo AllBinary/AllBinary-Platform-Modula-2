@@ -63,7 +63,7 @@ VAR
     l_abeClientInformation : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
-    jm_loadAllSize_2__hOI(this, l_abeClientInformation, 1);
+    jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, 1);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -85,15 +85,15 @@ VAR
     l_inputStream : INTEGER64;
     l_id : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N72829 : BOOLEAN;
+    jfirst_N72872 : BOOLEAN;
     l_e : INTEGER64;
-    jsave_N71857 : INTEGER64;
+    jsave_N71900 : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
     l_size := p_size;
     l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
     LOOP
-        l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -128,7 +128,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_recordAsBytes := jm_getRecord_2__hOI(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id);
+            l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -146,12 +146,12 @@ BEGIN
                     BREAK;
                 END;
                 l_index := 0;
-                jfirst_N72829 := TRUE;
+                jfirst_N72872 := TRUE;
                 LOOP
-                    IF (NOT jfirst_N72829) THEN
+                    IF (NOT jfirst_N72872) THEN
                         l_index := ji((l_index + 1));
                     END;
-                    jfirst_N72829 := FALSE;
+                    jfirst_N72872 := FALSE;
                     IF (NOT jt(jb((l_index < l_size)))) THEN
                         BREAK;
                     END;
@@ -175,7 +175,7 @@ BEGIN
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_add_1__hO(KeyValuePersistance__uget_valueList(this), l_hashtable);
+                jm_add_1__hO__xABHashtable(KeyValuePersistance__uget_valueList(this), l_hashtable);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
@@ -198,7 +198,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N71857 := jexc;
+    jsave_N71900 := jexc;
     jexc := 0;
     IF jt(jb((l_recordStore # 0))) THEN
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)));
@@ -211,7 +211,7 @@ BEGIN
         END;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N71857;
+        jexc := jsave_N71900;
     END;
     IF (jexc # 0) THEN
         RETURN 0;
@@ -231,21 +231,21 @@ VAR
     l_anyType : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73961 : BOOLEAN;
+    jfirst_N74004 : BOOLEAN;
     l_tsUtil : INTEGER64;
     l_savedGameBytes : INTEGER64;
     l_e : INTEGER64;
-    jsave_N73302 : INTEGER64;
+    jsave_N73345 : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
     l_hashtable := p_hashtable;
     l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE();
     LOOP
-        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
+        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -262,23 +262,23 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_objectArray := jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+        l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
         IF (jexc # 0) THEN
             BREAK;
         END;
         l_anyType := 0;
         l_size := jr_alen(l_objectArray);
         l_index := 0;
-        jfirst_N73961 := TRUE;
+        jfirst_N74004 := TRUE;
         LOOP
-            IF (NOT jfirst_N73961) THEN
+            IF (NOT jfirst_N74004) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N73961 := FALSE;
+            jfirst_N74004 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
-            jm_writeUTF_1__hO(l_outputStream, jr_aget(l_objectArray, l_index));
+            jm_writeUTF_1__hO__xString(l_outputStream, jr_aget(l_objectArray, l_index));
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -290,7 +290,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_value := jm_get_1__hO(l_hashtable, l_anyType);
+            l_value := jm_get_1__hO__xAny(l_hashtable, l_anyType);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -324,7 +324,7 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N73302 := jexc;
+    jsave_N73345 := jexc;
     jexc := 0;
     IF jt(jb((l_recordStore # 0))) THEN
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
@@ -337,7 +337,7 @@ BEGIN
         END;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N73302;
+        jexc := jsave_N73345;
     END;
     IF (jexc # 0) THEN
         RETURN 0;

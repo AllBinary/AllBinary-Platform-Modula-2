@@ -132,7 +132,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer);
+    AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -154,7 +154,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_toStringAppend_1__hO(this, l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

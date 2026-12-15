@@ -97,7 +97,7 @@ VAR
 BEGIN
     l_rectangle := p_rectangle;
     l_formType := p_formType;
-    ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType);
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -168,7 +168,7 @@ VAR
     l_totalWidth : INTEGER64;
     l_item : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75084 : BOOLEAN;
+    jfirst_N75104 : BOOLEAN;
     l_maxTitleHeight : INTEGER64;
 BEGIN
     l_size := jm_size_0(this);
@@ -178,12 +178,12 @@ BEGIN
     l_totalWidth := 0;
     l_item := 0;
     l_index := 0;
-    jfirst_N75084 := TRUE;
+    jfirst_N75104 := TRUE;
     LOOP
-        IF (NOT jfirst_N75084) THEN
+        IF (NOT jfirst_N75104) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75084 := FALSE;
+        jfirst_N75104 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -221,7 +221,7 @@ VAR
     l_size : INTEGER64;
     l_item2 : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N75641 : BOOLEAN;
+    jfirst_N75661 : BOOLEAN;
     l_maxTitleHeight : INTEGER64;
 BEGIN
     l_totalHeight := 0;
@@ -231,12 +231,12 @@ BEGIN
     END;
     l_item2 := 0;
     l_index := 0;
-    jfirst_N75641 := TRUE;
+    jfirst_N75661 := TRUE;
     LOOP
-        IF (NOT jfirst_N75641) THEN
+        IF (NOT jfirst_N75661) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N75641 := FALSE;
+        jfirst_N75661 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -289,7 +289,7 @@ BEGIN
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    RETURN jm_getDiffX_1__hO(this, l_item);
+    RETURN jm_getDiffX_1__hO__xABCustomItem(this, l_item);
     RETURN 0;
 END ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII;
 PROCEDURE ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this : INTEGER64; p_index : INTEGER64; p_item : INTEGER64; p_dx : INTEGER64; p_dy : INTEGER64) : INTEGER64;
@@ -317,7 +317,7 @@ BEGIN
     l_item := p_item;
     l_dx := p_dx;
     l_dy := p_dy;
-    RETURN ji((jm_getDiffX_1__hO(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)));
+    RETURN ji((jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)));
     RETURN 0;
 END ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII;
 PROCEDURE ScrollCurrentSelectionForm__m_getDiffX_1__pO(this : INTEGER64; p_item : INTEGER64) : INTEGER64;
@@ -348,7 +348,7 @@ VAR
     l_formTypeFactory : INTEGER64;
     l_item : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N77097 : BOOLEAN;
+    jfirst_N77117 : BOOLEAN;
     l_diffX : INTEGER64;
     l_e : INTEGER64;
 BEGIN
@@ -377,12 +377,12 @@ BEGIN
         END;
         l_item := 0;
         l_index := 0;
-        jfirst_N77097 := TRUE;
+        jfirst_N77117 := TRUE;
         LOOP
-            IF (NOT jfirst_N77097) THEN
+            IF (NOT jfirst_N77117) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N77097 := FALSE;
+            jfirst_N77117 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -390,25 +390,25 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            l_diffX := jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this));
+            l_diffX := jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this));
             IF (jexc # 0) THEN
                 BREAK;
             END;
             IF jt(jb((l_index = jm_getSelectedIndex_0(this)))) THEN
-                l_delta := jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
+                l_delta := jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
             ELSE
-                l_delta := jm_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
+                l_delta := jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
                 IF (jexc # 0) THEN
                     BREAK;
                 END;

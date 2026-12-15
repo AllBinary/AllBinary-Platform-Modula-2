@@ -91,11 +91,11 @@ VAR
     l_angle : INTEGER64;
 BEGIN
     l_direction := p_direction;
-    l_angle := jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction);
+    l_angle := jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -106,7 +106,7 @@ VAR
     l_angle : INTEGER64;
 BEGIN
     l_angle := p_angle;
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

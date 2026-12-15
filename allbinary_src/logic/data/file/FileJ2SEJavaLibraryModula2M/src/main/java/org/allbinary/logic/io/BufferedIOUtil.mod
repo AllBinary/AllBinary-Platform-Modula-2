@@ -64,11 +64,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_tmpOut := BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)));
+    l_tmpOut := BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_tmpIn := BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)));
+    l_tmpIn := BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;

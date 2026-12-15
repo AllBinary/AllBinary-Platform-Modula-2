@@ -80,7 +80,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2));
+    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -114,7 +114,7 @@ VAR
     jfirst_N71240 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -60,7 +60,7 @@ VAR
 BEGIN
     l_allbinaryLayerManager := p_allbinaryLayerManager;
     l_gameKeyEvent := p_gameKeyEvent;
-    jm_special5_2__hOO(Special5GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent);
+    jm_special5_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special5GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

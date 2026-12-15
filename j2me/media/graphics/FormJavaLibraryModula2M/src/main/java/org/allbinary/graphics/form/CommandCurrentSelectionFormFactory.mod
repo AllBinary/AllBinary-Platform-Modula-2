@@ -75,7 +75,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType);
+        jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

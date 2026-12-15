@@ -79,7 +79,7 @@ BEGIN
     MyFontProcessor__clinit();
     l_font := p_font;
     l_size := p_size;
-    RETURN ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size));
+    RETURN ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size));
     RETURN 0;
 END MyFontProcessor__s_defaultStringWidth_2__pOI;
 PROCEDURE MyFontProcessor__s_getInstance_0() : INTEGER64;

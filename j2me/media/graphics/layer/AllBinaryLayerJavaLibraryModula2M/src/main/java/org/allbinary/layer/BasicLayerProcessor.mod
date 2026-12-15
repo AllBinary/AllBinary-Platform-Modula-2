@@ -77,8 +77,8 @@ VAR
     l_layerInterface : INTEGER64;
 BEGIN
     l_layerInterface := p_layerInterface;
-    IF jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface))) THEN
-        jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface);
+    IF jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface))) THEN
+        jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

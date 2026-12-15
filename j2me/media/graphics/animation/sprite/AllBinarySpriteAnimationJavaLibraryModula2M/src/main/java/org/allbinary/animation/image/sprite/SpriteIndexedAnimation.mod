@@ -78,16 +78,16 @@ PROCEDURE SpriteIndexedAnimation__m_setBasicColorP_1__pO(this : INTEGER64; p_bas
 VAR
     l_basicColor : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73762 : BOOLEAN;
+    jfirst_N73789 : BOOLEAN;
 BEGIN
     l_basicColor := p_basicColor;
     l_index := 0;
-    jfirst_N73762 := TRUE;
+    jfirst_N73789 := TRUE;
     LOOP
-        IF (NOT jfirst_N73762) THEN
+        IF (NOT jfirst_N73789) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N73762 := FALSE;
+        jfirst_N73789 := FALSE;
         IF (NOT jt(jb((l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))))) THEN
             BREAK;
         END;
@@ -132,7 +132,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -151,7 +151,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -162,7 +162,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

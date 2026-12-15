@@ -81,7 +81,7 @@ VAR
     l_task : INTEGER64;
 BEGIN
     l_task := p_task;
-    ThreadPool__m_runTaskWithPriority_1__hO(this, l_task);
+    ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -92,7 +92,7 @@ VAR
     l_task : INTEGER64;
 BEGIN
     l_task := p_task;
-    ThreadPool__m_runTask_1__hO(this, l_task);
+    ThreadPool__m_runTask_1__hO__xRunnable(this, l_task);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

@@ -82,7 +82,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintXY_3__hOII(this, l_g, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_g, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -101,7 +101,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paint_1__hO(this, l_g);
+    jm_paint_1__hO__xGraphics(this, l_g);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -112,7 +112,7 @@ VAR
     l_g : INTEGER64;
 BEGIN
     l_g := p_g;
-    jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
+    jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

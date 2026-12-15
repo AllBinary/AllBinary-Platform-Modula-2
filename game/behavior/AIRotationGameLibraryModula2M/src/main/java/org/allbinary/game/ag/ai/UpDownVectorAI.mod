@@ -114,7 +114,7 @@ BEGIN
         UpDownVectorAI__uset_index(this, ji((UpDownVectorAI__uget_index(this) + 1)));
     ELSE
         UpDownVectorAI__uset_index(this, 0);
-        jm_processAI_1__hO(this, l_allBinaryLayerManager);
+        jm_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

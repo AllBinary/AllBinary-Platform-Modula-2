@@ -132,7 +132,7 @@ VAR
     l_anyType : INTEGER64;
 BEGIN
     l_anyType := p_anyType;
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_anyType);
+    jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -143,7 +143,7 @@ VAR
     l_cacheableInterface : INTEGER64;
 BEGIN
     l_cacheableInterface := p_cacheableInterface;
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface);
+    jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

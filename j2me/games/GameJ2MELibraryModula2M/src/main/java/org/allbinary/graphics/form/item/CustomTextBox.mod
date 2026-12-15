@@ -170,7 +170,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jm_isSubmission_1__hO(l_platformKeyFactory, l_input)) THEN
+        IF jt(jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input)) THEN
             jm_submit_0(this);
             IF (jexc # 0) THEN
                 BREAK;
@@ -228,11 +228,11 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jm_paintXY_3__hOII(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)));
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -247,7 +247,7 @@ BEGIN
     l_graphics := p_graphics;
     l_x := p_x;
     l_y := p_y;
-    jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

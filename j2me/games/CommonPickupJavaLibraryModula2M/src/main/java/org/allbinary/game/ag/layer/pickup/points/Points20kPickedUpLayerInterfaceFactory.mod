@@ -93,7 +93,7 @@ VAR
     l_sourceLayerInterface : INTEGER64;
 BEGIN
     l_sourceLayerInterface := p_sourceLayerInterface;
-    jm_visit_1__hO(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
+    jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

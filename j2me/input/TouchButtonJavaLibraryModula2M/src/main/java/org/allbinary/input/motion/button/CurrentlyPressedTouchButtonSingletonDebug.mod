@@ -184,7 +184,7 @@ VAR
     l_touchButtonInput : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -195,7 +195,7 @@ VAR
     l_touchButtonInput : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -206,7 +206,7 @@ VAR
     l_touchButtonInput : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -217,7 +217,7 @@ VAR
     l_touchButtonInput : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -228,7 +228,7 @@ VAR
     l_touchButtonInput : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -261,7 +261,7 @@ VAR
     l_isRemoved : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    l_isRemoved := CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(this, l_touchButtonInput);
+    l_isRemoved := CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this, l_touchButtonInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -281,7 +281,7 @@ VAR
     l_touchButtonInput : INTEGER64;
 BEGIN
     l_touchButtonInput := p_touchButtonInput;
-    CurrentlyPressedTouchButtonSingleton__m_add_1__hO(this, l_touchButtonInput);
+    CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this, l_touchButtonInput);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

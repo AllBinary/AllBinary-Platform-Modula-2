@@ -100,7 +100,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -128,7 +128,7 @@ BEGIN
     IF jt(jb((jt(jb((jm_getBasicColorP_0(this) = 0))) OR jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) # jm_intValue_0(l_basicColor))))))) THEN
         l_changed := 1;
     END;
-    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -150,7 +150,7 @@ BEGIN
     IF jt(jb((jt(jb((jm_getChangeBasicColor_0(this) = 0))) OR jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) # jm_intValue_0(l_basicColor))))))) THEN
         l_changed := 1;
     END;
-    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -329,7 +329,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y);
+    jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

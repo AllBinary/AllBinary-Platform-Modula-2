@@ -99,7 +99,7 @@ VAR
 BEGIN
     l_myLayer := p_myLayer;
     l_myLayer2 := p_myLayer2;
-    RETURN jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2);
+    RETURN jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2);
     RETURN 0;
 END LayerCollisionUtil__m_isCollision_2__pOO;
 

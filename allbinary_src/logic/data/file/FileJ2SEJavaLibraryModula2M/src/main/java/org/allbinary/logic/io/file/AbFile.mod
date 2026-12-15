@@ -240,7 +240,7 @@ VAR
     l_filter : INTEGER64;
 BEGIN
     l_filter := p_filter;
-    RETURN jm_list_1__hO(AbFile__uget_file(this), l_filter);
+    RETURN jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
     RETURN 0;
 END AbFile__m_listWithFilter_1__pO;
 PROCEDURE AbFile__m_listFiles_0(this : INTEGER64) : INTEGER64;
@@ -253,7 +253,7 @@ VAR
     l_filter : INTEGER64;
 BEGIN
     l_filter := p_filter;
-    RETURN jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+    RETURN jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
     RETURN 0;
 END AbFile__m_listFilesFileNameFilter_1__pO;
 PROCEDURE AbFile__m_listFilesFileFilter_1__pO(this : INTEGER64; p_filter : INTEGER64) : INTEGER64;
@@ -261,7 +261,7 @@ VAR
     l_filter : INTEGER64;
 BEGIN
     l_filter := p_filter;
-    RETURN jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+    RETURN jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter);
     RETURN 0;
 END AbFile__m_listFilesFileFilter_1__pO;
 PROCEDURE AbFile__m_mkdir_0(this : INTEGER64) : INTEGER64;
@@ -374,7 +374,7 @@ VAR
     l_pathname : INTEGER64;
 BEGIN
     l_pathname := p_pathname;
-    RETURN jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname);
+    RETURN jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname);
     RETURN 0;
 END AbFile__m_compareTo_1__pO;
 PROCEDURE AbFile__m_equals_1__pO(this : INTEGER64; p_obj : INTEGER64) : INTEGER64;

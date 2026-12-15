@@ -158,7 +158,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    CollidableCompositeLayer__m_paint_1__hO(this, l_graphics);
+    CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -432,7 +432,7 @@ VAR
     l_groupInterfaceArray : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N81261 : BOOLEAN;
+    jfirst_N82082 : BOOLEAN;
     l_pickupBehavior : INTEGER64;
 BEGIN
     l_stringBuffer := p_stringBuffer;
@@ -444,7 +444,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer);
+    CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -458,12 +458,12 @@ BEGIN
     END;
     l_size := jr_alen(l_groupInterfaceArray);
     l_index := 0;
-    jfirst_N81261 := TRUE;
+    jfirst_N82082 := TRUE;
     LOOP
-        IF (NOT jfirst_N81261) THEN
+        IF (NOT jfirst_N82082) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N81261 := FALSE;
+        jfirst_N82082 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -551,7 +551,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_toStringAppend_1__hO(this, l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

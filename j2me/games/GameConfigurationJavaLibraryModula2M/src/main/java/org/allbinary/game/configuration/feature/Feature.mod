@@ -93,7 +93,7 @@ BEGIN
     Feature__clinit();
     l_name := p_name;
     l_gameFeature := p_gameFeature;
-    jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature);
+    jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

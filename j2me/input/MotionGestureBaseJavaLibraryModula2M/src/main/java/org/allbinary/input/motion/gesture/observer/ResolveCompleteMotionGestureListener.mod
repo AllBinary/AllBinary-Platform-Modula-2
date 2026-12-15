@@ -51,7 +51,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
+    jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -107,12 +107,12 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        IF jt(jb((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) = 1))) THEN
+        IF jt(jb((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) = 1))) THEN
             l_completeMotionGestureInputEvent := jm_getCommandAction_0(l_association);
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
+            jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
             IF (jexc # 0) THEN
                 BREAK;
             END;

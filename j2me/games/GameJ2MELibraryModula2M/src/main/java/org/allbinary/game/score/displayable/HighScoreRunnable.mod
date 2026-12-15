@@ -101,7 +101,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
+        jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
         IF (jexc # 0) THEN
             BREAK;
         END;

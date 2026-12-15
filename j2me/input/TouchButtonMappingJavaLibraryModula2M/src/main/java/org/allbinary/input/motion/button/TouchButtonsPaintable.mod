@@ -73,8 +73,8 @@ VAR
     l_list : INTEGER64;
     l_touchButton : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N68955 : BOOLEAN;
-    jfirst_N69114 : BOOLEAN;
+    jfirst_N68982 : BOOLEAN;
+    jfirst_N69141 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
     l_list := jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this));
@@ -87,9 +87,9 @@ BEGIN
     END;
     l_touchButton := 0;
     l_index := jm_size_0(l_list);
-    jfirst_N68955 := TRUE;
+    jfirst_N68982 := TRUE;
     LOOP
-        jfirst_N68955 := FALSE;
+        jfirst_N68982 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -97,7 +97,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_paint_1__hO(l_touchButton, l_graphics);
+        jm_paint_1__hO__xGraphics(l_touchButton, l_graphics);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -106,9 +106,9 @@ BEGIN
         RETURN 0;
     END;
     l_index := jm_size_0(l_list);
-    jfirst_N69114 := TRUE;
+    jfirst_N69141 := TRUE;
     LOOP
-        jfirst_N69114 := FALSE;
+        jfirst_N69141 := FALSE;
         IF (NOT jt(jb((jr_predec(l_index) >= 0)))) THEN
             BREAK;
         END;
@@ -116,7 +116,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_paintHint_1__hO(l_touchButton, l_graphics);
+        jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics);
         IF (jexc # 0) THEN
             BREAK;
         END;

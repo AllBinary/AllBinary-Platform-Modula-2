@@ -157,7 +157,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
+        l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -206,7 +206,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle);
+    jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, l_angle);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

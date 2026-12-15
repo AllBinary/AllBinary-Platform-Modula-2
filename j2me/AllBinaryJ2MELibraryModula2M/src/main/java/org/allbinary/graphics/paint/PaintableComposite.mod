@@ -72,7 +72,7 @@ BEGIN
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+        jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -99,7 +99,7 @@ BEGIN
         IF (NOT jt(jb((l_index >= 0)))) THEN
             BREAK;
         END;
-        jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+        jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
         IF (jexc # 0) THEN
             BREAK;
         END;

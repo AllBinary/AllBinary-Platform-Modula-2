@@ -112,7 +112,7 @@ VAR
     l_b : INTEGER64;
     l_index : INTEGER64;
     l_e : INTEGER64;
-    jsave_N71670 : INTEGER64;
+    jsave_N72461 : INTEGER64;
 BEGIN
     l_fileOutputStream := LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this);
     LOOP
@@ -177,14 +177,14 @@ BEGIN
             RETURN 0;
         END;
     END;
-    jsave_N71670 := jexc;
+    jsave_N72461 := jexc;
     jexc := 0;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream);
+    jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     IF (jexc = 0) THEN
-        jexc := jsave_N71670;
+        jexc := jsave_N72461;
     END;
     IF (jexc # 0) THEN
         RETURN 0;

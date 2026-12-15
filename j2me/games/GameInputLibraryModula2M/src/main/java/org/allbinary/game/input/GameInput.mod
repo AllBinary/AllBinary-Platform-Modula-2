@@ -75,11 +75,11 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    IF jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) AND jt(jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))) THEN
+    IF jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) AND jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))) THEN
         RETURN 0;
     END;
     IF jt(jb((l_gameKeyEvent # 0))) THEN
-        jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -96,7 +96,7 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -107,7 +107,7 @@ VAR
     l_gameKeyEvent : INTEGER64;
 BEGIN
     l_gameKeyEvent := p_gameKeyEvent;
-    RETURN jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+    RETURN jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
     RETURN 0;
 END GameInput__m_isForRemoval_1__pO;
 PROCEDURE GameInput__m_clear_0(this : INTEGER64) : INTEGER64;

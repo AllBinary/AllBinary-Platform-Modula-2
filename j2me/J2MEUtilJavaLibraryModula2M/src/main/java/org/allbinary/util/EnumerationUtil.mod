@@ -94,8 +94,8 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    WHILE jt(jm_hasMoreElements_1__hO(this, l_enumeration)) DO
-        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration));
+    WHILE jt(jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration)) DO
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration));
         IF (jexc # 0) THEN
             BREAK;
         END;

@@ -96,7 +96,7 @@ VAR
     l_layerManager : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69925 : BOOLEAN;
+    jfirst_N69940 : BOOLEAN;
 BEGIN
     l_allBinaryLayerManager := p_allBinaryLayerManager;
     l_layerManager := jm_getLayerManager_0(this);
@@ -108,16 +108,16 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N69925 := TRUE;
+    jfirst_N69940 := TRUE;
     LOOP
-        IF (NOT jfirst_N69925) THEN
+        IF (NOT jfirst_N69940) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N69925 := FALSE;
+        jfirst_N69940 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
-        jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index);
+        jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index);
         IF (jexc # 0) THEN
             BREAK;
         END;

@@ -84,7 +84,7 @@ VAR
     l_next : INTEGER64;
     l_weaponLayer : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73847 : BOOLEAN;
+    jfirst_N73862 : BOOLEAN;
 BEGIN
     l_allbinaryLayerManager := p_allbinaryLayerManager;
     l_angle := p_angle;
@@ -96,12 +96,12 @@ BEGIN
     l_next := 0;
     l_weaponLayer := 0;
     l_index := 0;
-    jfirst_N73847 := TRUE;
+    jfirst_N73862 := TRUE;
     LOOP
-        IF (NOT jfirst_N73847) THEN
+        IF (NOT jfirst_N73862) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N73847 := FALSE;
+        jfirst_N73862 := FALSE;
         IF (NOT jt(jb((l_index < ArcedMultiBeamWeaponPart__uget_total(this))))) THEN
             BREAK;
         END;

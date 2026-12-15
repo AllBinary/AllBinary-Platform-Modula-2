@@ -103,7 +103,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_addListenerInterface_1__hO(this, l_eventListenerInterface);
+        jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -141,7 +141,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_removeListener_1__hO(this, l_eventListenerInterface);
+        jm_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -156,8 +156,8 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    IF jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) THEN
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    IF jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) THEN
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -169,8 +169,8 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    IF jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) THEN
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    IF jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) THEN
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -182,7 +182,7 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -193,7 +193,7 @@ VAR
     l_eventListenerInterface : INTEGER64;
 BEGIN
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -215,7 +215,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface);
+            jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(this, l_eventObject, l_eventListenerInterface);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -246,7 +246,7 @@ VAR
 BEGIN
     l_eventObject := p_eventObject;
     l_eventListenerInterface := p_eventListenerInterface;
-    jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject);
+    jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

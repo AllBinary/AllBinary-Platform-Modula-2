@@ -70,7 +70,7 @@ BEGIN
     IF jt(jb((l_size > 0))) THEN
         RETURN jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), ji((l_size - 1)));
     ELSE
-        RETURN jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
+        RETURN jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
     END;
     RETURN 0;
 END BasicArrayListResetablePool__m_remove_1__pO;

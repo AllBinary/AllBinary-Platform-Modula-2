@@ -89,7 +89,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_runTask_1__hO(l_primaryThreadPool, l_runnable);
+        jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable);
         IF (jexc # 0) THEN
             BREAK;
         END;

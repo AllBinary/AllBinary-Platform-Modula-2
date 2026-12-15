@@ -81,7 +81,7 @@ VAR
     l_featureReleaseList : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N69844 : BOOLEAN;
+    jfirst_N69859 : BOOLEAN;
     l_featureInterface : INTEGER64;
     l_list : INTEGER64;
 BEGIN
@@ -96,12 +96,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N69844 := TRUE;
+    jfirst_N69859 := TRUE;
     LOOP
-        IF (NOT jfirst_N69844) THEN
+        IF (NOT jfirst_N69859) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N69844 := FALSE;
+        jfirst_N69859 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -115,7 +115,7 @@ BEGIN
                 BREAK;
             END;
             IF jt(jb((l_list # jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))))) THEN
-                RETURN jm_duplicate_2__hOO(this, l_list, l_layer);
+                RETURN jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this, l_list, l_layer);
             END;
         END;
     END;
@@ -136,7 +136,7 @@ VAR
     l_newList : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N70436 : BOOLEAN;
+    jfirst_N70451 : BOOLEAN;
     l_relativeRelationship : INTEGER64;
 BEGIN
     l_list := p_list;
@@ -154,12 +154,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N70436 := TRUE;
+    jfirst_N70451 := TRUE;
     LOOP
-        IF (NOT jfirst_N70436) THEN
+        IF (NOT jfirst_N70451) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N70436 := FALSE;
+        jfirst_N70451 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -167,7 +167,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
+        jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())));
         IF (jexc # 0) THEN
             BREAK;
         END;

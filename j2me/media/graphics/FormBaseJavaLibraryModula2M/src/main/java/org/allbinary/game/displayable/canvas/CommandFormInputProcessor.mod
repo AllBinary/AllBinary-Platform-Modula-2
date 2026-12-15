@@ -152,7 +152,7 @@ BEGIN
             RETURN 0;
         END;
     ELSE
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
+        jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -172,7 +172,7 @@ VAR
     l_key : INTEGER64;
     l_gameKeyEvent : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N83522 : BOOLEAN;
+    jfirst_N83635 : BOOLEAN;
     l_e : INTEGER64;
 BEGIN
     LOOP
@@ -191,12 +191,12 @@ BEGIN
         l_key := 0;
         l_gameKeyEvent := 0;
         l_index := 0;
-        jfirst_N83522 := TRUE;
+        jfirst_N83635 := TRUE;
         LOOP
-            IF (NOT jfirst_N83522) THEN
+            IF (NOT jfirst_N83635) THEN
                 l_index := ji((l_index + 1));
             END;
-            jfirst_N83522 := FALSE;
+            jfirst_N83635 := FALSE;
             IF (NOT jt(jb((l_index < l_size)))) THEN
                 BREAK;
             END;
@@ -256,7 +256,7 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -290,8 +290,8 @@ BEGIN
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        IF jt(jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point)) THEN
-            l_index := jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point);
+        IF jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)) THEN
+            l_index := jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point);
             IF (jexc # 0) THEN
                 RETURN 0;
             END;

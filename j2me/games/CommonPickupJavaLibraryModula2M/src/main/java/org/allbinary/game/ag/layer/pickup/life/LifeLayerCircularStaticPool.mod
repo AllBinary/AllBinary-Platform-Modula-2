@@ -41,7 +41,7 @@ BEGIN
         RETURN 0;
     END;
     LifeLayerCircularStaticPool__initFields(this);
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -76,7 +76,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_visit_1__hO(l_lifeLayer, l_lifeInterface);
+    jm_visit_1__hO__xLife(l_lifeLayer, l_lifeInterface);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

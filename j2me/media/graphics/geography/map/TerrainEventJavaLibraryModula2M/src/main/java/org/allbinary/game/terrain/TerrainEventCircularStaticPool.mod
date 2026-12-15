@@ -75,7 +75,7 @@ BEGIN
 END TerrainEventCircularStaticPool__s_getInstance_0;
 PROCEDURE TerrainEventCircularStaticPool__m_init_0(this : INTEGER64) : INTEGER64;
 BEGIN
-    jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0());
+    jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0());
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -91,7 +91,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent, l_basicTerrainInfo);
+    jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

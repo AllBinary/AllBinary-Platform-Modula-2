@@ -54,7 +54,7 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_setGameKey_1__hO(this, l_gameKey);
+    jm_setGameKey_1__hO__xGameKey(this, l_gameKey);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

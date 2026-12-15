@@ -57,7 +57,7 @@ VAR
     l_size : INTEGER64;
     l_imageArray : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71234 : BOOLEAN;
+    jfirst_N71261 : BOOLEAN;
 BEGIN
     IndexedAnimationToImageArrayUtil__clinit();
     l_width := p_width;
@@ -72,12 +72,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N71234 := TRUE;
+    jfirst_N71261 := TRUE;
     LOOP
-        IF (NOT jfirst_N71234) THEN
+        IF (NOT jfirst_N71261) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71234 := FALSE;
+        jfirst_N71261 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -85,7 +85,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface));
+        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface));
         IF (jexc # 0) THEN
             BREAK;
         END;

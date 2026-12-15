@@ -74,7 +74,7 @@ BEGIN
     IF jt(jb((l_size > 0))) THEN
         RETURN jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(this), ji((l_size - 1)));
     ELSE
-        RETURN jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key);
+        RETURN jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key);
     END;
     RETURN 0;
 END BasicArrayListPool__m_remove_1__pO;
@@ -97,7 +97,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_add_1__hO(this, l_anyType);
+        jm_add_1__hO__xCacheableInterface(this, l_anyType);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -135,7 +135,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_add_1__hO(this, l_list);
+            jm_add_1__hO__xBasicArrayListCacheable(this, l_list);
             IF (jexc # 0) THEN
                 BREAK;
             END;

@@ -56,7 +56,7 @@ BEGIN
         RETURN 0;
     END;
     TerrainPatrolAI__initFields(this);
-    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this));
+    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -95,7 +95,7 @@ VAR
     l_list : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71593 : BOOLEAN;
+    jfirst_N71651 : BOOLEAN;
     l_terrainEvent : INTEGER64;
     l_basicTerrainInfo : INTEGER64;
     l_angle : INTEGER64;
@@ -109,12 +109,12 @@ BEGIN
         RETURN 0;
     END;
     l_index := 0;
-    jfirst_N71593 := TRUE;
+    jfirst_N71651 := TRUE;
     LOOP
-        IF (NOT jfirst_N71593) THEN
+        IF (NOT jfirst_N71651) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71593 := FALSE;
+        jfirst_N71651 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;

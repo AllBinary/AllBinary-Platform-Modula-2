@@ -69,7 +69,7 @@ VAR
     l_id : INTEGER64;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
-    l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+    l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -104,7 +104,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_add_1__hO(InputPersistance__uget_valueList(this), l_hashtable);
+        jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable);
         IF (jexc # 0) THEN
             BREAK;
         END;
@@ -133,35 +133,35 @@ VAR
     l_inputObjectArray : INTEGER64;
     l_size : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N71295 : BOOLEAN;
+    jfirst_N71338 : BOOLEAN;
     l_index2 : INTEGER64;
-    jfirst_N71420 : BOOLEAN;
+    jfirst_N71463 : BOOLEAN;
 BEGIN
     l_abeClientInformation := p_abeClientInformation;
     l_hashtable := p_hashtable;
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+    l_recordStore := RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_gameActionInput := 0;
     l_list := 0;
     l_input := 0;
-    l_inputObjectArray := jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this), l_hashtable);
+    l_inputObjectArray := jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
     l_size := jr_alen(l_inputObjectArray);
     l_index := 0;
-    jfirst_N71295 := TRUE;
+    jfirst_N71338 := TRUE;
     LOOP
-        IF (NOT jfirst_N71295) THEN
+        IF (NOT jfirst_N71338) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N71295 := FALSE;
+        jfirst_N71338 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -174,12 +174,12 @@ BEGIN
             BREAK;
         END;
         l_index2 := 0;
-        jfirst_N71420 := TRUE;
+        jfirst_N71463 := TRUE;
         LOOP
-            IF (NOT jfirst_N71420) THEN
+            IF (NOT jfirst_N71463) THEN
                 l_index2 := ji((l_index2 + 1));
             END;
-            jfirst_N71420 := FALSE;
+            jfirst_N71463 := FALSE;
             IF (NOT jt(jb((l_index2 < jm_size_0(l_list))))) THEN
                 BREAK;
             END;

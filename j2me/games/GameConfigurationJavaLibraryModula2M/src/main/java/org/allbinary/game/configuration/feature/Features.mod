@@ -101,12 +101,12 @@ VAR
     l_gameFeature : INTEGER64;
 BEGIN
     l_gameFeature := p_gameFeature;
-    jm_add_1__hO(this, l_gameFeature);
+    jm_add_1__hO__xFeature(this, l_gameFeature);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    IF jt(jnot(jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature))) THEN
-        jm_add_1__hO(Features__uget_defaultList(this), l_gameFeature);
+    IF jt(jnot(jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature))) THEN
+        jm_add_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -118,16 +118,16 @@ VAR
     l_gameFeature : INTEGER64;
 BEGIN
     l_gameFeature := p_gameFeature;
-    IF jt(jnot(jm_contains_1__hO(Features__uget_list(this), l_gameFeature))) THEN
+    IF jt(jnot(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature))) THEN
         jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_add_1__hO(Features__uget_list(this), l_gameFeature);
+        jm_add_1__hO__xFeature(Features__uget_list(this), l_gameFeature);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -143,11 +143,11 @@ BEGIN
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_remove_1__hO(this, l_gameFeature);
+    jm_remove_1__hO__xFeature(this, l_gameFeature);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
-    jm_remove_1__hO(Features__uget_defaultList(this), l_gameFeature);
+    jm_remove_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -158,16 +158,16 @@ VAR
     l_gameFeature : INTEGER64;
 BEGIN
     l_gameFeature := p_gameFeature;
-    IF jt(jm_contains_1__hO(Features__uget_list(this), l_gameFeature)) THEN
+    IF jt(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature)) THEN
         jm_putF_3__hSOS(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_remove_1__hO(Features__uget_list(this), l_gameFeature);
+        jm_remove_1__hO__xFeature(Features__uget_list(this), l_gameFeature);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)));
         IF (jexc # 0) THEN
             RETURN 0;
         END;
@@ -287,7 +287,7 @@ VAR
     l_gameFeature : INTEGER64;
 BEGIN
     l_gameFeature := p_gameFeature;
-    RETURN jm_contains_1__hO(Features__uget_defaultList(this), l_gameFeature);
+    RETURN jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature);
     RETURN 0;
 END Features__m_isDefault_1__pO;
 PROCEDURE Features__m_isFeature_1__pO(this : INTEGER64; p_gameFeature : INTEGER64) : INTEGER64;
@@ -295,7 +295,7 @@ VAR
     l_gameFeature : INTEGER64;
 BEGIN
     l_gameFeature := p_gameFeature;
-    RETURN jm_contains_1__hO(Features__uget_list(this), l_gameFeature);
+    RETURN jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature);
     RETURN 0;
 END Features__m_isFeature_1__pO;
 PROCEDURE Features__m_toggle_1__pO(this : INTEGER64; p_gameFeature : INTEGER64) : INTEGER64;
@@ -303,13 +303,13 @@ VAR
     l_gameFeature : INTEGER64;
 BEGIN
     l_gameFeature := p_gameFeature;
-    IF jt(jm_isFeature_1__hO(this, l_gameFeature)) THEN
-        jm_remove_1__hO(this, l_gameFeature);
+    IF jt(jm_isFeature_1__hO__xFeature(this, l_gameFeature)) THEN
+        jm_remove_1__hO__xFeature(this, l_gameFeature);
         IF (jexc # 0) THEN
             RETURN 0;
         END;
     ELSE
-        jm_add_1__hO(this, l_gameFeature);
+        jm_add_1__hO__xFeature(this, l_gameFeature);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

@@ -141,7 +141,7 @@ BEGIN
     ELSIF jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))) THEN
         l_graphicsFeature := jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory);
     END;
-    RETURN jm_getStringForFeature_1__hO(this, l_graphicsFeature);
+    RETURN jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature);
     RETURN 0;
 END GameGraphicsResourceUtil__m_getString_0;
 PROCEDURE GameGraphicsResourceUtil__m_getStringForFeature_1__pO(this : INTEGER64; p_graphicsFeature : INTEGER64) : INTEGER64;

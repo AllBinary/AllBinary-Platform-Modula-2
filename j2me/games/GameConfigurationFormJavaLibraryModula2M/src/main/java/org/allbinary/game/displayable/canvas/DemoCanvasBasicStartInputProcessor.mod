@@ -61,7 +61,7 @@ VAR
     l_size : INTEGER64;
     l_gameKeyEvent : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N76742 : BOOLEAN;
+    jfirst_N76820 : BOOLEAN;
 BEGIN
     l_list := jm_getGameKeyEventList_0(this);
     IF (jexc # 0) THEN
@@ -73,12 +73,12 @@ BEGIN
     END;
     l_gameKeyEvent := 0;
     l_index := 0;
-    jfirst_N76742 := TRUE;
+    jfirst_N76820 := TRUE;
     LOOP
-        IF (NOT jfirst_N76742) THEN
+        IF (NOT jfirst_N76820) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N76742 := FALSE;
+        jfirst_N76820 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -86,7 +86,7 @@ BEGIN
         IF (jexc # 0) THEN
             BREAK;
         END;
-        jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Start GameKey: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
+        jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Start GameKey: ")), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
         IF (jexc # 0) THEN
             BREAK;
         END;

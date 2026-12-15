@@ -133,7 +133,7 @@ BEGIN
         RETURN 0;
     END;
     IF jt(jb((l_commandListener # 0))) THEN
-        jm_initCommands_1__hO(this, l_commandListener);
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
         IF (jexc # 0) THEN
             RETURN 0;
         END;

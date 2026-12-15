@@ -60,7 +60,7 @@ VAR
     l_graphics : INTEGER64;
 BEGIN
     l_graphics := p_graphics;
-    jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics);
+    jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;

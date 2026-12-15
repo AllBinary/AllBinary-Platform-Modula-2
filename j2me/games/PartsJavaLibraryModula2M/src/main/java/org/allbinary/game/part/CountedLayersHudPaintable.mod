@@ -132,10 +132,10 @@ VAR
     l_layerInterface : INTEGER64;
     l_charArray : INTEGER64;
     l_index : INTEGER64;
-    jfirst_N73070 : BOOLEAN;
+    jfirst_N73085 : BOOLEAN;
 BEGIN
     l_graphics := p_graphics;
-    jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics);
     IF (jexc # 0) THEN
         RETURN 0;
     END;
@@ -152,12 +152,12 @@ BEGIN
     l_layerInterface := 0;
     l_charArray := 0;
     l_index := CountedLayersHudPaintable__uget_startIndex(this);
-    jfirst_N73070 := TRUE;
+    jfirst_N73085 := TRUE;
     LOOP
-        IF (NOT jfirst_N73070) THEN
+        IF (NOT jfirst_N73085) THEN
             l_index := ji((l_index + 1));
         END;
-        jfirst_N73070 := FALSE;
+        jfirst_N73085 := FALSE;
         IF (NOT jt(jb((l_index < l_size)))) THEN
             BREAK;
         END;
@@ -179,7 +179,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_paint_1__hO(l_layerInterface, l_graphics);
+            jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics);
             IF (jexc # 0) THEN
                 BREAK;
             END;
@@ -187,7 +187,7 @@ BEGIN
             IF (jexc # 0) THEN
                 BREAK;
             END;
-            jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics);
+            jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics);
             IF (jexc # 0) THEN
                 BREAK;
             END;

@@ -149,18 +149,18 @@ VAR
     l_dataLength : INTEGER64;
     l_temp : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N67704 : BOOLEAN;
+    jfirst_N67690 : BOOLEAN;
 BEGIN
     l_dataLength := p_dataLength;
     l_temp := 1;
     IF jt(jb((l_dataLength > 1))) THEN
         l_i := 1;
-        jfirst_N67704 := TRUE;
+        jfirst_N67690 := TRUE;
         LOOP
-            IF (NOT jfirst_N67704) THEN
+            IF (NOT jfirst_N67690) THEN
                 l_i := ji((l_i + 1));
             END;
-            jfirst_N67704 := FALSE;
+            jfirst_N67690 := FALSE;
             IF (NOT jt(jb((l_i <= l_dataLength)))) THEN
                 BREAK;
             END;
@@ -176,7 +176,7 @@ VAR
     l_visitor : INTEGER64;
     l_iterations : INTEGER64;
     l_count : INTEGER64;
-    jfirst_N67994 : BOOLEAN;
+    jfirst_N67980 : BOOLEAN;
 BEGIN
     l_data := p_data;
     l_visitor := p_visitor;
@@ -193,12 +193,12 @@ BEGIN
         RETURN 0;
     END;
     l_count := 0;
-    jfirst_N67994 := TRUE;
+    jfirst_N67980 := TRUE;
     LOOP
-        IF (NOT jfirst_N67994) THEN
+        IF (NOT jfirst_N67980) THEN
             l_count := jladd(l_count, 1);
         END;
-        jfirst_N67994 := FALSE;
+        jfirst_N67980 := FALSE;
         IF (NOT jt(jb((l_count < jlsub(l_iterations, 1))))) THEN
             BREAK;
         END;
@@ -226,7 +226,7 @@ VAR
     l_TOTAL : INTEGER64;
     l_data : INTEGER64;
     l_i : INTEGER64;
-    jfirst_N68330 : BOOLEAN;
+    jfirst_N68316 : BOOLEAN;
     l_permutationVisitor : INTEGER64;
     l_ORIGINAL_DATA_LABEL : INTEGER64;
 BEGIN
@@ -238,12 +238,12 @@ BEGIN
         RETURN 0;
     END;
     l_i := 0;
-    jfirst_N68330 := TRUE;
+    jfirst_N68316 := TRUE;
     LOOP
-        IF (NOT jfirst_N68330) THEN
+        IF (NOT jfirst_N68316) THEN
             l_i := ji((l_i + 1));
         END;
-        jfirst_N68330 := FALSE;
+        jfirst_N68316 := FALSE;
         IF (NOT jt(jb((l_i < l_TOTAL)))) THEN
             BREAK;
         END;
